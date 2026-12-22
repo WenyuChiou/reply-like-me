@@ -48,7 +48,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 </details>
 
-実際のアカウントで確認済みなのは Muse と dots です（2.5 まで）。[ほかのエージェントを使う場合（英語）](docs/install.md#which-way-for-which-agent)
+Muse、dots、Grok Bot、Claude、Claude Duet、ChatGPT、Gemini、OpenClaw、Claude Code、Codex、Cursor に対応。[ほかの対応エージェント（英語）](docs/install.md#which-way-for-which-agent)
 
 ### 2. 新しいチャットでメールを貼る
 

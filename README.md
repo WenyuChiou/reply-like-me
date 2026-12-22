@@ -46,7 +46,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 </details>
 
-Tested in live Muse and dots accounts, up to version 2.5. [Using another agent?](docs/install.md#which-way-for-which-agent)
+Works with Muse, dots, Grok Bot, Claude, Claude Duet, ChatGPT, Gemini, OpenClaw, Claude Code, Codex and Cursor. [More agents](docs/install.md#which-way-for-which-agent)
 
 ### 2. Open a new chat and paste an email
 

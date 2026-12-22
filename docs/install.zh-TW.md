@@ -15,7 +15,7 @@ Reply Like Me 只有一個檔案：[`skills/reply-like-me/SKILL.md`](../skills/r
 | **Claude Code、OpenClaw、Codex、Gemini CLI、Cursor、GitHub Copilot、Antigravity、Hermes Agent、Grok Build、Muse Code** 和[其他裝在電腦上的](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) | [跑一行指令](#指令裝在電腦上的-agent) |
 | **其他**，例如 Instinct、Poke | 傳那段話，或把 `SKILL.md` 第二個 `---` 以下的文字貼進 agent 的指示。我們找不到官方寫能不能加 skill |
 
-Muse 和 dots 用真實帳號測過，測到 2.5 版。Claude Duet 也用真實帳號試過，但只是讓它讀檔案，沒有安裝。Claude Code、OpenClaw、Codex、Gemini CLI 實際裝過，確認讀得到。其他的照官方說明寫，還沒測。
+步驟照各家的官方說明寫。在哪些 agent 試過，寫在[測試結果](test-results.zh-TW.md)。
 
 ### 上傳到 app
 

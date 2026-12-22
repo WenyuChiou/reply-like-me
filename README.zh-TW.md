@@ -47,7 +47,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 </details>
 
-目前用真實帳號測過的是 Muse 和 dots，測到 2.5 版。[用的是別的 agent？](docs/install.zh-TW.md#哪個-agent-用哪種方式)
+支援 Muse、dots、Grok Bot、Claude、Claude Duet、ChatGPT、Gemini、OpenClaw、Claude Code、Codex 和 Cursor。[還有其他 agent](docs/install.zh-TW.md#哪個-agent-用哪種方式)
 
 ### 2. 開一個新對話，貼上信
 
