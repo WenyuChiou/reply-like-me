@@ -111,7 +111,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 需要 [Node.js](https://nodejs.org)。[还有更多 agent](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) 也能用。
 
-<sub>dots 用真实账号测过（1.9 版）；Muse、Grok Bot 和要上传文件的 app，新版还没用真实账号测。[所有装法和测试结果（英文）](docs/install.md)</sub>
+<sub>用真实账号和虚构邮件测过：Muse（2026 年 12 月）、dots（1.9 版）。Grok Bot 和要上传文件的 app 还没用真实账号测。[所有装法和测试结果（英文）](docs/install.md)</sub>
 
 ## 连上邮箱会更像你
 
