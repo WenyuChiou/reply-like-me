@@ -24,7 +24,7 @@ Muse and dots were tested in live accounts. Claude Code, OpenClaw, Codex and Gem
 
 | App | Where to upload | Good to know |
 |---|---|---|
-| **Claude**, **Claude Duet** | Plugins → Add → Upload skill. In the older layout: Customize → Skills → + → Create skill → Upload a skill | Turn on code execution and file creation in Settings → Capabilities first. Duet uses the skills in your Claude account ([Claude help](https://support.claude.com/en/articles/12512180-use-skills-in-claude), [Duet help](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)) |
+| **Claude**, **Claude Duet** | Plugins → Add → Upload skill (or Upload plugin, if that's what you see). In the older layout: Customize → Skills → + → Create skill → Upload a skill | Turn on code execution and file creation in Settings → Capabilities first. Duet uses the skills in your Claude account ([Claude help](https://support.claude.com/en/articles/12512180-use-skills-in-claude), [Duet help](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)) |
 | **ChatGPT** | Plugins → Skills → Add → Upload from your computer | Depends on your plan. If it only takes a zip, put the file in a folder named `reply-like-me` and zip that folder ([help](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)) |
 | **Gemini**, **Gemini Spark** (web) | Customize or Spark in the sidebar → Skills → Upload | Not in the EEA, the UK, Switzerland or Nigeria ([help](https://support.google.com/gemini/answer/17094296)) |
 | **Perplexity Computer** | Plugins → Add custom → Upload plugin or skill | [Help](https://www.perplexity.ai/help-center/en/articles/13914413-how-to-use-computer-skills) |

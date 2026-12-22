@@ -24,7 +24,7 @@ Reply Like Me 只有一個檔案：[`skills/reply-like-me/SKILL.md`](../skills/r
 
 | App | 在哪裡上傳 | 要注意的 |
 |---|---|---|
-| **Claude**、**Claude Duet** | Plugins → Add → Upload skill。舊版畫面是 Customize → Skills → + → Create skill → Upload a skill | 先到 Settings → Capabilities 打開 code execution and file creation。Duet 會直接用你 Claude 帳號裡的 skill（[Claude 說明](https://support.claude.com/en/articles/12512180-use-skills-in-claude)、[Duet 說明](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)） |
+| **Claude**、**Claude Duet** | Plugins → Add → Upload skill（沒看到的話選 Upload plugin）。舊版畫面是 Customize → Skills → + → Create skill → Upload a skill | 先到 Settings → Capabilities 打開 code execution and file creation。Duet 會直接用你 Claude 帳號裡的 skill（[Claude 說明](https://support.claude.com/en/articles/12512180-use-skills-in-claude)、[Duet 說明](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)） |
 | **ChatGPT** | Plugins → Skills → Add → Upload from your computer | 看方案有沒有開放。只收 zip 的話，把檔案放進叫 `reply-like-me` 的資料夾再壓縮（[說明](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)） |
 | **Gemini**、**Gemini Spark**（網頁版） | 側邊欄的 Customize 或 Spark → Skills → Upload | 歐洲經濟區、英國、瑞士、奈及利亞還沒有（[說明](https://support.google.com/gemini/answer/17094296)） |
 | **Perplexity Computer** | Plugins → Add custom → Upload plugin or skill | [說明](https://www.perplexity.ai/help-center/en/articles/13914413-how-to-use-computer-skills) |
