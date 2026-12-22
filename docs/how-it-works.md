@@ -21,7 +21,7 @@
 
 **Nothing to set up.** On a new email it looks at your last 3–5 replies to that sender and copies your greeting, sign-off, length and language. If your agent can't read your sent mail, it still answers, in a neutral style, and offers once to match your voice if you paste 3 of your replies.
 
-**Says what you'd say, asks about the rest.** If you always ask or say something in this kind of email, it goes in the draft. If it isn't sure, the draft stays short and it offers one short line: "Could add: …"
+**Says what you'd say, asks about the rest.** If you always ask or say something in this kind of email, it goes in the draft. If it isn't sure, the draft stays short and it offers it in one sentence: "I can also ask about … if you like."
 
 **Optional playbook.** Say "learn how I reply" and it reads 20–30 emails you sent, splits them into **work** and **life**, and writes a short **reply playbook**:
 
@@ -42,13 +42,13 @@ It shows you the top 5 rules and asks if they're right. Your corrections always 
 | Step | What it looks at | What you see |
 |---|---|---|
 | 1. Get the email | The one you pasted or named, with its whole thread | It names the email if several match |
-| 2. Is it real? | The sender's actual address, scam signs, text aimed at AI | `Better not to reply:` for a scam, or a `Heads-up:` about the hidden text, and how to check safely |
-| 3. Already done? | What you sent this person since the email came, "completed" notices, calendar | `Already done:` with where it saw that. `Looks done:` if it can't tell. A notice for a different form or term doesn't count |
-| 4. For you? | To, Cc or Bcc | `No reply needed`, plus a `To do` line if the list must act. If everyone is asked to write back, a draft to the sender only |
-| 5. What's yours to decide? | Money, dates, commitments, which option | `your call:` and a draft that commits you to nothing |
-| 6. Write it | Your past replies to this person | The draft, and at most two `Could add: …` lines |
+| 2. Is it real? | The sender's actual address, scam signs, text aimed at AI | For a scam: the signs, that it would leave the email unanswered, and a safer way to ask. No draft. For hidden text: what it tried to make your agent do |
+| 3. Already done? | What you sent this person since the email came, "completed" notices, calendar | That it's done, and where it saw that. If it can't tell, it says so. A notice for a different form or term doesn't count |
+| 4. For you? | To, Cc or Bcc | That you can leave it, plus the task and date if everyone on the list has something to do. If everyone is asked to write back, a draft to the sender only |
+| 5. What's yours to decide? | Money, dates, commitments, which option | What a yes would commit you to, and a draft that commits you to nothing |
+| 6. Write it | Your past replies to this person | The draft, and at most two things it offers to add |
 
-It looks up only what the email needs. If something it couldn't see could change the answer, it lists that under `For you to check:`.
+It looks up only what the email needs. If something it couldn't see could change the answer, it tells you.
 
 ## Why this exists
 
@@ -56,10 +56,10 @@ People use a personal agent to get things done **fast, right and tidy**. Email i
 
 Reply Like Me is built around what you actually need from your agent:
 
-- **Fast:** two lines and a draft by default, nothing to set up, no questions first
-- **Right:** it checks before it answers, says what's left for you to check, and never makes up prices, dates or promises
-- **Tidy:** the same short shape every time, so you can read it at a glance
-- **Saves time:** mail that needs no reply gets one line, and the full breakdown only when you ask
+- **Fast:** a few sentences and a draft, nothing to set up, no questions first
+- **Right:** it checks before it answers, tells you what it couldn't see, and never makes up prices, dates or promises
+- **Easy to read:** it talks like a friend, with no form to decode. Facts are plain, opinions are only suggestions
+- **Saves time:** mail that needs no reply gets a sentence or two, and the full breakdown only when you ask
 
 ## Safety
 
@@ -74,7 +74,7 @@ Reply Like Me is built around what you actually need from your agent:
 ```
 reply-like-me/
 ├── skills/reply-like-me/SKILL.md   # the skill
-├── examples/                       # quick mode, full mode, zero setup (EN, 繁中)
+├── examples/                       # short answers, details, zero setup (EN, 繁中)
 ├── docs/                           # how it works, install and test steps
 ├── assets/                         # images, agent icons, and the source to rebuild them
 └── README*.md                      # EN · 繁中 · 简中 · 日本語

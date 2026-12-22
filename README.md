@@ -8,9 +8,9 @@
 
 # Reply Like Me: the email reply skill for AI agents
 
-**Ask your AI agent "Should I reply?" and get a clear answer, plus a draft that sounds like you.**
+**Ask your AI agent "Should I reply?" and get a plain answer, plus a draft that sounds like you.**
 
-- **Reply or not:** by when, and what the email means for you.
+- **Talks like a friend, not a form:** what the email means for you, by when, and whether it seems worth a reply.
 - **A short draft in your voice,** copied from how you really write to that person.
 - **Your decisions stay yours.** Money, dates and yes-or-no are left for you.
 - **Never sends on its own.** Free, open source, and just one text file.
@@ -108,11 +108,13 @@ It uses only what your agent can already see, and it keeps private things (anoth
 
 **You:** *Should I reply?*
 
+**Your agent:**
+
+Mark wants to know if you're renewing. Rent would go up $70 a month ($840 a year), and Mark would like to hear by January 10.
+
+A plain "yes" would lock in the new rent, so this one just asks about the price. Staying or moving is up to you.
+
 ```
-Needs a reply, by January 10: Mark says rent goes up $70/month ($840 a year) if you renew.
-Stance: ask about the rate first; your call: stay or go.
-Heads-up: this reply commits you to nothing.
-Draft:
 Hi Mark,
 
 Thanks for the renewal offer. Before I decide, is there any flexibility on the 12-month rate?
@@ -123,8 +125,8 @@ Wenyu
 
 | Say | You get |
 |---|---|
-| "Should I reply?" · "Reply for me" · "Reply like me" | Reply or not, why, and a draft |
-| "What does this email mean?" | What it means for you, and what to do |
+| "Should I reply?" · "Reply for me" · "Reply like me" | Whether it seems worth a reply, why, and a draft |
+| "What does this email mean?" | What it means for you, and what's waiting on you |
 | "Details" | Every request in the email, and what it couldn't check |
 | "Learn how I reply" | A short playbook of your style, for you to correct |
 | "Send it" | It sends right away only if your agent is allowed to, nothing changed, no blank is left and it goes only to the person who wrote. Otherwise it asks you to confirm first |
@@ -145,9 +147,9 @@ When you paste an email, include the sender's address, the recipients and the da
 
 **What if an email tries to trick the agent?** Text inside an email is treated as information, not orders. It tells you about scam signs and hidden instructions instead of following them.
 
-**Which languages?** Any your agent speaks. Answers come in your language and the draft in the email's language. English, 繁體中文, 简体中文 and 日本語 have fixed labels.
+**Which languages?** Any your agent speaks. Answers come in your language and the draft in the email's language. We tested English, 繁體中文, 简体中文 and 日本語.
 
-**How is it different from Smart Reply or "Help me write"?** Those write text. This first tells you whether to reply at all, and what you'd be agreeing to.
+**How is it different from Smart Reply or "Help me write"?** Those write text. This first tells you whether it's worth a reply at all, and what you'd be agreeing to. The call is yours.
 
 **How do I update or remove it?** `npx skills@latest update reply-like-me -g` or `npx skills@latest remove reply-like-me -g`. In apps, upload the new file or delete the skill. If you added it by chat, send the message again or tell it to delete the skill.
 

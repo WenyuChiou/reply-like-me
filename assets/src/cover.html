@@ -15,10 +15,10 @@ h1 { font-size: 104px; line-height: 1; letter-spacing: -3px; font-weight: 800; m
 .from b { width: 42px; height: 42px; border-radius: 50%; background: #e0e7ff; color: #4f46e5; display: grid; place-items: center; font-size: 21px; }
 .mail p { font-size: 19px; line-height: 1.42; color: #374151; margin-top: 12px; }
 .ask { margin: 20px 0 20px auto; width: max-content; padding: 11px 22px; border-radius: 22px 22px 6px 22px; background: linear-gradient(90deg, #7c5cff, #a06bff); font-size: 22px; font-weight: 700; }
-.ans { padding: 26px 28px; background: rgba(18,16,58,.72); height: 292px; }
-.ans .row { font-size: 23px; line-height: 1.36; font-weight: 600; margin-bottom: 13px; }
-.ans .key { font-size: 23px; margin-right: 8px; }
-.ans .draft { font-weight: 500; color: #eef0ff; padding-left: 14px; border-left: 3px solid #ffd38a; margin-top: 8px; font-size: 22px; }
+.ans { padding: 22px 26px; background: rgba(18,16,58,.72); height: 304px; }
+.ans p { font-size: 23px; line-height: 1.38; font-weight: 500; color: #fff; margin-bottom: 11px; }
+.ans p b { color: #6ff0dc; font-weight: 700; }
+.ans .draft { font-weight: 500; color: #eef0ff; padding: 11px 16px; border-radius: 12px; background: rgba(255,255,255,.10); border-left: 4px solid #ffd38a; font-size: 21.5px; line-height: 1.36; }
 </style></head><body>
 <div class="left">
   <span class="chip" data-fit="chip"><i></i>{{chip}}</span>
@@ -38,9 +38,9 @@ h1 { font-size: 104px; line-height: 1; letter-spacing: -3px; font-weight: 800; m
   <div class="mail paper" data-fit="mail"><div class="from"><b>M</b>{{from}}</div><p>{{mail}}</p></div>
   <div class="ask" data-fit="ask">{{ask}}</div>
   <div class="ans glass" data-fit="answer">
-    <div class="row"><span class="key teal">{{k_reply}}</span>{{v_reply}}</div>
-    <div class="row"><span class="key rose">{{k_stance}}</span>{{v_stance}}</div>
-    <div class="row" style="margin:0"><span class="key amber">{{k_draft}}</span><div class="draft">{{v_draft}}</div></div>
+    <p>{{a1}}</p>
+    <p>{{a2}}</p>
+    <div class="draft">{{v_draft}}</div>
   </div>
 </div>
 </body></html>

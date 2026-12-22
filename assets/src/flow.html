@@ -16,8 +16,9 @@ ul { list-style: none; padding: 0; }
 .mini b { display: block; font-size: 19px; margin-bottom: 4px; }
 .say { font-size: 19px; color: #ccd2ee; font-weight: 600; margin: 17px 0 9px; }
 .bubble { display: block; width: max-content; max-width: 100%; padding: 9px 17px; border-radius: 18px 18px 18px 5px; background: linear-gradient(90deg, #7c5cff, #a06bff); font-size: 20px; font-weight: 700; margin-bottom: 9px; }
-.got li { font-size: 20px; line-height: 1.36; font-weight: 500; margin-bottom: 12px; color: #eef0ff; }
-.got .key { display: block; font-size: 19px; }
+.got p { font-size: 19.5px; line-height: 1.38; font-weight: 500; margin-bottom: 10px; color: #fff; }
+.got p b { color: #6ff0dc; font-weight: 700; }
+.got .draft { font-size: 18px; line-height: 1.36; font-weight: 500; color: #eef0ff; padding: 10px 14px; border-radius: 12px; background: rgba(255,255,255,.10); border-left: 4px solid #ffd38a; }
 .you { margin-top: auto; padding: 11px 12px; border-radius: 14px; font-size: 20px; font-weight: 700; text-align: center; color: #15123f; background: linear-gradient(90deg, #ffb86b, #ff9ec4); }
 .voice { margin-top: 26px; padding: 22px 26px; height: 166px; }
 .voice h2 { font-size: 23px; font-weight: 800; margin-bottom: 14px; }
@@ -35,7 +36,7 @@ ul { list-style: none; padding: 0; }
       <li><span>{{c1}}<small>{{d1}}</small></span></li><li><span>{{c2}}<small>{{d2}}</small></span></li>
       <li><span>{{c3}}<small>{{d3}}</small></span></li><li><span>{{c4}}<small>{{d4}}</small></span></li></ul></div></div>
   <div class="col glass"><div class="in" data-fit="col3"><div class="n"><b style="background:#ffd38a">3</b>{{h3}}</div>
-    <ul class="got"><li><span class="key teal">{{k_reply}}</span>{{v_reply}}</li><li><span class="key rose">{{k_stance}}</span>{{v_stance}}</li><li><span class="key amber">{{k_draft}}</span>{{v_draft}}</li></ul>
+    <div class="got"><p>{{a1}}</p><p>{{a2}}</p><div class="draft">{{v_draft}}</div></div>
     <div class="you" data-fit="you">{{you}}</div></div></div>
 </div>
 <div class="voice glass" data-fit="voice"><h2>{{vh}}</h2><div class="row">
