@@ -3,7 +3,7 @@ name: reply-like-me
 description: Tells the user what an email means to them, whether to reply, and drafts the reply in their own voice. Drafts only. Use it before answering whenever an email comes up, in any language. That means they paste or point to one (even one that looks like a scam, use this first, it says how to answer), want a reply written, or ask "should I reply?", "do I need to answer this?", "reply for me", "reply like me", "draft a reply", "what does this email mean?", "which emails matter?", "learn how I reply", 要不要回, 幫我回, 用我的口氣回, 這封信什麼意思, 哪封重要, 先學我怎麼回信, 帮我回, 用我的口气回, 这封信什么意思, 先学我怎么回信, 返信したほうがいい, 返信して, 〜さんのメールに返信を書いて.
 license: MIT
 metadata:
-  version: "2.1.1"
+  version: "2.1.2"
   author: Eric (Wenyu) Chiou
 ---
 
@@ -268,7 +268,8 @@ Cover these in this order, and skip whatever doesn't apply:
 
 Use the sender's name instead of guessing "he" or "she".
 
-**Several emails at once?** Most important first, one short line each with the reason, then what can
+**Several emails at once?** Look through their recent sent mail before you sort: anything they already
+answered needs no reply. Most important first, one short line each with the reason, then what can
 wait, then anything that looks like a scam. A short list is fine here. No drafts yet: offer to write
 the first one.
 

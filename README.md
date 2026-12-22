@@ -37,6 +37,12 @@ Use reply-like-me: should I reply to this?
 
 It says it doesn’t have that skill? Open [SKILL.md](skills/reply-like-me/SKILL.md), copy the whole text and paste it in.
 
+## How it works
+
+<p align="center">
+  <img src="assets/flow.jpg" alt="How Reply Like Me works: it reads the email, checks who sent it, whether it is real, already handled, meant for you and how much it matters, then writes a draft in your voice. A scam, an email you already answered, one you were only copied on and a sales email stop along the way" width="860">
+</p>
+
 ## Which agent do you use?
 
 ### Send the message above

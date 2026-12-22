@@ -37,6 +37,12 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 
 它說沒有這個 skill？打開 [SKILL.md](skills/reply-like-me/SKILL.md)，複製全文貼給它就可以。
 
+## 它是怎麼設計的
+
+<p align="center">
+  <img src="assets/flow.zh-TW.jpg" alt="Reply Like Me 的流程：讀信、這個人是誰、是真的嗎、處理過了嗎、是問你的嗎、對你多重要，最後照你的口氣寫草稿。詐騙、已經回過、只是副本和推銷的信，會在途中停下" width="860">
+</p>
+
 ## 你用哪個 agent？
 
 ### 傳上面那段話

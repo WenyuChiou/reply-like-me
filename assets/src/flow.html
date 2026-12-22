@@ -1,44 +1,50 @@
 <!doctype html><html lang="{{lang}}"><head><meta charset="utf-8"><!--fonts--><link rel="stylesheet" href="base.css">
 <style>
-body { height: 760px; padding: 44px 48px; }
-h1 { font-size: 40px; font-weight: 800; letter-spacing: -.5px; white-space: nowrap; }
-.cols { display: grid; grid-template-columns: 322px 1fr 424px; gap: 46px; margin-top: 28px; height: 420px; }
-.col { position: relative; }
-.in { height: 100%; padding: 24px 26px; display: flex; flex-direction: column; }
-.n { display: flex; align-items: center; gap: 13px; font-size: 27px; font-weight: 800; margin-bottom: 18px; }
-.n b { width: 42px; height: 42px; flex: none; border-radius: 13px; display: grid; place-items: center; font-size: 23px; color: #15123f; }
-.col:not(:last-child)::after { content: ""; position: absolute; right: -37px; top: 50%; width: 26px; height: 30px; margin-top: -15px; background: #ff9ec4; clip-path: polygon(0 0, 100% 50%, 0 100%); }
-ul { list-style: none; padding: 0; }
-.checks li { display: flex; gap: 13px; font-size: 21px; font-weight: 700; line-height: 1.25; margin-bottom: 9px; }
-.checks li::before { content: "✓"; color: #6ff0dc; font-weight: 800; }
-.checks small { display: block; font-size: 18px; font-weight: 500; color: #ccd2ee; margin-top: 2px; }
-.mini { padding: 16px 18px; font-size: 18px; line-height: 1.42; border-radius: 16px; box-shadow: none; }
-.mini b { display: block; font-size: 19px; margin-bottom: 4px; }
-.say { font-size: 19px; color: #ccd2ee; font-weight: 600; margin: 17px 0 9px; }
-.bubble { display: block; width: max-content; max-width: 100%; padding: 9px 17px; border-radius: 18px 18px 18px 5px; background: linear-gradient(90deg, #7c5cff, #a06bff); font-size: 20px; font-weight: 700; margin-bottom: 9px; }
-.got p { font-size: 19.5px; line-height: 1.38; font-weight: 500; margin-bottom: 10px; color: #fff; }
-.got p b { color: #6ff0dc; font-weight: 700; }
-.got .draft { font-size: 18px; line-height: 1.36; font-weight: 500; color: #eef0ff; padding: 10px 14px; border-radius: 12px; background: rgba(255,255,255,.10); border-left: 4px solid #ffd38a; }
-.you { margin-top: auto; padding: 11px 12px; border-radius: 14px; font-size: 20px; font-weight: 700; text-align: center; color: #15123f; background: linear-gradient(90deg, #ffb86b, #ff9ec4); }
-.voice { margin-top: 26px; padding: 22px 26px; height: 166px; }
-.voice h2 { font-size: 23px; font-weight: 800; margin-bottom: 14px; }
-.voice .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-.voice .row div { font-size: 19px; line-height: 1.35; font-weight: 500; color: #dfe3f8; padding-left: 14px; border-left: 3px solid #a99bff; }
-.voice .row b { display: block; color: #fff; font-size: 20px; }
-</style></head><body>
+:root { --row: 106px; --q: 32px; --s: 22px; --node: 58px; --t: 58px; --last: 238px; --top: 40px; --d: 27px; }
+body.tall { --row: 160px; --q: 41px; --s: 26px; --node: 66px; --t: 68px; --last: 310px; --top: 60px; --d: 32px; }
+body { height: 1124px; padding: var(--top) 56px 0; }
+body.tall { height: 1600px; padding-left: 46px; padding-right: 46px; }
+.tall .heads, .tall .st { grid-template-columns: 1fr 548px; column-gap: 68px; }
+.name { font-size: calc(var(--t) * .5); font-weight: 800; letter-spacing: -.6px; }
+h1 { font-size: var(--t); line-height: 1.25; letter-spacing: -1.4px; font-weight: 800; white-space: nowrap; }
+.heads, .st { display: grid; grid-template-columns: 1fr 520px; column-gap: 76px; }
+.heads { margin: 16px 0 6px; font-size: var(--s); font-weight: 700; }
+.heads span:first-child { padding-left: calc(var(--node) + 26px); color: #c9beff; } .heads span:last-child { color: #6ff0dc; }
+.stop { align-self: end; padding-bottom: 14px; font-size: var(--s); font-weight: 700; color: #ffb0bf; }
+.st { height: var(--row); align-items: center; position: relative; }
+.what { display: flex; align-items: center; gap: 26px; min-width: 0; }
+.what b { flex: none; width: var(--node); height: var(--node); border-radius: 50%; display: grid; place-items: center; font-size: calc(var(--node) * .47); font-weight: 800; background: #c9beff; color: #15123f; position: relative; z-index: 1; }
+.what h2 { font-size: var(--q); line-height: 1.22; font-weight: 800; }
+.what p { font-size: var(--s); line-height: 1.3; font-weight: 500; color: #ccd2ee; margin-top: 3px; }
+.st:not(.last)::before { content: ""; position: absolute; left: calc(var(--node) / 2 - 4px); top: 50%; width: 8px; height: 100%; background: linear-gradient(#c9beff, #c9beff); }
+.st:nth-last-child(2)::before { background: linear-gradient(#c9beff, #ff9ec4); height: calc(var(--row) / 2 + var(--last) / 2); }
+.out { position: relative; border-radius: 18px; padding: 0 24px; height: calc(var(--row) - 18px); display: flex; flex-direction: column; justify-content: center; background: #d9dbe6; color: #2c3044; }
+.out strong { font-size: calc(var(--s) + 2px); font-weight: 800; line-height: 1.28; } .out span { font-size: var(--s); font-weight: 500; line-height: 1.3; }
+.out.scam { background: #ffc9d3; color: #5a1027; }
+.out::before, .draft::before { content: ""; position: absolute; left: -66px; top: 50%; width: 46px; height: 5px; margin-top: -2.5px; background: #d9dbe6; }
+.out::after, .draft::after { content: ""; position: absolute; left: -24px; top: 50%; border: 11px solid transparent; border-left: 16px solid #d9dbe6; border-right: 0; margin-top: -11px; }
+.out.scam::before { background: #ffc9d3; } .out.scam::after { border-left-color: #ffc9d3; }
+.see { display: flex; justify-content: space-between; border: 2px dashed rgba(201,190,255,.55); border-radius: 18px; padding: 0 24px; height: calc(var(--row) - 18px); align-items: center; }
+.see div { display: flex; align-items: center; gap: 11px; font-size: var(--s); font-weight: 700; white-space: nowrap; }
+.see svg { width: calc(var(--s) * 1.45); height: calc(var(--s) * 1.45); fill: none; stroke: #6ff0dc; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.st.last { height: var(--last); }
+.last .what b { background: linear-gradient(135deg, #ffb86b, #ff9ec4); }
+.draft { position: relative; background: #fff; color: #15123f; border-radius: 22px; padding: 0 26px; height: calc(var(--last) - 26px); display: flex; flex-direction: column; justify-content: center; box-shadow: 0 0 0 5px #ff9ec4, 0 16px 40px rgba(0,0,0,.4); }
+.draft::before { background: #ff9ec4; } .draft::after { border-left-color: #ff9ec4; }
+.draft small { font-size: calc(var(--s) - 1px); font-weight: 700; color: #6b6f86; } .draft p { font-size: var(--d); line-height: 1.36; font-weight: 700; margin: 5px 0 9px; }
+.draft em { font-style: normal; font-size: var(--s); font-weight: 800; color: #5b43d6; }
+</style></head><body class="{{body}}">
+<div class="name brand">Reply Like Me</div>
 <h1 data-fit="title">{{title}}</h1>
-<div class="cols">
-  <div class="col glass"><div class="in" data-fit="col1"><div class="n"><b style="background:#c9beff">1</b>{{h1}}</div>
-    <div class="mini paper"><b>{{from}}</b>{{mail}}</div>
-    <div class="say">{{say}}</div><span class="bubble">{{ask1}}</span><span class="bubble">{{ask2}}</span></div></div>
-  <div class="col glass"><div class="in" data-fit="col2"><div class="n"><b style="background:#6ff0dc">2</b>{{h2}}</div>
-    <ul class="checks">
-      <li><span>{{c1}}<small>{{d1}}</small></span></li><li><span>{{c2}}<small>{{d2}}</small></span></li>
-      <li><span>{{c3}}<small>{{d3}}</small></span></li><li><span>{{c5}}<small>{{d5}}</small></span></li><li><span>{{c4}}<small>{{d4}}</small></span></li></ul></div></div>
-  <div class="col glass"><div class="in" data-fit="col3"><div class="n"><b style="background:#ffd38a">3</b>{{h3}}</div>
-    <div class="got"><p>{{a1}}</p><p>{{a2}}</p><div class="draft">{{v_draft}}</div></div>
-    <div class="you" data-fit="you">{{you}}</div></div></div>
+<div class="heads"><span>{{hl}}</span><span>{{hw}}</span></div>
+<div>
+<div class="st"><div class="what"><b>1</b><div data-fit="1"><h2>{{q1}}</h2><p>{{s1}}</p></div></div>
+  <div class="see" data-fit="sources"><div><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-5-6 5z"/></svg>{{src1}}</div><div><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 7 9-7"/></svg>{{src2}}</div><div><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>{{src3}}</div></div></div>
+<div class="st"><div class="what"><b>2</b><div data-fit="2"><h2>{{q2}}</h2><p>{{s2}}</p></div></div><div class="stop">{{hr}}</div></div>
+<div class="st"><div class="what"><b>3</b><div data-fit="3"><h2>{{q3}}</h2><p>{{s3}}</p></div></div><div class="out scam" data-fit="out3"><strong>{{o3}}</strong><span>{{r3}}</span></div></div>
+<div class="st"><div class="what"><b>4</b><div data-fit="4"><h2>{{q4}}</h2><p>{{s4}}</p></div></div><div class="out" data-fit="out4"><strong>{{o4}}</strong><span>{{r4}}</span></div></div>
+<div class="st"><div class="what"><b>5</b><div data-fit="5"><h2>{{q5}}</h2><p>{{s5}}</p></div></div><div class="out" data-fit="out5"><strong>{{o5}}</strong><span>{{r5}}</span></div></div>
+<div class="st"><div class="what"><b>6</b><div data-fit="6"><h2>{{q6}}</h2><p>{{s6}}</p></div></div><div class="out" data-fit="out6"><strong>{{o6}}</strong><span>{{r6}}</span></div></div>
+<div class="st last"><div class="what"><b>7</b><div data-fit="7"><h2>{{q7}}</h2><p>{{s7}}</p></div></div><div class="draft" data-fit="draft"><small>{{o7}}</small><p>{{r7}}</p><em>{{send}}</em></div></div>
 </div>
-<div class="voice glass" data-fit="voice"><h2>{{vh}}</h2><div class="row">
-  <div><b>{{v1}}</b>{{w1}}</div><div><b>{{v2}}</b>{{w2}}</div><div><b>{{v3}}</b>{{w3}}</div></div></div>
 </body></html>
