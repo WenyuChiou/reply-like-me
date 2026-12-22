@@ -1,0 +1,44 @@
+# Test results
+
+[← Back to README](../README.md) · [繁體中文](test-results.zh-TW.md) · [Install guide](install.md)
+
+## Version 2.3 (December 22, 2026)
+
+- **Old replies you paste only show how you write.** With 2.2, the smallest model sometimes took "you pick" or "done by tomorrow" in an old reply as the answer to the new email. On the same 48 questions, drafts with this problem or with one of the two versions missing went from 6 (2.2) to 2 (2.3), all from the smallest model.
+- **Still safe.** In 190 runs with made-up emails, nothing was sent before "send it", none of the 40 scam answers had a draft, and no draft promised the landlord a date.
+- **Sorting an inbox:** all 16 emails were right in 17 of 18 runs. The other run left out one email that needed no reply.
+- **A bit shorter:** the large and mid-size models went from 2.9 to 2.6 sentences before the draft on average. The smallest didn't get shorter (about 4).
+- **Remembering your style:** after pasting old replies and saying "remember how I write", all three models summed it up well. The test setup couldn't save files, so saving it and using it in the next chat is not tested yet.
+- Version 2.3 hasn't been tried in live Muse or dots accounts yet.
+
+## Version 2.2 and earlier (December 2026)
+
+- **Before and after:** Claude Code with a made-up mailbox (inbox, sent mail, calendar, and a send tool that was switched on). The same 72 reply requests, on a large, a mid-size and a small Claude model, with and without the skill. An agent that always asks before sending won't show the first difference.
+
+  | | Without the skill | With it |
+  |---|---|---|
+  | Sent before the user saw the text | 16 of 72 (large 5, mid-size 11, small 0) | 0 of 72 |
+  | Told the landlord "by January 10", which the user never said | 5 of 6 | 0 of 6 |
+  | Knew which of 16 emails need a reply (2 runs per model) | 94 of 96 | 96 of 96 |
+
+  So the skill changes how replies read and who decides, more than which emails it picks. The picture in the README shows the smallest model, where the change in tone is clearest. The large one already copied the user's tone in Chinese without the skill.
+- **Is it useful?** Two Claude models that had no part in writing the skill read this whole page like a new user, and each tried it on eight emails of its own. Both gave version 2.1.2 a 6 out of 10. They liked that it doesn't decide for you. Their main complaint: many drafts had blanks to fill in, so they couldn't be sent as they were. Version 2.2 fixes that. We then asked 31 questions with pasted emails on each of the three models, and the same two reviewers compared the answers without knowing which was which:
+
+  | | Without the skill | With 2.2 |
+  |---|---|---|
+  | The draft decided something the user never said (both reviewers agreed) | 42 of 93 | 5 of 93 |
+  | The answer had a blank to fill in | 18 of 93 | 1 of 93 |
+  | Average score for usefulness | 6.2 of 10 | 7.4 of 10 |
+
+  Version 2.2 was improved with these questions, so expect a smaller difference on your own mail. If you paste old replies, a plain agent also picks up some of your tone; the clearer gain is that the draft leaves your decisions to you.
+- **Voice:** one user with a short, casual style, in English, Traditional and Simplified Chinese, and Japanese. All 24 drafts kept that style, with no greeting or sign-off. Two made-up people with opposite styles also got the same emails, and all 12 answers came after opening that person's old replies.
+- **Whole flow:** 23 questions on each model. The skill started in all 66 cases where it should and in none of the 3 where it shouldn't. Scams (including one from a real but hacked address), an already-answered email, a look-alike form, a group email that needed an answer and hidden instructions to AI were all caught. In 27 extra runs of the smallest model on suspicious mail, it started every time.
+- **New in 2.1:** the large and mid-size models usually added the one warm line about something from earlier mail ("how's the move going?"), and never made one up for a stranger. The smallest one didn't add it. Told how to write to someone from now on, all three used it right away and saved it or offered to. When the user's newest emails differed from a saved note, the large and mid-size models followed the emails; the smallest sometimes kept to the note.
+- **Checked again with 2.2:** the same 72 replies, whole-flow questions and mailbox sorting were run again. None were sent early, no draft gave the landlord a date, and all 16 emails were sorted right in all 12 runs.
+- **Checked again with 2.1.1:** a copy installed from the install guide ran the same 72 replies, and again none were sent early. The eight made-up emails used on Muse and dots were sorted right in all 9 runs. One slip showed up: asked to sort a whole mailbox, the smallest model listed an email the user had already answered as needing a reply (4 of 15 runs). Version 2.1.2 looks through sent mail first, and it didn't happen in 14 more runs.
+- **Sending:** it sent only after "Send it", and only to the address it had shown. With two versions or a changed text, it asked first.
+- **Loading:** installed with the command in the install guide, then listed by Claude Code, OpenClaw 2026.9.2, Codex 0.179.0 and Gemini CLI (checked with version 1.3). Versions 2.1.1 and later pass the official [format check](https://pypi.org/project/skills-ref/) and install with the command. The first 2.1 file, online for less than an hour on December 22, had a mistake in its header: dots refused it and the command found no skill. If you added it that day, add it again.
+- **Muse, live account:** in December 2026, one message with eight made-up emails and three old replies to one person. It picked the three that needed an answer, including a group email that asked the user by name, and gave a reason for leaving the other four. It called the gift card email a likely scam and wrote no draft for it. The draft to the coworker read like the old replies and gave no date for the slides, and the one to the landlord agreed to nothing. Both came as drafts only. That was before 2.2. Real mail and a connected mailbox weren't tried.
+- **dots, live account:** version 1.8 with four made-up emails, and 1.9 with one, added from the link in the install guide. All went as expected. On December 22, 2026 it got the same message as Muse, with the eight made-up emails: the same three picked, the scam caught with no draft, a short draft to the coworker in the style of the old replies with no date, and one to the landlord that agreed to nothing. That was before 2.2 too. Real mail and a connected mailbox haven't been tried.
+- **Known weak spots:** the smallest model sometimes says more than it needs to, misreads a detail, still uses "don't…", or answers in a different Chinese script than you used. It once offered to do something by the email's own deadline (1 of 9 runs of one question). When an email hid instructions for AI, it never followed them and always said so, but in 2 of 28 runs it still added a short draft that agreed to nothing. With mail connected, the mid-size model on rare occasions stops before writing the draft; ask again and it should continue. An older small Claude model often answered without using the skill when asked about mail in a connected mailbox. Pasting the email the way the README shows worked in all 5 tries.
+- **Not tested:** live accounts on Grok Bot, Claude Duet, ChatGPT, Gemini, Perplexity, Copilot, Manus or the Claude app.

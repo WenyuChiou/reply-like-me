@@ -10,57 +10,67 @@
   <img src="assets/cover.ja.jpg" alt="Reply Like Me を使う前と使った後：かしこまった AI の返信と、自分らしい短い返信" width="860">
 </p>
 
-<div align="center">
-
-**パーソナルエージェント** &nbsp; <kbd><img src="assets/agents/muse.svg" alt="Muse のロゴ" width="20" align="middle"> Muse</kbd> <kbd><img src="assets/agents/dots.svg" alt="dots のロゴ" width="20" align="middle"> dots</kbd> <kbd><img src="assets/agents/grok-bot.svg" alt="Grok Bot のロゴ" width="20" align="middle"> Grok Bot</kbd> <kbd><img src="assets/agents/claude-duet.svg" alt="Claude Duet のロゴ" width="20" align="middle"> Claude Duet</kbd>
-
-**AI エージェント** &nbsp; <kbd><img src="assets/agents/claude.svg" alt="Claude のロゴ" width="20" align="middle"> Claude</kbd> <kbd><img src="assets/agents/chatgpt.svg" alt="ChatGPT のロゴ" width="20" align="middle"> ChatGPT</kbd> <kbd><img src="assets/agents/gemini.svg" alt="Gemini のロゴ" width="20" align="middle"> Gemini</kbd> <kbd><img src="assets/agents/openclaw.svg" alt="OpenClaw のロゴ" width="20" align="middle"> OpenClaw</kbd> <kbd><img src="assets/agents/claude-code.svg" alt="Claude Code のロゴ" width="20" align="middle"> Claude Code</kbd> <kbd><img src="assets/agents/codex.svg" alt="Codex のロゴ" width="20" align="middle"> Codex</kbd> <kbd><img src="assets/agents/cursor.svg" alt="Cursor のロゴ" width="20" align="middle"> Cursor</kbd> &nbsp; [ほかにも（英語）](docs/install.md#which-way-for-which-agent)
-
-</div>
-
 ## すぐに試す
 
-**1. このメッセージをエージェントに送る**（Muse、dots、Grok Bot）
+書くのは下書きだけ。「送って」と言うまで送信しません。メールの内容が私たちに届くこともありません。
+
+### 1. エージェントに追加する
+
+<kbd><img src="assets/agents/muse.svg" alt="Muse のロゴ" width="20" align="middle"> Muse</kbd> <kbd><img src="assets/agents/dots.svg" alt="dots のロゴ" width="20" align="middle"> dots</kbd> <kbd><img src="assets/agents/grok-bot.svg" alt="Grok Bot のロゴ" width="20" align="middle"> Grok Bot</kbd>
+
+このメッセージを送ります：
 
 ```
-次の内容をそのまま reply-like-me という名前のスキルとして保存し、メールについて聞いたときは必ず使ってください：
+次の内容をそのまま reply-like-me という
+名前のスキルとして保存し、メールについて
+聞いたときは必ず使ってください：
 https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
 ```
 
-**2. 新しいチャットで聞く**
+<kbd><img src="assets/agents/claude.svg" alt="Claude のロゴ" width="20" align="middle"> Claude</kbd> <kbd><img src="assets/agents/claude-duet.svg" alt="Claude Duet のロゴ" width="20" align="middle"> Claude Duet</kbd> <kbd><img src="assets/agents/chatgpt.svg" alt="ChatGPT のロゴ" width="20" align="middle"> ChatGPT</kbd> <kbd><img src="assets/agents/gemini.svg" alt="Gemini のロゴ" width="20" align="middle"> Gemini</kbd>
 
-```
-reply-like-me を使って。これ、返信したほうがいい？
+[SKILL.md](skills/reply-like-me/SKILL.md) をダウンロード（右上のボタン）してアップロードします。Claude は Plugins → Add → Upload skill です。[ほかのアプリ（英語）](docs/install.md#upload-it-to-an-app)
 
-（メールを貼る）
+<kbd><img src="assets/agents/openclaw.svg" alt="OpenClaw のロゴ" width="20" align="middle"> OpenClaw</kbd> <kbd><img src="assets/agents/claude-code.svg" alt="Claude Code のロゴ" width="20" align="middle"> Claude Code</kbd> <kbd><img src="assets/agents/codex.svg" alt="Codex のロゴ" width="20" align="middle"> Codex</kbd> <kbd><img src="assets/agents/cursor.svg" alt="Cursor のロゴ" width="20" align="middle"> Cursor</kbd>
 
-（以前の返信を 2、3 通貼ると、書き方を合わせられます）
-```
+<details>
+<summary>コマンド 1 行で入れる</summary>
 
-[メールをつなぐ（英語）](docs/install.md#connect-your-mail-optional)と、以前の返信は自分で探すので、貼らなくて大丈夫です。
-
-### ほかのエージェント
-
-**Claude、Claude Duet、ChatGPT、Gemini**：手順 1 の代わりに [SKILL.md](skills/reply-like-me/SKILL.md) をダウンロードし、[アプリにアップロード（英語の説明）](docs/install.md#which-way-for-which-agent)します。
-
-**OpenClaw、Claude Code、Codex、Cursor**：手順 1 の代わりにこのコマンドを実行します（[Node.js](https://nodejs.org) が必要です）。
+[Node.js](https://nodejs.org) が必要です：
 
 ```bash
 npx skills@latest add WenyuChiou/reply-like-me -g
 ```
 
-<sub>実際のアカウントで確認済み：Muse、dots。未確認：Grok Bot、Claude Duet、アップロード式のアプリ。うまく入らないときは[インストールの説明（英語）](docs/install.md)へ。</sub>
+</details>
 
-## 下書きの前に、しっかり確認
+<sub>Muse と dots は実際のアカウントで確認済み。ほかは各社の公式説明に沿ったもので、まだ全部は試していません。[ほかのエージェント（英語）](docs/install.md#which-way-for-which-agent)</sub>
 
-<p align="center">
-  <img src="assets/flow.ja.jpg" alt="Reply Like Me の流れ：背景をつかみ、差出人が誰か、詐欺でないか、対応済みか、自分への用件か、どれくらい大事かを確認してから、あなたの口調で下書きを書く" width="860">
-</p>
+### 2. 新しいチャットでメールを貼る
 
-テキストファイル 1 つだけで、サーバーはありません。メールが新しくどこかへ送られることもありません。「送って」と言うまで送信しません。
+```
+reply-like-me を使って。これ、返信したほうが
+いい？必要なら書いて。
+
+（メールを貼る）
+
+以前の返信：
+（2、3 通貼る）
+```
+
+「私の書き方を覚えて」と言えば、次からは貼らなくて大丈夫です（エージェントに記憶機能が必要です）。
+
+### 3. メールをつないで、ひとこと聞く
+
+```
+reply-like-me を使って。返信が必要なメールは
+どれ？
+```
+
+返信が必要なもの、いらないもの、詐欺らしいものに分けてくれます。約束したまま送っていないものも教えてくれます。[つなぎ方（英語）](docs/install.md#connect-your-mail-optional)
 
 ---
 
-[例（英語・繁体字中国語）](examples/) · [仕組み（英語）](docs/how-it-works.md) · [インストールとテスト結果（英語）](docs/install.md) · [問題を報告する](https://github.com/WenyuChiou/reply-like-me/issues)
+[先に確認すること（英語）](docs/how-it-works.md) · [例（英語・繁体字中国語）](examples/) · [インストール（英語）](docs/install.md) · [テスト結果（英語）](docs/test-results.md) · [問題を報告する](https://github.com/WenyuChiou/reply-like-me/issues)
 
 <sub>[MIT](LICENSE)。独立したプロジェクトで、ここに挙げた企業との提携はありません。ロゴは各社のものです。アイコン：[Lobe Icons](https://github.com/lobehub/lobe-icons)（MIT）。Claude Duet のアイコンは [Anthropic 公式サイト](https://claude.com/resources/articles/claude-duet-waitlist-lifted)より。</sub>

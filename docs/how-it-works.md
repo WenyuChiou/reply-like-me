@@ -24,6 +24,8 @@ Works in any language your agent knows: the answer comes in your language, the d
 
 **Nothing to set up.** On a new email it looks at your last 3–5 replies to that sender and copies your greeting, sign-off, length and language. If you've never written to that sender, it looks at your replies to similar people. If your agent can't read your sent mail, it still answers and offers once to match your voice if you paste 3 of your replies.
 
+**Paste them once.** Old replies you paste show it how you write, and nothing in them counts as your answer to the new email. If your agent has a memory, it may ask whether to remember your style. You can also just say "remember how I write", so you won't need to paste them again.
+
 **When there's nothing to copy, it still sounds like a person.** It reacts to what they wrote first, asks instead of instructing ("Could you send me your CV when you get a chance?", not "Please send your CV"), softens a no before saying it clearly, and links sentences with words like "so", "but" and "also". Your own habits always come first: if you write "yep, will do", so does the draft.
 
 **It uses what your agent already knows.** Memory, past emails and your calendar can show who this person is to you, how you usually treat their mail, and what's still open: "You usually answer Helen within the hour, and I can't find the budget you said you'd send by Dec 18." It tells you that, but doesn't put it in the draft on its own.

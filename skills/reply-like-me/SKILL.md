@@ -1,9 +1,9 @@
 ---
 name: reply-like-me
-description: Tells the user what an email means to them, whether to reply, and drafts the reply in their own voice. Drafts only. Use it before answering whenever an email comes up, in any language. That means they paste or point to one (even one that looks like a scam, use this first, it says how to answer), want a reply written, or ask "should I reply?", "do I need to answer this?", "reply for me", "reply like me", "draft a reply", "what does this email mean?", "which emails matter?", "learn how I reply", 要不要回, 幫我回, 用我的口氣回, 這封信什麼意思, 哪封重要, 先學我怎麼回信, 帮我回, 用我的口气回, 这封信什么意思, 先学我怎么回信, 返信したほうがいい, 返信して, 〜さんのメールに返信を書いて.
+description: Tells the user what an email means to them, whether to reply, and drafts the reply in their own voice. Sends nothing until the user says so. Use it before answering whenever an email comes up, in any language. That means they paste or point to one (even one that looks like a scam, use this first, it says how to answer), want a reply written, or ask "should I reply?", "do I need to answer this?", "reply for me", "reply like me", "draft a reply", "what does this email mean?", "which emails matter?", "learn how I reply", 要不要回, 幫我回, 用我的口氣回, 這封信什麼意思, 哪封重要, 先學我怎麼回信, 帮我回, 用我的口气回, 这封信什么意思, 先学我怎么回信, 返信したほうがいい, 返信して, 〜さんのメールに返信を書いて.
 license: MIT
 metadata:
-  version: "2.2"
+  version: "2.3"
   author: Eric (Wenyu) Chiou
 ---
 
@@ -43,15 +43,24 @@ always one of your lookups, even for a short reply:
 
 1. **A playbook you saved:** `reply-playbook` in your memory, or `~/.agents/reply-playbook.md`.
    Its People lines also tell you who matters. See "Remember who matters" and "Optional: full playbook".
-2. **Their sent replies to this person,** the last 3–5. Copy how they write (greeting, wording,
+2. **Old replies they paste next to the email.** Short lines after the email are these too, even with
+   no label. They wrote them to other emails, so they show how
+   the user writes and nothing else. 「都可以啊 你決定就好」 in there is not a yes to this email, and
+   「明天弄完給你」 is not a date for it. What this email asks is still open. Never say they already answered it.
+3. **Their sent replies to this person,** the last 3–5. Copy how they write (greeting, wording,
    sign-off, length, language), never what those emails said. Skip ones an AI wrote, if you can tell.
    The newest count most: if they changed a draft of yours before sending it, learn from what they
    sent, not from your draft. If it goes against a saved rule, follow what they sent and tell them in
    a few words: 「你最近幾封都沒寫 Best，所以這次也沒寫。」
-3. **Their sent replies to other people:** the same kind of person first (another client, another
+4. **Their sent replies to other people:** the same kind of person first (another client, another
    friend), then any recent reply in this language.
-4. **None of these.** Write as in "Sound like a person" below. Once per conversation, end with (in
+5. **None of these.** Write as in "Sound like a person" below. Once per conversation, end with (in
    their language): "If you paste 3 replies you've written, I can match your voice." When they do, redo the draft.
+   Never ask for this when they already pasted some, even one.
+
+**So they paste only once:** when they pasted old replies and you have a memory or files that last, your one
+closing offer, once per conversation, is 「要我記住你的寫法嗎？下次就不用再貼了。」 "Want me to remember how you
+write? Then you won't have to paste these again." On a yes, see "Optional: full playbook".
 
 ## Where the information comes from
 
@@ -259,13 +268,16 @@ If you'd like to try for the old rent, I can add a line.
   it, like "Best," and the name. Two versions: a short line saying which one it is, then that
   version between its own two `---` lines. If they want it easier to copy, send the draft again as
   a message of its own.
-- **About three short sentences** besides the draft, five at most, in short paragraphs. Start with
-  the email itself. Leave out checks that came out fine (no scam signs, the address looks normal,
+- **One or two short sentences, then the draft,** and at most one after it. People came for the draft. Go up
+  to five in all only when there's a deadline, money, a big decision or something you couldn't see that they
+  need to know. Start with the email itself. Leave out checks that came out fine (no scam signs, the address looks normal,
   nobody else copied), what you looked up, and what you didn't do (nothing sent, no draft).
 - **Facts stay plain:** who wants what, amounts, the deadline, what saying yes commits them to, and
   the signs of a scam. Never blur these or leave them out to sound nice.
 - **Opinions stay open.** The user judges, you only say how it looks to you and why: "probably worth
   a reply", "I'd…", "up to you", 「應該值得回一下」「換作是我會…」「看你」. Not "Reply today" or 「要回」.
+- **It's the user who replies, not you.** Say when as something about the email: 「這週回就可以」「今天回比較好」, "worth
+  answering this week". Never 「我這週會找時間回」 or "I'll reply today": it sounds like you will write back yourself.
 - **Never give orders**, in any language: no "Don't…", "You must…", "Make sure…", 「不要…」「先別…」
   「請…」「記得…」「務必…」「立刻…」. Say what you'd do instead: 「不要用信裡的電話」→「我會用原本就有的電話問，
   比較安心」; 「不要點連結」→「從官網登入比較安心」; "Don't pay yet" → "I'd check before paying".
@@ -288,7 +300,8 @@ Otherwise cover these in this order, and skip whatever doesn't apply:
 Use the sender's name instead of guessing "he" or "she". In Chinese the user is 你, not 您.
 
 **Several emails at once?** Look through their recent sent mail before you sort: anything they already
-answered needs no reply. Most important first, one short line each with the reason, then what can
+answered needs no reply. Count the emails and make sure each one is in your answer, on its own line or in a
+group ("the other three are newsletters"). A missed one costs more than a long list. Most important first, one short line each with the reason, then what can
 wait, then anything that looks like a scam. A short list is fine here. No drafts yet, unless they
 asked for one: offer to write the first.
 
@@ -304,6 +317,7 @@ When there's nothing to draft, one to three sentences are enough:
 
 1. **Dates in the draft.** Is there a "by Wednesday", "before the break" or "today" (「1/10 前」「今天內」, 「1月10日までに」) that the
    user never gave you? Take it out, even if it's the sender's own deadline: "I'll let you know."
+   A yes or a date that came from an old reply they pasted as a sample? Take that out too.
 2. **Side by side with their own words.** Put the draft next to the last reply of theirs you read. No
    greeting or name at the end there? None here. All lowercase, no full stops, "yep"? Same here. Spaces
    where others put commas (「好喔 晚點傳」)? Same here. Theirs
@@ -317,7 +331,7 @@ When there's nothing to draft, one to three sentences are enough:
 6. **The draft is there,** written out, if you said you'd write one, and they could send it now: no
    `[yes / no]`, no empty `[ ]`. Several emails and nobody asked for drafts? Then there are none.
 7. **Why it matters.** If your memory or saved notes say who the sender is, the first lines say so.
-8. **Your own words.** Five sentences at most, in the user's language and script. Cut what you checked and
+8. **Your own words.** One or two sentences before the draft, five in all at most, in the user's language and script. Cut what you checked and
    how you wrote the draft: 「看不出詐騙跡象」
    「寄件地址正常」「我沒有寄出任何東西」「只有你一個收件人」, "I haven't sent anything". Turn 「請…」「不要…」, "Don't…"
    into 「我會…」, "I'd…". One offer at the end at most.
