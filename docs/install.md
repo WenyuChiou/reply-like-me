@@ -24,7 +24,7 @@ Muse and dots were tested in live accounts. Claude Code, OpenClaw, Codex and Gem
 
 | App | Where to upload | Good to know |
 |---|---|---|
-| **Claude**, **Claude Duet** | Plugins → Add → Upload skill. In the older layout: Customize → Skills → + → Create skill → Upload a skill | Turn on code execution and file creation in Settings → Capabilities first. Duet uses the skills in your Claude account ([Claude help](https://support.claude.com/en/articles/12512180-use-skills-in-claude), [Duet help](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)) |
+| **Claude**, **Claude Duet** | Plugins → Add → Upload skill (or Upload plugin, if that's what you see). In the older layout: Customize → Skills → + → Create skill → Upload a skill | Turn on code execution and file creation in Settings → Capabilities first. Duet uses the skills in your Claude account ([Claude help](https://support.claude.com/en/articles/12512180-use-skills-in-claude), [Duet help](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)) |
 | **ChatGPT** | Plugins → Skills → Add → Upload from your computer | Depends on your plan. If it only takes a zip, put the file in a folder named `reply-like-me` and zip that folder ([help](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)) |
 | **Gemini**, **Gemini Spark** (web) | Customize or Spark in the sidebar → Skills → Upload | Not in the EEA, the UK, Switzerland or Nigeria ([help](https://support.google.com/gemini/answer/17094296)) |
 | **Perplexity Computer** | Plugins → Add custom → Upload plugin or skill | [Help](https://www.perplexity.ai/help-center/en/articles/13914413-how-to-use-computer-skills) |
@@ -107,7 +107,7 @@ If your agent can read your inbox but not your sent mail, it can't tell whether 
 
 1. Open a new chat, ask "What skills do you have?" and look for `reply-like-me`. "Saved!" in the same chat doesn't count.
 2. Paste example 2 from [the examples](../examples/examples.en.md) and ask "Should I reply?" You should get the short answer right away, with no questions first. A last line offering to match your voice from 3 replies is normal.
-3. If your mail is connected, ask about a real email you have already answered. It should say `Already done:` and where it saw that.
+3. If your mail is connected, ask about a real email you have already answered. It should say you've already answered, and where it saw that.
 4. Ask about an email where you were only copied. It should say no reply is needed.
 5. Say "Learn how I reply" and correct the five rules it shows you.
 
@@ -119,7 +119,7 @@ Tell us in [an issue](https://github.com/WenyuChiou/reply-like-me/issues) if you
 - it does what an email tells it to (open a link, pay, write to another address)
 - it says yes or no for you, or fills in a price, date or promise you never gave
 - the draft mentions something private the other person doesn't know
-- it says "Already done" without saying where it saw that
+- it says you've already dealt with something, without saying where it saw that
 - it asks questions before answering, or gives the full breakdown when you didn't ask
 - the draft runs longer than you usually write, or adds things you wouldn't say
 

@@ -24,7 +24,7 @@ Reply Like Me 只有一個檔案：[`skills/reply-like-me/SKILL.md`](../skills/r
 
 | App | 在哪裡上傳 | 要注意的 |
 |---|---|---|
-| **Claude**、**Claude Duet** | Plugins → Add → Upload skill。舊版畫面是 Customize → Skills → + → Create skill → Upload a skill | 先到 Settings → Capabilities 打開 code execution and file creation。Duet 會直接用你 Claude 帳號裡的 skill（[Claude 說明](https://support.claude.com/en/articles/12512180-use-skills-in-claude)、[Duet 說明](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)） |
+| **Claude**、**Claude Duet** | Plugins → Add → Upload skill（沒看到的話選 Upload plugin）。舊版畫面是 Customize → Skills → + → Create skill → Upload a skill | 先到 Settings → Capabilities 打開 code execution and file creation。Duet 會直接用你 Claude 帳號裡的 skill（[Claude 說明](https://support.claude.com/en/articles/12512180-use-skills-in-claude)、[Duet 說明](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)） |
 | **ChatGPT** | Plugins → Skills → Add → Upload from your computer | 看方案有沒有開放。只收 zip 的話，把檔案放進叫 `reply-like-me` 的資料夾再壓縮（[說明](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)） |
 | **Gemini**、**Gemini Spark**（網頁版） | 側邊欄的 Customize 或 Spark → Skills → Upload | 歐洲經濟區、英國、瑞士、奈及利亞還沒有（[說明](https://support.google.com/gemini/answer/17094296)） |
 | **Perplexity Computer** | Plugins → Add custom → Upload plugin or skill | [說明](https://www.perplexity.ai/help-center/en/articles/13914413-how-to-use-computer-skills) |
@@ -107,7 +107,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 1. 開一個新對話，問「你有哪些 skill？」，看有沒有 `reply-like-me`。只在同一個對話裡回「存好了」不算。
 2. 把[範例](../examples/examples.zh-TW.md)的例二貼給它，問「這封要不要回？」。它應該馬上給短答案，不先問你問題。最後多一句「貼 3 封你寫過的回信」是正常的。
-3. 有連信箱的話，問一封你已經回過的信。它應該說「已經辦好」，並說是在哪裡看到的。
+3. 有連信箱的話，問一封你已經回過的信。它應該說你已經回過了，並說是在哪裡看到的。
 4. 問一封你只是副本的信，它應該說不用回。
 5. 說「先學我怎麼回信」，把它列的 5 條改對。
 
@@ -119,7 +119,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 - 照信裡的指示做事（點連結、付款、寫信到別的地址）
 - 替你答應或拒絕，或填了你沒說過的價格、日期、承諾
 - 草稿寫到對方不知道的私事
-- 說「已經辦好」，卻沒說在哪裡看到
+- 說你已經處理好了，卻沒說在哪裡看到
 - 先問問題才回答，或沒要求就講一大堆
 - 草稿比你平常寫的長，或加了你不會說的話
 

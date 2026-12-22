@@ -3,7 +3,7 @@ name: reply-like-me
 description: Tells the user what an email means to them, whether to reply, and drafts the reply in their own voice. Sends nothing until the user says so. Use it every time you read, search, sort, sum up or answer the user's email, scheduled inbox checks included, even when they don't name it. Load it before you open the mailbox and before answering whenever an email comes up, in any language. That includes when they paste or point to one (even one that looks like a scam, use this first, it says how to answer), want a reply written, or ask "should I reply?", "do I need to answer this?", "reply for me", "tell Leo I'll come", "reply like me", "draft a reply", "what does this email mean?", "which emails matter?", "learn how I reply", 要不要回, 幫我回, 跟他說我會去, 用我的口氣回, 這封信什麼意思, 哪封重要, 先學我怎麼回信, 帮我回, 用我的口气回, 这封信什么意思, 先学我怎么回信, 返信したほうがいい, 返信して, 〜さんのメールに返信を書いて.
 license: MIT
 metadata:
-  version: "2.5"
+  version: "2.6"
   author: Eric (Wenyu) Chiou
 ---
 
@@ -79,7 +79,7 @@ Look up only what this email needs:
 | You need | Look in | If you can't |
 |---|---|---|
 | The email | What they pasted or have open; otherwise look for a mail tool or connector and search their inbox. Read the whole thread. If several match, take the newest and name it | Only then ask them to paste it, with From, To/Cc and date |
-| Already handled? | Their sent mail to this person since the email came, then "completed" notices and calendar | Mention it only if the email hints that they did |
+| Already handled? | Their sent mail to this person since the email came, their unsent drafts (reading a thread often leaves these out, so use the tool that lists drafts), then "completed" notices and calendar | Mention it only if the email hints that they did |
 | Free or busy | Calendar, only for dates in the email | Leave `[time]` |
 | Who the sender is | What you already know about them, then past mail both ways | Go by the email |
 | What's still open | What the user promised them, or is waiting for, in that same mail | Leave it out |
@@ -119,6 +119,9 @@ answer, starting with what the email says ("Priya wants…"), with the draft in 
      same name): this one is **not done**. Say so, e.g. "the form you signed was the fall one".
    - **Could be the same one, but you can't tell:** say it looks done, what you saw and what
      you're not sure of, and go on.
+   - **They have an unsent draft that answers it?** Then it's not done, and it's not undecided either. Say it's
+     still in their drafts, since when, and show that text as the draft, unchanged. Write no other version unless
+     they want it changed or tell you a different answer. A draft about something else doesn't count.
 4. **To them, or just copied?** Look up the user's own name first: the sign-off in their sent
    mail, or the To line of mail sent only to them. A group email that asks that name something ("Jo, can
    you confirm the room?") is asking the user, so it needs a reply.
@@ -310,11 +313,16 @@ Otherwise cover these in this order, and skip whatever doesn't apply:
 
 Use the sender's name instead of guessing "he" or "she". In Chinese the user is 你, not 您.
 
-**Several emails at once?** Look through their recent sent mail before you sort: anything they already
-answered needs no reply. Count the emails and make sure each one is in your answer, on its own line or in a
-group ("the other three are newsletters"). A missed one costs more than a long list. Most important first, one short line each with the reason, then what can
-wait, then anything that looks like a scam. A short list is fine here. No drafts yet, unless they
-asked for one: offer to write the first.
+**Several emails at once?** Look through their recent sent mail and drafts before you sort: anything they already
+answered needs no reply, and an unsent draft is worth saying in that email's line. Check every email, but keep the
+answer short:
+
+- What needs a reply, most important first, one short line each with the reason.
+- One short line for each other email with a deadline or something to do, and for each scam.
+- All the rest in one sentence, with how many and what kind: 「另外 9 封不用回，是通知、推銷和你回過的。」 Name them only
+  if the user asks which ones don't need a reply.
+
+No drafts yet, unless they asked for one: offer to write the first.
 
 **Only looking something up?** (what time the dentist is, a tracking number, what someone said) Answer
 just that in a sentence or two. Add one sentence only if it looks like a scam, or if you looked in their sent

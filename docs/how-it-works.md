@@ -63,7 +63,7 @@ It shows you the top 5 rules and asks if they're right. Your corrections always 
 | 1. Get the background | The one you pasted or named, with its whole thread | It names the email if several match |
 | 2. Find out who sent it | What your agent remembers, then your past mail with them | Who they are to you, if it knows, or that this is their first email |
 | 3. Check for a scam | The sender's actual address, scam signs, text aimed at AI | For a scam: the signs, that it would leave the email unanswered, and a safer way to ask. No draft. For hidden text: what it tried to make your agent do |
-| 4. See if it's already handled | What you sent this person since the email came, "completed" notices, calendar | That it's done, and where it saw that. If it can't tell, it says so. A notice for a different form or term doesn't count |
+| 4. See if it's already handled | What you sent this person since the email came, drafts you haven't sent, "completed" notices, calendar | That it's done, and where it saw that. If your reply is still an unsent draft, it says so and shows it to you. If it can't tell, it says so. A notice for a different form or term doesn't count |
 | 5. See if it's asking you | To, Cc or Bcc | That you can leave it, plus the task and date if everyone on the list has something to do. If everyone is asked to write back, a draft to the sender only |
 | 6. Work out how much it matters | What your agent knows about the sender, how you've treated their mail, what's still open, what's at stake | The reason it seems important or not, never a score |
 | 7. Draft it in your voice | Your past replies to this person. Money, dates, commitments and which option stay with you | A draft that commits you to nothing, and at most two things it offers to add |
