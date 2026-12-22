@@ -16,7 +16,7 @@
 
 ### 1. 加到你的 agent
 
-<kbd><img src="assets/agents/muse.svg" alt="Muse 图标" width="20" align="middle"> Muse</kbd> <kbd><img src="assets/agents/dots.svg" alt="dots 图标" width="20" align="middle"> dots</kbd> <kbd><img src="assets/agents/grok-bot.svg" alt="Grok Bot 图标" width="20" align="middle"> Grok Bot</kbd>
+<img src="assets/agents/chip-muse.svg" alt="Muse" height="28"> <img src="assets/agents/chip-dots.svg" alt="dots" height="28"> <img src="assets/agents/chip-grok-bot.svg" alt="Grok Bot" height="28">
 
 把这段话发给它：
 
@@ -28,11 +28,11 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 不用等我说名字。这点也请你记住。
 ```
 
-<kbd><img src="assets/agents/claude.svg" alt="Claude 图标" width="20" align="middle"> Claude</kbd> <kbd><img src="assets/agents/claude-duet.svg" alt="Claude Duet 图标" width="20" align="middle"> Claude Duet</kbd> <kbd><img src="assets/agents/chatgpt.svg" alt="ChatGPT 图标" width="20" align="middle"> ChatGPT</kbd> <kbd><img src="assets/agents/gemini.svg" alt="Gemini 图标" width="20" align="middle"> Gemini</kbd>
+<img src="assets/agents/chip-claude.svg" alt="Claude" height="28"> <img src="assets/agents/chip-claude-duet.svg" alt="Claude Duet" height="28"> <img src="assets/agents/chip-chatgpt.svg" alt="ChatGPT" height="28"> <img src="assets/agents/chip-gemini.svg" alt="Gemini" height="28">
 
 下载 [SKILL.md](skills/reply-like-me/SKILL.md)（右上角的下载按钮），再上传。Claude 在 Plugins → Add → Upload skill，[其他 app 在这里（英文）](docs/install.md#upload-it-to-an-app)。
 
-<kbd><img src="assets/agents/openclaw.svg" alt="OpenClaw 图标" width="20" align="middle"> OpenClaw</kbd> <kbd><img src="assets/agents/claude-code.svg" alt="Claude Code 图标" width="20" align="middle"> Claude Code</kbd> <kbd><img src="assets/agents/codex.svg" alt="Codex 图标" width="20" align="middle"> Codex</kbd> <kbd><img src="assets/agents/cursor.svg" alt="Cursor 图标" width="20" align="middle"> Cursor</kbd>
+<img src="assets/agents/chip-openclaw.svg" alt="OpenClaw" height="28"> <img src="assets/agents/chip-claude-code.svg" alt="Claude Code" height="28"> <img src="assets/agents/chip-codex.svg" alt="Codex" height="28"> <img src="assets/agents/chip-cursor.svg" alt="Cursor" height="28">
 
 <details>
 <summary>用一行命令装</summary>
