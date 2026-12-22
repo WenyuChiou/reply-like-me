@@ -1,6 +1,6 @@
 # 安裝
 
-[← 回到 README](../README.zh-TW.md) · [English](install.md) · [在 Meta Muse 上測試的步驟](muse-test.zh-TW.md)
+[← 回到 README](../README.zh-TW.md) · [English](install.md)
 
 Reply Like Me 只有一個檔案：[`skills/reply-like-me/SKILL.md`](../skills/reply-like-me/SKILL.md)，用的是公開的 [Agent Skills](https://agentskills.io) 格式。沒有伺服器、不用帳號、不用 API key。
 

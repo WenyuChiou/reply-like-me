@@ -50,7 +50,7 @@ Going or not is up to you, so here are both; An will probably take either one as
 If you can go:
 
 > 恭喜你們！！🎉 好替你們開心  
-> 3/21 我會到，[一個人／帶伴]！
+> 3/21 我會到，到時候見！
 
 If you can't:
 
@@ -150,7 +150,7 @@ The email doesn't mention recording rights or whether you could teach it elsewhe
 
 **It says:**
 
-Prof. Rivera wants 30 minutes next week on Reviewer 2's point about sampling, and the latest Table 3 before you meet. Someone's waiting on you here, so I'd reply today.
+Prof. Rivera wants 30 minutes next week on Reviewer 2's point about sampling, and the latest Table 3 before you meet. Someone's waiting on you here, so today would be good.
 
 Which slot is up to you, so there are two versions. Prof. Rivera would like Table 3 before you meet; the draft says you'll send it, without a day.
 
@@ -193,8 +193,7 @@ The draft only sets up a call, so nothing is agreed; the split and recording rig
 > 謝謝您的邀請。我想先多了解課程形式和學員背景，再決定是否合作。  
 > 下週可以約 30 分鐘線上聊聊，方便的話，可以給我幾個您可以的時段嗎？
 >
-> 謝謝，  
-> [your name]
+> 謝謝！
 
 If you paste 3 replies you've written, I can match your voice.
 
