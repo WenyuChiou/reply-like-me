@@ -1,5 +1,15 @@
 <!doctype html><html lang="{{lang}}"><head><meta charset="utf-8"><!--fonts--><link rel="stylesheet" href="base.css"><link rel="stylesheet" href="cards.css">
-<style>body { height: 392px; padding: 48px 52px; } .cards { height: 296px; }</style></head><body>
+<style>
+body { height: 664px; padding: 56px 56px 0; }
+h1 { font-size: 100px; line-height: 1.1; letter-spacing: -3px; font-weight: 700; text-align: center; }
+.tagline { font-size: 42px; line-height: 1.35; font-weight: 500; color: #c9beff; text-align: center; white-space: nowrap; margin-top: 10px; }
+.cards { height: 340px; margin-top: 40px; gap: 32px; }
+.card { padding: 28px 36px; border-radius: 26px; } .label { font-size: 27px; font-weight: 600; }
+.old p { font-size: 27px; line-height: 1.48; margin-top: 10px; } .new p { font-size: 39px; line-height: 1.45; font-weight: 600; margin-top: 10px; }
+.new { box-shadow: 0 18px 50px rgba(0,0,0,.35); }
+</style></head><body>
+<h1>Reply Like Me</h1>
+<p class="tagline" data-fit="tagline">{{head}}</p>
 <div class="cards">
   <div class="card old" data-fit="before"><span class="label">{{before}}</span><p>{{old}}</p></div>
   <div class="card new" data-fit="after"><span class="label">{{after}}</span><p>{{new}}</p></div>

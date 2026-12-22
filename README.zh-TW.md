@@ -1,14 +1,16 @@
-<h1 align="center">Reply Like Me</h1>
-
-<h3 align="center">讓 AI agent 像你一樣回信</h3>
+<h1 align="center"><img src="assets/cover.zh-TW.jpg" alt="Reply Like Me: 讓 AI agent 像你一樣回信" width="860"></h1>
 
 <p align="center">
   <a href="README.md">English</a> · <b>繁體中文</b> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a>
 </p>
 
+## 怎麼運作
+
 <p align="center">
-  <img src="assets/cover.zh-TW.jpg" alt="Reply Like Me 用之前和用之後：客套的 AI 回信，和像你自己寫的短回信" width="860">
+  <img src="assets/steps.zh-TW.jpg" alt="收到一封信後，先檢查是誰寄的、是不是詐騙、是不是回過了、是不是在問你、對你有多重要。不用回的會告訴你原因，要回的照你的口吻寫草稿，你說「寄出」才會寄" width="860">
 </p>
+
+[看完整流程](docs/how-it-works.zh-TW.md)
 
 ## 現在就能試
 
@@ -70,7 +72,6 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 ## 更多說明
 
-- [怎麼運作](docs/how-it-works.zh-TW.md)
 - [範例](examples/examples.zh-TW.md)
 - [安裝說明](docs/install.zh-TW.md)
 - [測試結果](docs/test-results.zh-TW.md)

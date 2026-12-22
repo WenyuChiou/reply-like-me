@@ -1,14 +1,16 @@
-<h1 align="center">Reply Like Me</h1>
-
-<h3 align="center">让 AI agent 像你一样回邮件</h3>
+<h1 align="center"><img src="assets/cover.zh-CN.jpg" alt="Reply Like Me: 让 AI agent 像你一样回邮件" width="860"></h1>
 
 <p align="center">
   <a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <b>简体中文</b> · <a href="README.ja.md">日本語</a>
 </p>
 
+## 怎么运作
+
 <p align="center">
-  <img src="assets/cover.zh-CN.jpg" alt="Reply Like Me 用之前和用之后：客套的 AI 回信，和像你自己写的短回信" width="860">
+  <img src="assets/steps.zh-CN.jpg" alt="收到一封信后，先检查是谁发的、是不是诈骗、是不是回过了、是不是在问你、对你有多重要。不用回的会告诉你原因，要回的按你的口吻写草稿，你说「发送」才会发" width="860">
 </p>
+
+[看完整流程图](assets/flow.zh-CN.jpg)
 
 ## 现在就能试
 

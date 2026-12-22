@@ -1,14 +1,16 @@
-<h1 align="center">Reply Like Me</h1>
-
-<h3 align="center">AI エージェントが、あなたらしくメールに返信</h3>
+<h1 align="center"><img src="assets/cover.ja.jpg" alt="Reply Like Me: AI エージェントが、あなたらしくメールに返信" width="860"></h1>
 
 <p align="center">
   <a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a> · <b>日本語</b>
 </p>
 
+## 仕組み
+
 <p align="center">
-  <img src="assets/cover.ja.jpg" alt="Reply Like Me を使う前と使った後：かしこまった AI の返信と、自分らしい短い返信" width="860">
+  <img src="assets/steps.ja.jpg" alt="メールが届くと、だれからか、詐欺ではないか、もう返信したか、自分への質問か、どれくらい大事かを先に確認。返信が不要なら理由を伝え、必要ならあなたらしい下書きを作り、「送って」と言ったら送信します" width="860">
 </p>
+
+[すべての手順を見る（図）](assets/flow.ja.jpg)
 
 ## すぐに試す
 
