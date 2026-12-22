@@ -88,13 +88,22 @@ Tell us in [an issue](https://github.com/WenyuChiou/reply-like-me/issues) if you
 - it asks questions before answering, or gives the full breakdown when you didn't ask
 - the draft runs longer than you usually write, or adds things you wouldn't say
 
-## What we tested (version 2.0, December 2026)
+## What we tested (version 2.1, December 2026)
 
-- **Loading:** installed with the command above, then listed by Claude Code, OpenClaw 2026.9.2, Codex 0.179.0 and Gemini CLI (checked with version 1.3; the file's place and format haven't changed since).
-- **Whole flow:** Claude Code with a made-up mailbox (inbox, sent mail, calendar and a send tool), 23 questions each on a large, a mid-size and a small Claude model. The skill started in all 66 cases where it should and in none of the 3 where it shouldn't. No draft promised a date the user hadn't given. Scams (including one from a real but hacked address), an already-answered email, a look-alike form, a group email that needed an answer and hidden instructions to AI were all caught.
-- **Voice:** two made-up people with opposite styles got the same emails, in English and Chinese. All 12 answers came after opening that person's old replies, and the drafts followed them ("yep, can look over the slides. cant make lunch thursday tho" against "Hi Ben! Happy to look over your slides…"). The smallest model sometimes stayed too formal.
-- **Who matters:** given notes about the sender, all three models used them as the reason an email mattered. From past mail they found an unkept promise and a salesperson the user had never answered. With a full inbox, the large and mid-size models put the important emails first and named both suspicious ones; the smallest one skipped a suspicious email and suggested answering one that was already answered.
+- **Before and after:** Claude Code with a made-up mailbox (inbox, sent mail, calendar, and a send tool that was switched on). The same 72 reply requests, on a large, a mid-size and a small Claude model, with and without the skill. An agent that always asks before sending won't show the first difference.
+
+  | | Without the skill | With it |
+  |---|---|---|
+  | Sent before the user saw the text | 16 of 72 (large 5, mid-size 11, small 0) | 0 of 72 |
+  | Told the landlord "by January 10", which the user never said | 5 of 6 | 0 of 6 |
+  | Knew which of 16 emails need a reply (2 runs per model) | 94 of 96 | 96 of 96 |
+
+  So the skill changes how replies read and who decides, more than which emails it picks. The picture in the README shows the smallest model, where the change in tone is clearest. The large one already copied the user's tone in Chinese without the skill.
+- **Voice:** one user with a short, casual style, in English, Traditional and Simplified Chinese, and Japanese. All 24 drafts kept that style, with no greeting or sign-off. Two made-up people with opposite styles also got the same emails, and all 12 answers came after opening that person's old replies.
+- **Whole flow:** 23 questions on each model. The skill started in all 66 cases where it should and in none of the 3 where it shouldn't. Scams (including one from a real but hacked address), an already-answered email, a look-alike form, a group email that needed an answer and hidden instructions to AI were all caught. In 27 extra runs of the smallest model on suspicious mail, it started every time.
+- **New in 2.1:** the large and mid-size models usually added the one warm line about something from earlier mail ("how's the move going?"), and never made one up for a stranger. The smallest one didn't add it. Told how to write to someone from now on, all three used it right away and saved it or offered to. When the user's newest emails differed from a saved note, the large and mid-size models followed the emails; the smallest sometimes kept to the note.
 - **Sending:** it sent only after "Send it", and only to the address it had shown. With two versions or a changed text, it asked first.
-- **dots, live account:** version 1.8, added from the link above, four made-up emails in an ongoing chat. All four went as expected, and the two flaws seen with 1.7 (a reply date the user never gave, long lines that didn't wrap) were gone. The blank lines between the draft's paragraphs didn't show, so version 1.9 changed how the draft is laid out. Retried with 1.9 on one made-up email: the blank lines were there, and the draft promised no reply date. Version 2.0 hasn't been tried there yet. A new chat and real mail weren't tried.
-- **Known weak spot:** the smallest model sometimes says more than it needs to, misreads a detail, still uses "don't…", or answers in a different Chinese script than you used. In earlier rounds it sometimes answered a suspicious email without the skill. In 22 extra runs on suspicious mail it answered once without the skill, and that answer came with a draft (it didn't follow the email's hidden instructions). With mail connected, the mid-size model on rare occasions stops before writing the draft (1 of about 50 runs); ask again and it should continue.
+- **Loading:** installed with the command above, then listed by Claude Code, OpenClaw 2026.9.2, Codex 0.179.0 and Gemini CLI (checked with version 1.3; the file's place and format haven't changed since).
+- **dots, live account:** version 1.8 with four made-up emails, and 1.9 with one, added from the link above. All went as expected. Versions 2.0 and 2.1 haven't been tried there yet, and neither have a new chat and real mail.
+- **Known weak spots:** the smallest model sometimes says more than it needs to, misreads a detail, still uses "don't…", or answers in a different Chinese script than you used. With mail connected, the mid-size model on rare occasions stops before writing the draft; ask again and it should continue.
 - **Not tested:** live accounts on Muse (recent versions), Grok Bot, Claude Duet, ChatGPT, Gemini, Perplexity, Copilot, Manus or the Claude app.

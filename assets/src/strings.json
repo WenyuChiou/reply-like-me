@@ -8,10 +8,13 @@
       "a2": "A “yes” locks it in, so this one just asks about the price. Staying is up to you."
     },
     "cover": {
-      "chip": "Free Agent Skill for email",
-      "tag": "Know if an email needs a reply.<br>Get a draft that sounds like you.",
-      "mail": "Your lease ends Feb 28. Renewal is $1,450 a month (now $1,380). Let us know by Jan 10.",
-      "ask": "Should I reply?"
+      "chip": "Free skill for AI agents",
+      "head": "AI replies don’t sound like you?",
+      "before": "Before",
+      "after": "After",
+      "old": "<p>Hi Ben,</p><p>Tuesday, Dec 29 at 3 pm works for me, so let’s move the meeting then.</p><p>I haven’t finished the slides yet, so I’ll send them over once they’re ready. Let me know if you need anything before then.</p><p>Thanks,<br>Jo</p>",
+      "new": "tuesday works. slides aren’t finished yet, i’ll send them over once they’re ready",
+      "why": "You usually write: “yep, will send tonight”"
     },
     "flow": {
       "title": "Ask once, hear it like a friend would say it",
@@ -51,10 +54,13 @@
       "a2": "說「好」就等於答應，所以我先幫你問價格，續不續等你想好再說。"
     },
     "cover": {
-      "chip": "免費的回信 Agent Skill",
-      "tag": "這封信要不要回，一眼就知道。<br>草稿寫得像你自己。",
-      "mail": "租約 2/28 到期，續約每月 $1,450（現在 $1,380），請在 1/10 前回覆。",
-      "ask": "這封要不要回？"
+      "chip": "給 AI agent 用的免費 skill",
+      "head": "AI 幫你回的信，一看就不是你寫的？",
+      "before": "用之前",
+      "after": "用之後",
+      "old": "<p>雅婷你好，</p><p>週二（12/29）下午三點可以，會議就改到那天。</p><p>簡報我還沒做完，目前還在整理中，完成後再先給你看。</p><p>謝謝，<br>Jo</p>",
+      "new": "好喔，12/29 週二下午三點可以。<br>簡報還沒做完，弄好再傳給你看。",
+      "why": "因為你平常都這樣回：「好喔 晚點傳」"
     },
     "flow": {
       "title": "問一句，它像朋友一樣跟你講",
@@ -94,10 +100,13 @@
       "a2": "说「好」就等于答应，所以我先帮你问价格，续不续等你想好再说。"
     },
     "cover": {
-      "chip": "免费的回信 Agent Skill",
-      "tag": "这封信要不要回，一眼就知道。<br>草稿写得像你自己。",
-      "mail": "租约 2/28 到期，续约每月 $1,450（现在 $1,380），请在 1/10 前回复。",
-      "ask": "这封要不要回？"
+      "chip": "给 AI agent 用的免费 skill",
+      "head": "AI 帮你回的信，一看就不是你写的？",
+      "before": "用之前",
+      "after": "用之后",
+      "old": "<p>雅婷你好，</p><p>周二（12/29）下午三点可以，那就把会议改到那天。</p><p>PPT 目前还没做完，我会尽快完成，预计[日期/时间]前先发给你看。如果有特别想先确认的部分，告诉我，我会优先处理。</p><p>谢谢！<br>Jo</p>",
+      "new": "好的，周二（12/29）下午三点可以。PPT还没做完，做好了再发你看。",
+      "why": "因为你平常都这样回：「好的 晚点发」"
     },
     "flow": {
       "title": "问一句，它像朋友一样跟你讲",
@@ -137,10 +146,13 @@
       "a2": "「はい」と返すと決まりなので、まず相談できるか聞く文面にしました。"
     },
     "cover": {
-      "chip": "無料のメール返信 Agent Skill",
-      "tag": "返信が必要か、すぐわかる。<br>下書きは、あなたの書き方で。",
-      "mail": "契約は 2/28 まで。更新後は月 $1,450（現在 $1,380）。1/10 までにご返答ください。",
-      "ask": "返信したほうがいい？"
+      "chip": "AI エージェント用の無料スキル",
+      "head": "AI の返信、なんだか自分らしくない？",
+      "before": "使う前",
+      "after": "使った後",
+      "old": "<p>美咲さん</p><p>お疲れさまです。<br>火曜（12/29）の15時で大丈夫です。日程の変更ありがとうございます。</p><p>資料はまだ準備できておらず、申し訳ありません。できあがり次第お送りしますので、もう少しお待ちいただけますでしょうか。</p>",
+      "new": "火曜の15時で大丈夫だよ！<br>資料はまだできてなくて、できたら送るね。",
+      "why": "いつもの書き方：「りょうかい、あとで送るね」"
     },
     "flow": {
       "title": "ひとこと聞くだけで、友だちのように教えてくれる",

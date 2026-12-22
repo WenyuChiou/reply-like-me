@@ -1,164 +1,161 @@
 <p align="center">
-  <img src="assets/cover.ja.jpg" alt="Reply Like Me：Muse、dots、Grok Bot、Claude Duet、OpenClaw、Claude、Gemini などの AI エージェント向けメール返信スキル" width="860">
+  <img src="assets/cover.ja.jpg" alt="Reply Like Me を使う前と使った後：かしこまった AI の返信と、自分らしい短い返信。Muse、dots、Grok Bot、Claude Duet、OpenClaw、Claude、Gemini で使えます" width="860">
 </p>
 
 <p align="center">
   <a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a> · <b>日本語</b>
 </p>
 
-# Reply Like Me：AI エージェント向けのメール返信スキル
+# Reply Like Me：AI エージェントのメール返信を、自分らしく
 
-**AI エージェントに「返信したほうがいい？」と聞くだけ。友だちのように要点を教えてくれて、あなたらしい下書きも付きます。**
+**AI の返信は速い。でも、相手には本人じゃないとすぐわかります。**
 
-- **友だちのような話し方：** あなたにとって何を意味するか、いつまでか、返信したほうがよさそうかを伝えます。
-- **あなたらしい短い下書き：** その相手への普段の書き方に合わせます。
-- **決めるのはあなた：** お金、日程、受けるか断るかは、あなたに残します。
-- **勝手に送信しません。** 無料のオープンソースで、中身はテキストファイル 1 つです。
+この無料スキルを入れると、エージェントがその相手への普段の書き方を見てから、同じ調子で下書きします。送るかどうかは、あなた次第です。
 
-[追加する](#1-エージェントに追加する) · [メールをつなぐ](#2-メールをつなぐ任意) · [聞いてみる](#3-聞いてみる) · [よくある質問](#よくある質問)
+| | 使う前 | 使った後 |
+|---|---|---|
+| 書き方 | 長くて丁寧すぎる、いかにも AI | <b>短く、その相手への普段の調子で</b> |
+| 見せる前に送信 | 72 回中 16 回 | <b>0 回</b> |
+| 日程を勝手に約束 | 6 回中 5 回 | <b>0 回</b> |
 
-## 1. エージェントに追加する
+<sub>同じ架空のメール、同じ 3 つの Claude モデルで、送信もできる状態です。違いはこのスキルの有無だけ。上の画像は一番小さいモデルの例です。[テスト方法（英語）](docs/install.md#what-we-tested-version-21-december-2026)</sub>
 
-普段 Claude、Claude Duet、ChatGPT、Gemini、Perplexity、Copilot、Manus を使っている方は、[ファイルをアップロードできるアプリ](#ファイルをアップロードできるアプリ)へどうぞ。
+## すぐに試す
 
-### チャットで使うエージェント
-
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | エージェント | 何のこと？ |
-|:-:|---|---|
-| <img src="assets/agents/muse.svg" alt="Muse のロゴ" width="44"> | **Muse**（Meta Muse） | Meta のパーソナル AI エージェント。専用アプリがあります。[始め方](https://www.meta.com/help/superintelligence/1331373868832401/) |
-| <img src="assets/agents/dots.svg" alt="OpenAI のロゴ" width="44"> | **dots**（OpenAI dots） | ChatGPT の中で常に動く OpenAI のエージェント。普通のチャットとは別に、最初に作成します。[始め方](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) |
-| <img src="assets/agents/grok-bot.svg" alt="Grok Bot のロゴ" width="44"> | **Grok Bot** | xAI の常時稼働エージェント。Grok のチャットアプリとは別のものです。[始め方](https://docs.x.ai/grok-bot/get-started) |
-| <img src="assets/agents/claude-duet.svg" alt="Claude Duet のロゴ" width="44"> | **Claude Duet** | Anthropic の常時稼働エージェント。専用アプリがあります。Claude アカウントのスキルをそのまま使うので、[Claude に追加](#ファイルをアップロードできるアプリ)するだけです。[始め方](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) |
-
-Muse、dots、Grok Bot には、このメッセージを送ってください：
+**1. このメッセージをエージェントに送る**（Muse、dots、Grok Bot）
 
 ```
 次の内容をそのまま reply-like-me という名前のスキルとして保存し、メールについて聞いたときは必ず使ってください：
 https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
 ```
 
-次に**新しいチャットを開いて**「どんなスキルがある？」と聞き、`reply-like-me` があるか確認します。なければ [SKILL.md](skills/reply-like-me/SKILL.md) を開き、右上のコピーボタン（Copy raw file）で全文をコピーして貼り付けてください。
+**2. 新しいチャットを開き、メールを貼って聞く**
 
-**ご注意：**
+```
+reply-like-me を使って。これ、返信したほうがいい？
+```
 
-- Muse、dots、Grok Bot には公式の「SKILL.md を取り込む」ボタンがまだありません。dots は実際のアカウントで[架空のメール](docs/install.md#what-we-tested-version-20-december-2026)を使って試しました（最新はバージョン 1.9、リンク先は英語）。Muse と Grok Bot は、最近のバージョンではまだ試していません。
-- 新しいチャットでは毎回、最初に「reply-like-me を使って」と伝え、なければもう一度送ってください。このスキルがないエージェントは、「返信して」と言われるとそのまま送信することがあります。
-- dots の公式ヘルプにあるのは、[スキルを入れたパソコンをつなぐ方法](docs/install.md)（英語）だけです。
+スキルがないと言われたら、[SKILL.md](skills/reply-like-me/SKILL.md) を開き、全文をコピーして貼り付ければ使えます。
 
-### ファイルをアップロードできるアプリ
+## どのエージェントを使っていますか？
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | アプリ | アップロードする場所 |
-|:-:|---|---|
-| <img src="assets/agents/claude.svg" alt="Claude のロゴ" width="44"> | **Claude**（Web またはデスクトップ）。**Claude Duet** もここから | Plugins → Add → Upload skill（または Upload plugin）。以前の画面：Customize → Skills → **+** → Create skill → Upload a skill |
-| <img src="assets/agents/chatgpt.svg" alt="ChatGPT のロゴ" width="44"> | **ChatGPT** | Plugins → Skills → Add → Upload from your computer（プランによります） |
-| <img src="assets/agents/gemini.svg" alt="Gemini のロゴ" width="44"> | **Gemini**、**Gemini Spark**（Web） | サイドバーの Customize または Spark → Skills → Upload（一部の国では未対応） |
-| <img src="assets/agents/perplexity.svg" alt="Perplexity のロゴ" width="44"> | **Perplexity Computer** | Plugins → Add custom → Upload plugin or skill |
-| <img src="assets/agents/copilot.svg" alt="Microsoft Copilot のロゴ" width="44"> | **Microsoft Copilot Cowork** | Plugins → Add → Upload skill |
-| <img src="assets/agents/manus.svg" alt="Manus のロゴ" width="44"> | **Manus**、**Cue**（Manus のパーソナルエージェント） | Skills → + Add → Upload a skill |
+### 上のメッセージを送る
 
-[SKILL.md](skills/reply-like-me/SKILL.md) を開き、右上のダウンロードボタンで保存して、そのファイルをアップロードします。
+<table>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/muse.svg" alt="Muse のロゴ" width="56"><br><b>Muse</b><br><sub>Meta のパーソナル AI</sub></td>
+<td align="center" width="33%"><img src="assets/agents/dots.svg" alt="dots のロゴ" width="56"><br><b>dots</b><br><sub>OpenAI の常時稼働エージェント</sub></td>
+<td align="center" width="33%"><img src="assets/agents/grok-bot.svg" alt="Grok Bot のロゴ" width="56"><br><b>Grok Bot</b><br><sub>xAI の常時稼働エージェント</sub></td>
+</tr>
+</table>
 
-- **Claude：** 先に Settings → Capabilities で code execution and file creation をオンにします。
-- **Manus と、zip しか受け付けない場合の ChatGPT：** `reply-like-me` という名前のフォルダにファイルを入れて圧縮します。
-- **Cue：** スキルは Manus と別に管理されるので、Cue の中でもう一度追加します。
+### ファイルを 1 つアップロード
 
-この手順は公式ヘルプをもとにまとめたもので、こちらも実際のアカウントでは未確認です。
+[SKILL.md](skills/reply-like-me/SKILL.md) を右上のボタンでダウンロードし、アプリにアップロードします。
 
-### パソコンで動くエージェント
+<table>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/claude.svg" alt="Claude のロゴ" width="56"><br><b>Claude</b><br><sub>Anthropic</sub></td>
+<td align="center" width="33%"><img src="assets/agents/claude-duet.svg" alt="Claude Duet のロゴ" width="56"><br><b>Claude Duet</b><br><sub>Claude と共通</sub></td>
+<td align="center" width="33%"><img src="assets/agents/chatgpt.svg" alt="ChatGPT のロゴ" width="56"><br><b>ChatGPT</b><br><sub>OpenAI</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/gemini.svg" alt="Gemini のロゴ" width="56"><br><b>Gemini</b><br><sub>Google、Spark も</sub></td>
+<td align="center" width="33%"><img src="assets/agents/perplexity.svg" alt="Perplexity のロゴ" width="56"><br><b>Perplexity</b><br><sub>Computer</sub></td>
+<td align="center" width="33%"><img src="assets/agents/copilot.svg" alt="Copilot のロゴ" width="56"><br><b>Copilot</b><br><sub>Microsoft Cowork</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/manus.svg" alt="Manus のロゴ" width="56"><br><b>Manus</b><br><sub>Cue も</sub></td>
+</tr>
+</table>
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | エージェント | 何のこと？ |
-|:-:|---|---|
-| <img src="assets/agents/openclaw.svg" alt="OpenClaw のロゴ" width="44"> | **OpenClaw** | 自分で動かすオープンソースのパーソナルエージェント |
-| <img src="assets/agents/hermes.svg" alt="Hermes Agent のロゴ" width="44"> | **Hermes Agent** | Nous Research のオープンソース・パーソナルエージェント |
-| <img src="assets/agents/claude-code.svg" alt="Claude Code のロゴ" width="44"> | **Claude Code** | Anthropic のターミナル向けエージェント |
-| <img src="assets/agents/codex.svg" alt="Codex のロゴ" width="44"> | **Codex** | OpenAI のコーディングエージェント |
-| <img src="assets/agents/gemini-cli.svg" alt="Gemini CLI のロゴ" width="44"> | **Gemini CLI** | Google のターミナル向けエージェント |
-| <img src="assets/agents/antigravity.svg" alt="Antigravity のロゴ" width="44"> | **Antigravity** | Google のエージェント作業環境 |
-| <img src="assets/agents/grok-build.svg" alt="Grok のロゴ" width="44"> | **Grok Build** | xAI のターミナル向けエージェント |
-| <img src="assets/agents/cursor.svg" alt="Cursor のロゴ" width="44"> | **Cursor** | AI コードエディタ |
-| <img src="assets/agents/github-copilot.svg" alt="GitHub Copilot のロゴ" width="44"> | **GitHub Copilot** | GitHub のコーディングエージェント |
+<details>
+<summary>各アプリのアップロード場所</summary>
 
-どれも同じコマンド 1 つで追加できます。[ほかの多くのエージェント](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)にも対応しています。ターミナルに貼り付けて実行します（先に [Node.js](https://nodejs.org) が必要です）：
+| アプリ | 場所 |
+|---|---|
+| Claude, Claude Duet | Plugins → Add → Upload skill |
+| ChatGPT | Plugins → Skills → Add → Upload from your computer |
+| Gemini, Gemini Spark | Customize / Spark → Skills → Upload |
+| Perplexity Computer | Plugins → Add custom → Upload plugin or skill |
+| Microsoft Copilot Cowork | Plugins → Add → Upload skill |
+| Manus, Cue | Skills → + Add → Upload a skill |
+
+Claude は、先に Settings → Capabilities で code execution and file creation をオンにします。Manus と、zip しか受け付けない ChatGPT では、ファイルを `reply-like-me` というフォルダに入れて圧縮します。
+
+</details>
+
+### コマンドを 1 行実行
 
 ```bash
 npx skills@latest add WenyuChiou/reply-like-me -g
 ```
 
-このインストーラーは匿名の利用統計を送信します。[オフにできます](docs/install.md#the-command-agents-on-your-computer)（英語）。スキル自体は何も送信しません。
+<table>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/openclaw.svg" alt="OpenClaw のロゴ" width="56"><br><b>OpenClaw</b><br><sub>オープンソース</sub></td>
+<td align="center" width="33%"><img src="assets/agents/hermes.svg" alt="Hermes Agent のロゴ" width="56"><br><b>Hermes Agent</b><br><sub>Nous Research</sub></td>
+<td align="center" width="33%"><img src="assets/agents/claude-code.svg" alt="Claude Code のロゴ" width="56"><br><b>Claude Code</b><br><sub>Anthropic</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/codex.svg" alt="Codex のロゴ" width="56"><br><b>Codex</b><br><sub>OpenAI</sub></td>
+<td align="center" width="33%"><img src="assets/agents/gemini-cli.svg" alt="Gemini CLI のロゴ" width="56"><br><b>Gemini CLI</b><br><sub>Google</sub></td>
+<td align="center" width="33%"><img src="assets/agents/antigravity.svg" alt="Antigravity のロゴ" width="56"><br><b>Antigravity</b><br><sub>Google</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/grok-build.svg" alt="Grok Build のロゴ" width="56"><br><b>Grok Build</b><br><sub>xAI</sub></td>
+<td align="center" width="33%"><img src="assets/agents/cursor.svg" alt="Cursor のロゴ" width="56"><br><b>Cursor</b><br><sub>コードエディタ</sub></td>
+<td align="center" width="33%"><img src="assets/agents/github-copilot.svg" alt="GitHub Copilot のロゴ" width="56"><br><b>GitHub Copilot</b><br><sub>GitHub</sub></td>
+</tr>
+</table>
 
-Muse Code、Instinct、Poke などを使っている場合は、[すべてのインストール方法](docs/install.md)（英語）をご覧ください。実際に試したものも載せています。
+[Node.js](https://nodejs.org) が必要です。[ほかの多くのエージェント](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)でも使えます。
 
-## 2. メールをつなぐ（任意）
+<sub>dots は実際のアカウントで確認済み（バージョン 1.9）。Muse、Grok Bot、アップロード式のアプリは、最近のバージョンではまだ試していません。[すべての方法とテスト結果（英語）](docs/install.md)</sub>
 
-つながなくても、メールを貼り付ければ使えます。エージェントがメールを読めるなら、すでに返信したかを確認し、その相手への普段の書き方に合わせます。読み取り権限だけで十分です。送信まで任せたいときだけ、送信権限が必要です。空き時間も見てほしい場合は、カレンダーもつないでください。[エージェントごとのつなぎ方](docs/install.md#connect-your-mail-optional)（英語）
+## メールをつなぐと、もっと自分らしく
 
-| 見るもの | わかること | 見られないとき |
-|---|---|---|
-| そのメールと前後のやり取り | 相手の要望と期限 | 貼り付けをお願いします |
-| 送信済みメール | 返信済みか、その相手への書き方 | 自然で丁寧な文体で書くか、過去の返信 3 通を貼ってもらいます |
-| エージェントがすでに知っていることと、過去のメール | 相手がどんな人か、まだ済んでいない用件はあるか | そのメールだけで判断します |
-| カレンダー | メールにある日程が空いているか | `[時間]` を空欄で残します |
+メールを貼るだけで使えます。メールをつなぐと、その相手に前はどう書いたか、もう返信したかもわかります。[つなぎ方（英語）](docs/install.md#connect-your-mail-optional)
 
-エージェントがもともと見られる情報だけを使います。別の内定や通院などの私的なことは、下書きに書きません。
-
-## 3. 聞いてみる
-
-> **差出人：** Mark Lee（Maple Court アパート）mark@maplecourt.example · **日付：** 12/20
->
-> Your lease ends on February 28. We'd like to offer a 12-month renewal at $1,450/month (current: $1,380). Please let us know by January 10.
-
-**あなた：** *返信したほうがいい？*
-
-**エージェント：**
-
-Mark さんが、契約を更新するか知りたいそうです。家賃は月 $70（年 $840）上がり、1/10 までに返事がほしいとのことです。
-
-「はい」と返すと新しい家賃で決まりになるので、まずは家賃の相談ができるか聞く文面にしました。更新するか引っ越すかは、ゆっくり考えて大丈夫です。
-
-> Hi Mark,
->
-> Thanks for the renewal offer. Before I decide, is there any flexibility on the 12-month rate?
->
-> Best,  
-> Wenyu
+## ほかにも、こう言えます
 
 | こう言うと | 返ってくるもの |
 |---|---|
-| 「返信したほうがいい？」「私らしく返信を書いて」 | 返信したほうがよさそうか、その理由と下書き |
-| 「このメールはどういう意味？」 | あなたにとっての意味と、残っている用件 |
-| 「どのメールが大事？」 | 大事なものから順に理由つきで。返信しなくてよいものも |
-| 「詳しく」 | メールのすべての要望と、確認できなかったこと |
-| 「返信の書き方を覚えて」 | あなたの書き方のまとめ（自分で直せます） |
-| 「送って」 | 送信権限があり、文面に変更も空欄もなく、元の差出人だけに送る場合は、そのまま送ります。それ以外は先に確認します |
-
-メールを貼り付けるときは、差出人のアドレス、宛先、日付も一緒に貼ると、より正確に答えられます。メールをつないでいれば、貼らずに「Mark さんのメール、返信したほうがいい？」と聞くだけで大丈夫です。
-
-<p align="center">
-  <img src="assets/flow.ja.jpg" alt="Reply Like Me の流れ：聞くと、本物か、対応済みか、自分宛てか、相手はどんな人か、自分で決めることは何かを確認し、答えと下書きを返します" width="860">
-</p>
+| 「どのメールが大事？」 | 大事なものから順に、理由つきで |
+| 「このメールはどういう意味？」 | あなたにとっての意味を数行で |
+| 「返信の書き方を覚えて」 | 書き方のメモ（自分で直せます） |
+| 「送って」 | いま見た下書きを送信 |
 
 ## よくある質問
 
-**勝手に送信しますか？** いいえ。書くのは下書きだけです。あなたが送ってと言ったときに、確認済みの文面だけを送ります。
+<details>
+<summary>メールはどこに送られますか？</summary>
 
-**Gmail や Outlook をつなぐ必要はありますか？** ありません。メールを貼り付けて聞くだけです。
+新しく送られる先はありません。このスキルはテキストファイル 1 つで、サーバーもアカウントも追跡もありません。エージェントは自身のプライバシー規約に従ってメールを読みます。
 
-**メールはどこに送られますか？** 新しく送られる先はありません。このスキルは手順を書いたテキストファイルで、サーバーもアカウントも追跡もありません。エージェントは自身のプライバシー規約に従ってメールを読みます。
+</details>
 
-**エージェントをだます指示がメールに隠れていたら？** メールの文章は情報として扱い、命令としては扱いません。従わずに、怪しい点をお知らせします。
+<details>
+<summary>エージェントをだます指示がメールに隠れていたら？</summary>
 
-**対応言語は？** エージェントが使える言語なら何でも。答えはあなたの言語、下書きは相手のメールの言語です。英語、繁体字中国語、簡体字中国語、日本語で試しました。
+メールの文章は情報として扱い、命令としては扱いません。従わずに、怪しい点をお知らせします。
 
-**Smart Reply や「文書作成サポート」との違いは？** それらは文章を書くだけです。これは、そもそも返信すべきか、返信すると何に同意することになるかを先に伝えます。決めるのはあなたです。
+</details>
 
-**更新や削除の方法は？** `npx skills@latest update reply-like-me -g` または `npx skills@latest remove reply-like-me -g`。アプリの場合は、新しいファイルをアップロードするか、スキルを削除します。チャットで追加した場合は、もう一度メッセージを送るか、削除するように伝えます。
+<details>
+<summary>対応言語は？</summary>
 
-## もっと見る
+エージェントが使える言語なら何でも。答えはあなたの言語、下書きは相手のメールの言語です。英語、繁体字中国語、簡体字中国語、日本語で試しました。
 
-- [8 つの例](examples/)：結婚式の招待、家賃の値上げ、教授からの打ち合わせ依頼など（英語・繁体字中国語）
-- [仕組み](docs/how-it-works.md)（英語）：確認すること、書き方の覚え方、安全面
-- [インストールとテスト](docs/install.md)（英語）：各エージェントの方法と、試した結果
+</details>
 
-答えが間違っていたら、メールを架空の内容に変えて [issue を作成](https://github.com/WenyuChiou/reply-like-me/issues)してください。
+<details>
+<summary>更新や削除の方法は？</summary>
 
-ライセンス：[MIT](LICENSE)。独立したプロジェクトで、ここに挙げた企業との提携や推奨はありません。名称とロゴは各社のもので、対応エージェントを示すためだけに使っています。アイコン：[Lobe Icons](https://github.com/lobehub/lobe-icons)（MIT）。Claude Duet のアイコンは [Anthropic 公式サイト](https://claude.com/resources/articles/claude-duet-waitlist-lifted)より。
+`npx skills@latest update reply-like-me -g` または `npx skills@latest remove reply-like-me -g`。アプリの場合は、新しいファイルをアップロードするか、スキルを削除します。チャットで追加した場合は、もう一度メッセージを送るか、削除を頼みます。
+
+</details>
+
+[8 つの例（英語・繁体字中国語）](examples/) · [仕組み（英語）](docs/how-it-works.md) · [インストールとテスト（英語）](docs/install.md) · [間違いを報告する](https://github.com/WenyuChiou/reply-like-me/issues)
+
+<sub>[MIT](LICENSE)。独立したプロジェクトで、ここに挙げた企業との提携や推奨はありません。名称とロゴは各社のものです。アイコン：[Lobe Icons](https://github.com/lobehub/lobe-icons)（MIT）。Claude Duet のアイコンは [Anthropic 公式サイト](https://claude.com/resources/articles/claude-duet-waitlist-lifted)より。</sub>

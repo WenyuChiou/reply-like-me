@@ -26,6 +26,12 @@
 
 **It uses what your agent already knows.** Memory, past emails and your calendar can show who this person is to you, how you usually treat their mail, and what's still open: "You usually answer Helen within the hour, and I can't find the budget you said you'd send by Dec 18." It tells you that, but doesn't put it in the draft on its own.
 
+**One warm line, when it's real.** If your earlier emails with this person mention a move, a trip or an event that just passed, it may add one line about it: "Hope the workshop went well!" It uses only what's in the mail between the two of you, one line at most, and adds nothing when there's nothing to mention. Health, money and family trouble stay out. It tells you where the line came from, so you can delete it.
+
+**It remembers who matters to you.** When you've told it who someone is, or it has seen the same habit in several emails, it asks whether to remember it: "Helen: runs the foundation, you usually answer the same day." It saves the line only after you've seen it and said yes.
+
+**It learns from what you actually sent.** If you change a draft before sending it, the next one follows your version, not its own.
+
 **Says what you'd say, asks about the rest.** If you always ask or say something in this kind of email, it goes in the draft. If it isn't sure, the draft stays short and it offers it in one sentence: "I can also ask about … if you like."
 
 **Optional playbook.** Say "learn how I reply" and it reads 20–30 emails you sent, splits them into **work** and **life**, and writes a short **reply playbook**:
@@ -36,6 +42,8 @@
 - Outside collaboration: interested but non-committal; asks for a call first; no money talk in a first reply [confirmed]
 ## Life
 - Friends (Chinese): no greeting, 1–3 lines, emoji ok [seen 8 times]
+## People
+- Helen: runs the foundation · same day · "Hi Helen," [confirmed]
 ## Never reply to
 - mass promotions, newsletters [confirmed]
 ```
