@@ -114,14 +114,12 @@ Mark さんが、契約を更新するか知りたいそうです。家賃は月
 
 「はい」と返すと新しい家賃で決まりになるので、まずは家賃の相談ができるか聞く文面にしました。更新するか引っ越すかは、ゆっくり考えて大丈夫です。
 
-```
-Hi Mark,
-
-Thanks for the renewal offer. Before I decide, is there any flexibility on the 12-month rate?
-
-Best,
-Wenyu
-```
+> Hi Mark,
+>
+> Thanks for the renewal offer. Before I decide, is there any flexibility on the 12-month rate?
+>
+> Best,  
+> Wenyu
 
 | こう言うと | 返ってくるもの |
 |---|---|

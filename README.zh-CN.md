@@ -114,14 +114,12 @@ Mark 想问你要不要续约，每月会涨 $70（一年多 $840），1/10 前�
 
 直接说「好」就等于答应新租金，所以我先写一封问价格能不能谈的，续约还是搬走，等你想好再说。
 
-```
-Hi Mark,
-
-Thanks for the renewal offer. Before I decide, is there any flexibility on the 12-month rate?
-
-Best,
-Wenyu
-```
+> Hi Mark,
+>
+> Thanks for the renewal offer. Before I decide, is there any flexibility on the 12-month rate?
+>
+> Best,  
+> Wenyu
 
 | 你说 | 你会拿到 |
 |---|---|

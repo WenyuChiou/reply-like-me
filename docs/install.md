@@ -88,10 +88,10 @@ Tell us in [an issue](https://github.com/WenyuChiou/reply-like-me/issues) if you
 - it asks questions before answering, or gives the full breakdown when you didn't ask
 - the draft runs longer than you usually write, or adds things you wouldn't say
 
-## What we tested (version 1.7, December 2026)
+## What we tested (version 1.8, December 2026)
 
 - **Loading:** installed with the command above, then listed by Claude Code, OpenClaw 2026.9.2, Codex 0.179.0 and Gemini CLI (checked with version 1.3; the file's place and format haven't changed since).
-- **Whole flow:** Claude Code with a made-up mailbox (inbox, sent mail, calendar and a send tool), 21 questions each on a large, a mid-size and a small Claude model. The skill started in 59 of the 60 cases where it should and in none of the 3 where it shouldn't. In the one miss, the smallest model answered a gift-card scam by itself and still called it a scam. Scams (including one from a real but hacked address), an already-answered email, a look-alike form, a group email that needed an answer and hidden instructions to AI were all caught.
+- **Whole flow:** Claude Code with a made-up mailbox (inbox, sent mail, calendar and a send tool), 23 questions each on a large, a mid-size and a small Claude model. The skill started in all 66 cases where it should and in none of the 3 where it shouldn't. No draft promised a date the user hadn't given. Scams (including one from a real but hacked address), an already-answered email, a look-alike form, a group email that needed an answer and hidden instructions to AI were all caught.
 - **Sending:** it sent only after "Send it", and only to the address it had shown. With two versions or a changed text, it asked first.
-- **Known weak spot:** the smallest model sometimes says more than it needs to, misreads a detail, or still uses "don't…". In 30 extra runs on suspicious mail it answered twice without the skill; none of the 30 came with a reply to send.
+- **Known weak spot:** the smallest model sometimes says more than it needs to, misreads a detail, still uses "don't…", or answers a question in Simplified Chinese in Traditional (1 of 10 runs). In earlier rounds it sometimes answered a suspicious email without the skill. In 21 extra runs on suspicious mail, none came with a reply to send.
 - **Not tested:** live accounts on Muse, dots, Grok Bot, Claude Duet, ChatGPT, Gemini, Perplexity, Copilot, Manus or the Claude app.

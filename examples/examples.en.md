@@ -49,17 +49,13 @@ Going or not is up to you, so here are both; An will probably take either one as
 
 If you can go:
 
-```
-恭喜你們！！🎉 好替你們開心
-3/21 我會到，[一個人／帶伴]！
-```
+> 恭喜你們！！🎉 好替你們開心  
+> 3/21 我會到，[一個人／帶伴]！
 
 If you can't:
 
-```
-恭喜你們！！🎉 好替你們開心
-可惜 3/21 我沒辦法到 😢 記得多拍照給我看！
-```
+> 恭喜你們！！🎉 好替你們開心  
+> 可惜 3/21 我沒辦法到 😢 記得多拍照給我看！
 
 If you'd like to mention a gift, I can add a line.
 
@@ -81,14 +77,12 @@ Mark wants to know if you're renewing. Rent would go up $70 a month (about $840 
 
 A plain "yes" would lock in the new rent, so this one just asks about the price. Staying or moving, and how much is too much, is up to you.
 
-```
-Hi Mark,
-
-Thanks for the renewal offer. Before I decide, is there any flexibility on the 12-month rate?
-
-Best,
-Wenyu
-```
+> Hi Mark,
+>
+> Thanks for the renewal offer. Before I decide, is there any flexibility on the 12-month rate?
+>
+> Best,  
+> Wenyu
 
 **You:** *details*
 
@@ -135,15 +129,12 @@ Ms. Lin would like you to teach a 6-hour online course and suggests a 30-minute 
 
 The email doesn't mention recording rights or whether you could teach it elsewhere; I'd save those for the call. The draft says you're interested and happy to talk, and doesn't agree to the course.
 
-```
-林小姐您好，
-
-謝謝您的邀請，也謝謝您對我們研究的肯定。
-我對這個合作有興趣，想先多了解課程的形式和預期的學員背景。下週可以安排 30 分鐘線上會議，
-麻煩您提供幾個方便的時段（台灣時間），我再確認。
-
-Eric
-```
+> 林小姐您好，
+>
+> 謝謝您的邀請，也謝謝您對我們研究的肯定。  
+> 我對這個合作有興趣，想先多了解課程的形式和預期的學員背景。下週可以安排 30 分鐘線上會議，麻煩您提供幾個方便的時段（台灣時間），我再確認。
+>
+> Eric
 
 **Why:** Your playbook says no money talk in a first reply, so the draft skips the 30% split.
 
@@ -163,15 +154,13 @@ Prof. Rivera wants 30 minutes next week on Reviewer 2's point about sampling, an
 
 This would commit you to a time and to sending Table 3. Which slot, and when the table is ready, only you know, so I left blanks.
 
-```
-Dear Prof. Rivera,
-
-Thank you for flagging this. [Tuesday 2–4 pm / Thursday morning] ET works for me.
-I'll send the latest Table 3 by [date] so you have time to look at it before we meet.
-
-Best,
-Wenyu
-```
+> Dear Prof. Rivera,
+>
+> Thank you for flagging this. [Tuesday 2–4 pm / Thursday morning] ET works for me.  
+> I'll send the latest Table 3 by [date] so you have time to look at it before we meet.
+>
+> Best,  
+> Wenyu
 
 **Why:** Both requests are answered. If your agent can see your calendar, it fills in one time you're free and tells you it picked it.
 
@@ -187,15 +176,13 @@ Ms. Lin would like you to teach a 6-hour online course and suggests a 30-minute 
 
 The draft only sets up a call, so nothing is agreed; the split and recording rights can wait until then. I can't see your sent mail, so I'm not sure if you've already answered.
 
-```
-林小姐您好，
-
-謝謝您的邀請。我想先多了解課程形式和學員背景，再決定是否合作。
-下週可以安排 30 分鐘線上會議，麻煩您提供幾個方便的時段，我再確認。
-
-謝謝，
-[your name]
-```
+> 林小姐您好，
+>
+> 謝謝您的邀請。我想先多了解課程形式和學員背景，再決定是否合作。  
+> 下週可以安排 30 分鐘線上會議，麻煩您提供幾個方便的時段，我再確認。
+>
+> 謝謝，  
+> [your name]
 
 If you paste 3 replies you've written, I can match your voice.
 
@@ -214,14 +201,12 @@ If you paste 3 replies you've written, I can match your voice.
 
 Prof. Rivera answered you: registration, hotel and airfare go on grant RX-2207, and your draft will have to wait until January. Nobody's waiting on you, so a quick thank-you this week is probably enough.
 
-```
-Dear Prof. Rivera,
-
-Thank you for the grant number. I'll file the reimbursement with it.
-
-Best,
-Wenyu
-```
+> Dear Prof. Rivera,
+>
+> Thank you for the grant number. I'll file the reimbursement with it.
+>
+> Best,  
+> Wenyu
 
 The email doesn't mention meals. If you'd like to ask whether they can go on the grant too, I can add a line.
 

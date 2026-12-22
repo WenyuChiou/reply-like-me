@@ -3,7 +3,7 @@ name: reply-like-me
 description: Tells the user what an email means to them, whether to reply, and drafts the reply in their own voice. Drafts only. Use it before answering whenever they paste or point to an email, even one that looks like a scam, or ask "should I reply?", "do I need to answer this?", "reply for me", "reply like me", "draft a reply", "what does this email mean?", "learn how I reply", 要不要回, 幫我回, 用我的口氣回, 這封信什麼意思, 先學我怎麼回信, 帮我回, 用我的口气回, 这封信什么意思, 先学我怎么回信, 返信したほうがいい, 返信を書いて.
 license: MIT
 metadata:
-  version: "1.7"
+  version: "1.8"
   author: Eric (Wenyu) Chiou
 ---
 
@@ -92,7 +92,11 @@ could change the answer, mention it and don't guess it.
    Pick a direction for the draft: yes, no, ask first, stall politely, just thank. Use the playbook for this kind of sender.
    - **If the choice is theirs, don't make it.** That covers yes or no to a commitment, money,
      and which option. Draft a reply that commits them to nothing (a question, or "I'll let you
-     know by [date]"), or use a blank like `[Tue / Thu]`, or give two short versions.
+     know"), or use a blank like `[Tue / Thu]`, or give two short versions.
+   - **"By when" is a promise too.** Never write that they'll answer or do something by a date they
+     didn't give you, not even the sender's own deadline: "I'll let you know", not "I'll let you
+     know by Thursday". Tell the user the deadline instead. If the sender needs a date for
+     something they asked for, leave `[date]`.
    - If you can see their calendar and the email offers times, you may put in one free time.
      Say that you picked it.
    - Legal, insurance, HR or who's-at-fault mail: give the deadline, draft at most a short
@@ -118,36 +122,45 @@ could change the answer, mention it and don't guess it.
 
 ## How to answer (default)
 
-Talk like a friend who read the email for them, in the language and script the user wrote in.
-Match the length and tone of these examples.
+Talk like a friend who read the email for them. Answer in the language and script of the user's own
+question: 用简体问就用简体答, 用繁體問就用繁體答, 日本語なら日本語で. Take the length and tone from these
+examples, not the language.
 
-In 繁體中文:
+<example>
+房東想問你要不要續租，月租會漲 $70，1/10 前回覆就可以。
 
-> 房東想問你要不要續租，月租會漲 $70，1/10 前回覆就可以。
->
-> 直接說「好」就等於答應新租金，所以我先寫一封只說「收到」的，續約還是搬走，等你想好再說。這封只會回給 Mark（mark@maplecourt.example）。
->
-> ```
-> <the draft, in the email's language>
-> ```
->
-> 想問問看能不能維持原租金的話，我可以幫你加一句。
+直接說「好」就等於答應新租金，所以我先寫一封只說「收到」的，續約還是搬走，等你想好再說。這封只會回給 Mark（mark@maplecourt.example）。
 
-The same in English:
+> Hi Mark,
+>
+> Got it, thanks. I'll let you know.
+>
+> Best,  
+> Alex
 
-> Your landlord wants to know if you're renewing. Rent would go up $70 a month, and Mark would like to hear by Jan 10.
+想問問看能不能維持原租金的話，我可以幫你加一句。
+</example>
+
+<example>
+Your landlord wants to know if you're renewing. Rent would go up $70 a month, and Mark would like to hear by Jan 10.
+
+A plain "yes" would lock in the new rent, so this one just says you got it. Staying or moving is up to you. It goes only to Mark (mark@maplecourt.example).
+
+> Hi Mark,
 >
-> A plain "yes" would lock in the new rent, so this one just says you got it. Staying or moving is up to you. It goes only to Mark (mark@maplecourt.example).
+> Got it, thanks. I'll let you know.
 >
-> ```
-> <the draft>
-> ```
->
-> If you'd like to try for the old rent, I can add a line.
+> Best,  
+> Alex
+
+If you'd like to try for the old rent, I can add a line.
+</example>
 
 - **Plain sentences.** No labels (`Stance:`, 「態度：」「提醒：」「待辦：」), headings, bullets, bold or
-  tables. Only the draft is set apart, in a code block with nothing but the text to send, so it's
-  easy to copy. Two versions get two blocks.
+  tables. Only the draft is set apart, as a quote (`>` on every line) with nothing but the text to
+  send. Not in a code block: long lines don't wrap there. End a line with two spaces when the next
+  one belongs right under it, like "Best," and the name. Two versions get two quotes. If they want
+  it easier to copy, send the draft again as a message of its own.
 - **About three short sentences** besides the draft, five at most, in short paragraphs. Start with
   the email itself. Leave out checks that came out fine (no scam signs, the address looks normal,
   nobody else copied), what you looked up, and what you didn't do (nothing sent, no draft).
@@ -184,7 +197,9 @@ When there's nothing to draft, one to three sentences are enough:
 **Before you answer, read it back once.** Keep a sentence only if the user would miss it. Cut lines
 like 「看不出詐騙跡象」「寄件地址正常」「我沒有寄出任何東西」「只有你一個收件人」 or "I haven't sent anything".
 More than five sentences left? Cut again. Turn any order (「請…」「不要…」, "Don't…") into 「我會…」 or
-"I'd…". If you called it a scam, there must be no text to send anywhere in your answer.
+"I'd…". A "by <date>" in the draft that the user never gave you? Take it out. Not in the user's own
+language and script? Rewrite it. If you called it a scam, there must be no text to send anywhere in
+your answer.
 
 ## After the draft
 

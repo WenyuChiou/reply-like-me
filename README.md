@@ -114,14 +114,12 @@ Mark wants to know if you're renewing. Rent would go up $70 a month ($840 a year
 
 A plain "yes" would lock in the new rent, so this one just asks about the price. Staying or moving is up to you.
 
-```
-Hi Mark,
-
-Thanks for the renewal offer. Before I decide, is there any flexibility on the 12-month rate?
-
-Best,
-Wenyu
-```
+> Hi Mark,
+>
+> Thanks for the renewal offer. Before I decide, is there any flexibility on the 12-month rate?
+>
+> Best,  
+> Wenyu
 
 | Say | You get |
 |---|---|

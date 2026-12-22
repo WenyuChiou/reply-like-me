@@ -51,17 +51,13 @@
 
 會去的話：
 
-```
-恭喜你們！！🎉 好替你們開心
-3/21 我會到，[一個人／帶伴]！
-```
+> 恭喜你們！！🎉 好替你們開心  
+> 3/21 我會到，[一個人／帶伴]！
 
 去不了的話：
 
-```
-恭喜你們！！🎉 好替你們開心
-可惜 3/21 我沒辦法到 😢 記得多拍照給我看！
-```
+> 恭喜你們！！🎉 好替你們開心  
+> 可惜 3/21 我沒辦法到 😢 記得多拍照給我看！
 
 想提一下禮金的話，我可以幫你加一句。
 
@@ -83,14 +79,12 @@ Mark 想問你要不要續約，每月會漲 $70（一年多付約 $840），3/1
 
 直接說「好」就等於答應新租金，所以我先寫一封問價格能不能談的，續不續約、最多願意付多少，等你想好再說。
 
-```
-Hi Mark,
-
-Thanks for the renewal offer. Before I decide, is there any flexibility on the 12-month rate?
-
-Best,
-Wenyu
-```
+> Hi Mark,
+>
+> Thanks for the renewal offer. Before I decide, is there any flexibility on the 12-month rate?
+>
+> Best,  
+> Wenyu
 
 **你：** 詳細
 
@@ -135,15 +129,12 @@ Wenyu
 
 信裡沒提錄影版權和能不能在別的地方開課，換作是我會留到通話時再問。草稿只說有興趣、願意聊聊，沒有答應開課。
 
-```
-林小姐您好，
-
-謝謝您的邀請，也謝謝您對我們研究的肯定。
-我對這個合作有興趣，想先多了解課程的形式和預期的學員背景。下週可以安排 30 分鐘線上會議，
-麻煩您提供幾個方便的時段（台灣時間），我再確認。
-
-Eric
-```
+> 林小姐您好，
+>
+> 謝謝您的邀請，也謝謝您對我們研究的肯定。  
+> 我對這個合作有興趣，想先多了解課程的形式和預期的學員背景。下週可以安排 30 分鐘線上會議，麻煩您提供幾個方便的時段（台灣時間），我再確認。
+>
+> Eric
 
 **為什麼這樣回：** 手冊寫第一封不談錢，所以草稿沒提 30% 分潤。
 
@@ -163,15 +154,13 @@ Rivera 教授想在下週找 30 分鐘，談審稿人 2 對抽樣方法的意見
 
 回了就等於約好一個時間，也答應會寄 Table 3。哪個時段、什麼時候能寄看你，我先留了空格。
 
-```
-Dear Prof. Rivera,
-
-Thank you for flagging this. [Tuesday 2–4 pm / Thursday morning] ET works for me.
-I'll send the latest Table 3 by [date] so you have time to look at it before we meet.
-
-Best,
-Wenyu
-```
+> Dear Prof. Rivera,
+>
+> Thank you for flagging this. [Tuesday 2–4 pm / Thursday morning] ET works for me.  
+> I'll send the latest Table 3 by [date] so you have time to look at it before we meet.
+>
+> Best,  
+> Wenyu
 
 **為什麼這樣回：** 兩個要求都有回。agent 看得到你的行事曆的話，會填一個你有空的時段，並告訴你是它挑的。
 
@@ -187,15 +176,13 @@ Wenyu
 
 草稿只約通話，沒有答應合作，分潤和錄影版權可以到時候再談。我看不到你寄出的信，所以不確定你是不是已經回過了。
 
-```
-林小姐您好，
-
-謝謝您的邀請。我想先多了解課程形式和學員背景，再決定是否合作。
-下週可以安排 30 分鐘線上會議，麻煩您提供幾個方便的時段，我再確認。
-
-謝謝，
-[你的名字]
-```
+> 林小姐您好，
+>
+> 謝謝您的邀請。我想先多了解課程形式和學員背景，再決定是否合作。  
+> 下週可以安排 30 分鐘線上會議，麻煩您提供幾個方便的時段，我再確認。
+>
+> 謝謝，  
+> [你的名字]
 
 貼 3 封你寫過的回信給我的話，我可以改成你的口氣。
 
@@ -214,14 +201,12 @@ Wenyu
 
 教授回答你了：註冊費、旅館和機票都用計畫編號 RX-2207 報，稿子要到一月才會看。沒有在等你做什麼，這週找時間道個謝應該就夠了。
 
-```
-Dear Prof. Rivera,
-
-Thank you for the grant number. I'll file the reimbursement with it.
-
-Best,
-Wenyu
-```
+> Dear Prof. Rivera,
+>
+> Thank you for the grant number. I'll file the reimbursement with it.
+>
+> Best,  
+> Wenyu
 
 信裡沒提到餐費，想順便問能不能也用這個計畫報的話，我可以加一句。
 
