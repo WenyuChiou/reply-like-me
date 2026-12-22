@@ -44,7 +44,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 </details>
 
-<sub>Tried in live Muse and dots accounts. The rest follow each maker’s instructions and aren’t all tested yet. [Other agents](docs/install.md#which-way-for-which-agent) · [Use it for every email](docs/install.md#use-it-for-every-email)</sub>
+Tested so far in live Muse and dots accounts. [Using another agent?](docs/install.md#which-way-for-which-agent)
 
 ### 2. Open a new chat and paste an email
 
@@ -67,8 +67,13 @@ Use reply-like-me: which emails do I need to answer?
 
 It sorts what needs a reply, what doesn’t and what looks like a scam. It also points out things you promised and haven’t sent. [How to connect](docs/install.md#connect-your-mail-optional)
 
----
+## Learn more
 
-[What it checks first](docs/how-it-works.md) · [Examples](examples/examples.en.md) · [Install guide](docs/install.md) · [Test results](docs/test-results.md) · [Report a problem](https://github.com/WenyuChiou/reply-like-me/issues)
+- [How it works](docs/how-it-works.md)
+- [Examples](examples/examples.en.md)
+- [Install guide](docs/install.md)
+- [Test results](docs/test-results.md)
 
-<sub>[MIT](LICENSE). Independent project, not affiliated with the companies named here. Logos belong to their owners. Icons: [Lobe Icons](https://github.com/lobehub/lobe-icons) (MIT); Claude Duet icon from [Anthropic](https://claude.com/resources/articles/claude-duet-waitlist-lifted).</sub>
+## License
+
+[MIT](LICENSE)

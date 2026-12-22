@@ -21,8 +21,8 @@
 把這段話傳給它：
 
 ```
-請把這份內容原封不動存成名叫 reply-like-me
-的 skill：
+請把這份內容原封不動存成名叫
+reply-like-me 的 skill：
 https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
 以後只要讀我的信或幫我回信，都先用它，
 不用等我說名字。這點也請你記住。
@@ -45,7 +45,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 </details>
 
-<sub>Muse 和 dots 用真實帳號測過，其他照各家的官方說明寫，還沒全部測過。[其他 agent](docs/install.zh-TW.md#哪個-agent-用哪種方式) · [讓它每次讀信都用](docs/install.zh-TW.md#讓它每次讀信都用)</sub>
+目前用真實帳號測過的是 Muse 和 dots。[用的是別的 agent？](docs/install.zh-TW.md#哪個-agent-用哪種方式)
 
 ### 2. 開一個新對話，貼上信
 
@@ -68,8 +68,13 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 要回的、不用回的、很像詐騙的，它會幫你分好，也會提醒你答應過、還沒寄的東西。[怎麼連](docs/install.zh-TW.md#連信箱可選)
 
----
+## 更多說明
 
-[它會先看什麼](docs/how-it-works.zh-TW.md) · [範例](examples/examples.zh-TW.md) · [安裝說明](docs/install.zh-TW.md) · [測試結果](docs/test-results.zh-TW.md) · [回報問題](https://github.com/WenyuChiou/reply-like-me/issues)
+- [怎麼運作](docs/how-it-works.zh-TW.md)
+- [範例](examples/examples.zh-TW.md)
+- [安裝說明](docs/install.zh-TW.md)
+- [測試結果](docs/test-results.zh-TW.md)
 
-<sub>[MIT](LICENSE)。獨立專案，和文中提到的公司沒有合作關係。標誌屬於各自的公司。圖示來源：[Lobe Icons](https://github.com/lobehub/lobe-icons)（MIT）；Claude Duet 的圖示來自 [Anthropic 官網](https://claude.com/resources/articles/claude-duet-waitlist-lifted)。</sub>
+## 授權
+
+[MIT](LICENSE)

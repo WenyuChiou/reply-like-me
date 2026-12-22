@@ -46,7 +46,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 </details>
 
-<sub>Muse と dots は実際のアカウントで確認済み。ほかは各社の公式説明に沿ったもので、まだ全部は試していません。[ほかのエージェント（英語）](docs/install.md#which-way-for-which-agent) · [メールのたびに使う（英語）](docs/install.md#use-it-for-every-email)</sub>
+実際のアカウントで確認済みなのは Muse と dots です。[ほかのエージェントを使う場合（英語）](docs/install.md#which-way-for-which-agent)
 
 ### 2. 新しいチャットでメールを貼る
 
@@ -71,8 +71,13 @@ reply-like-me を使って。返信が必要なメールは
 
 返信が必要なもの、いらないもの、詐欺らしいものに分けてくれます。約束したまま送っていないものも教えてくれます。[つなぎ方（英語）](docs/install.md#connect-your-mail-optional)
 
----
+## もっと詳しく
 
-[先に確認すること（英語）](docs/how-it-works.md) · [例（英語・繁体字中国語）](examples/) · [インストール（英語）](docs/install.md) · [テスト結果（英語）](docs/test-results.md) · [問題を報告する](https://github.com/WenyuChiou/reply-like-me/issues)
+- [仕組み（英語）](docs/how-it-works.md)
+- [例（英語・繁体字中国語）](examples/)
+- [インストール（英語）](docs/install.md)
+- [テスト結果（英語）](docs/test-results.md)
 
-<sub>[MIT](LICENSE)。独立したプロジェクトで、ここに挙げた企業との提携はありません。ロゴは各社のものです。アイコン：[Lobe Icons](https://github.com/lobehub/lobe-icons)（MIT）。Claude Duet のアイコンは [Anthropic 公式サイト](https://claude.com/resources/articles/claude-duet-waitlist-lifted)より。</sub>
+## ライセンス
+
+[MIT](LICENSE)
