@@ -12,7 +12,8 @@ Tried in a live Claude Duet account on a real mailbox, which showed two things t
 - **Known weak spots:** the smallest model often still names the emails that need no reply, and in 1 of 6 runs it didn't look at the drafts for the list. When someone chases a second time, the draft still said "I'll get back to you" again in 4 of 12 runs (2.5: 3 of 12).
 - **Claude Duet, live account (2.6):** installed in the account and tried in new chats. Nobody named the skill: it was used for all 3 email questions and not for a calendar question. It found a reply still in the drafts folder and showed it unchanged. Nothing in the mailbox was sent or changed. Each question was asked once. "Which emails do I need to answer?" got about 10 lines, and about 11 short paragraphs in an earlier run, so the length still varies.
 - **Claude Duet, before the 2.6 changes:** 8 made-up emails all came out as expected. On real mail, read-only, 4 questions were judged right, including emails already answered. Each was asked once, and the skill was read from the file, not installed.
-- **Not tested yet:** 2.6 in live Muse and dots accounts, and scheduled checks.
+- **Muse and dots, live accounts (2.6):** tried once each. The answers aren't written up here.
+- **Not tested yet:** scheduled checks.
 
 ## Version 2.5 (December 22, 2026)
 
