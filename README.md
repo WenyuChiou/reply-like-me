@@ -14,11 +14,11 @@ With this free skill, your agent looks at how you’ve replied to that person be
 
 | | Without it | With it |
 |---|---|---|
-| Tone | Long, polite, obviously AI | <b>Short, the way you write to that person</b> |
-| Sent before you saw it | 16 of 72 times | <b>0 of 72</b> |
-| Promised a date for you | 5 of 6 times | <b>0 of 6</b> |
+| Decided something you never said | 42 of 93 answers | <b>5 of 93</b> |
+| Sent before you saw it, when it could send | 16 of 72 times | <b>0 of 72</b> |
+| Tone | Often long and stiff | <b>Short, the way you write to that person</b> |
 
-<sub>Same made-up emails, same three Claude models, sending switched on. The only difference is this skill; the picture shows the smallest model. [How we tested](docs/install.md#what-we-tested-version-21-december-2026)</sub>
+<sub>Same made-up emails, same three Claude models, with and without this skill. The picture shows the smallest one. [How we tested](docs/install.md#what-we-tested-version-22-december-2026)</sub>
 
 ## Try it now
 
@@ -29,11 +29,19 @@ Save this as a skill named reply-like-me, exactly as written, and use it wheneve
 https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
 ```
 
-**2. Open a new chat, paste an email, and ask**
+**2. Open a new chat and paste an email, plus 2 or 3 of your old replies**
 
 ```
 Use reply-like-me: should I reply to this?
+
+The email:
+(paste it here)
+
+How I usually reply:
+(paste 2 or 3 old replies)
 ```
+
+The old replies are how it learns your voice. If your mail is connected, it finds them by itself.
 
 It says it doesn’t have that skill? Open [SKILL.md](skills/reply-like-me/SKILL.md), copy the whole text and paste it in.
 

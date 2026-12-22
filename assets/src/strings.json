@@ -9,7 +9,7 @@
       "before": "Before",
       "after": "After",
       "old": "<p>Hi Ben,</p><p>Tuesday, Dec 29 at 3 pm works for me, so let’s move the meeting then.</p><p>I haven’t finished the slides yet, so I’ll send them over once they’re ready. Let me know if you need anything before then.</p><p>Thanks,<br>Jo</p>",
-      "new": "tuesday works. slides aren’t finished yet, i’ll send them over once they’re ready",
+      "new": "yep tuesday at 3 works for me. slides aren’t finished yet, i’ll send them over once they’re ready",
       "why": "You usually write: “yep, will send tonight”"
     },
     "flow": {
@@ -42,7 +42,7 @@
       "q7": "Draft it in your voice",
       "s7": "Based on how you usually write to them.<br>Money, dates and yes or no are up to you.",
       "o7": "Ben wants to move a meeting",
-      "r7": "tuesday works. slides aren’t finished yet, i’ll send them over once they’re ready",
+      "r7": "yep tuesday at 3 works for me. slides aren’t finished yet, i’ll send them over once they’re ready",
       "send": "It’s sent only when you say “send it”",
       "body": "",
       "hw": "What it uses"
@@ -66,7 +66,7 @@
       "before": "用之前",
       "after": "用之後",
       "old": "<p>雅婷你好，</p><p>週二（12/29）下午三點可以，會議就改到那天。</p><p>簡報我還沒做完，目前還在整理中，完成後再先給你看。</p><p>謝謝，<br>Jo</p>",
-      "new": "好喔，12/29 週二下午三點可以。<br>簡報還沒做完，弄好再傳給你看。",
+      "new": "好喔 週二下午三點可以<br>簡報還沒做完 好了再傳給你",
       "why": "因為你平常都這樣回：「好喔 晚點傳」"
     },
     "flow": {
@@ -99,7 +99,7 @@
       "q7": "照你的口吻寫草稿",
       "s7": "參考你以前怎麼回這個人。<br>錢、日期、要不要答應，都由你決定。",
       "o7": "雅婷想改會議時間",
-      "r7": "好喔，12/29 週二下午三點可以。<br>簡報還沒做完，弄好再傳給你看。",
+      "r7": "好喔 週二下午三點可以<br>簡報還沒做完 好了再傳給你",
       "send": "你說「寄出」才會寄",
       "body": "",
       "hw": "參考的資料"
@@ -115,7 +115,7 @@
       "before": "用之前",
       "after": "用之后",
       "old": "<p>雅婷你好，</p><p>周二（12/29）下午三点可以，那就把会议改到那天。</p><p>PPT 目前还没做完，我会尽快完成，预计[日期/时间]前先发给你看。如果有特别想先确认的部分，告诉我，我会优先处理。</p><p>谢谢！<br>Jo</p>",
-      "new": "好的，周二（12/29）下午三点可以。PPT还没做完，做好了再发你看。",
+      "new": "好的 周二下午三点可以<br>PPT还没做完 做好了再发你",
       "why": "因为你平常都这样回：「好的 晚点发」"
     },
     "flow": {
@@ -148,7 +148,7 @@
       "q7": "照你的口吻写草稿",
       "s7": "参考你以前怎么回这个人。<br>钱、日期、要不要答应，都由你决定。",
       "o7": "雅婷想改会议时间",
-      "r7": "好的，周二（12/29）下午三点可以。PPT 还没做完，做好了再发你看。",
+      "r7": "好的 周二下午三点可以<br>PPT还没做完 做好了再发你",
       "send": "你说「发送」才会发",
       "body": "",
       "hw": "参考的资料"

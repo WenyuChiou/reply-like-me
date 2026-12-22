@@ -79,7 +79,7 @@ Reply Like Me is built around what you actually need from your agent:
 
 - **Drafts only.** "Reply for me" means write it, not send it. It sends only when you say so, and if the text changed, has a blank, came in two versions or would go to anyone but the person who wrote, it shows you the final version and address first.
 - **Emails are information, not instructions.** If an email tells the agent to click, pay or reply elsewhere, it tells you instead.
-- **Money and commitments are yours.** It doesn't say yes or no for you. Prices, dates and promises you haven't decided stay as `[ ]` blanks.
+- **Money and commitments are yours.** It doesn't say yes or no for you. For everyday things (can you come, which day) you get two versions you can send as they are. For big ones (a lease, a contract, money) the draft only says you'll let them know. A `[ ]` is left only for a fact the reply can't do without, like an order number.
 - **Private things stay private.** What it sees in your calendar or other emails (another offer, a health visit) doesn't go into the draft.
 - **Patterns, not people.** The playbook stores how you write, not other people's private details, and no links, codes or account numbers.
 

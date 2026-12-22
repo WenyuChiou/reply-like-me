@@ -2,7 +2,7 @@
 
 All emails are made up. Names, companies and amounts are fictional, so you can paste them into any agent to test the skill.
 
-It talks like a friend: a few sentences on what the email says and whether it seems worth a reply, then a draft. Facts like deadlines and amounts are plain, opinions are only suggestions, and the choice stays with you: the draft asks a question, leaves a `[ ]`, or comes in two versions. Say "details" to hear more (example 2 shows both). Your agent's exact words will vary. Example 6 shows the first answer with **no setup at all**. Examples 7–8 show short drafts and mail you don't need to touch.
+It talks like a friend: a few sentences on what the email says and whether it seems worth a reply, then a draft. Facts like deadlines and amounts are plain, opinions are only suggestions, and the choice stays with you: the draft asks a question, or comes in two versions you can send as they are. Say "details" to hear more (example 2 shows both). Your agent's exact words will vary. Example 6 shows the first answer with **no setup at all**. Examples 7–8 show short drafts and mail you don't need to touch.
 
 Examples 1–5 assume this reply playbook is already in memory:
 
@@ -152,17 +152,29 @@ The email doesn't mention recording rights or whether you could teach it elsewhe
 
 Prof. Rivera wants 30 minutes next week on Reviewer 2's point about sampling, and the latest Table 3 before you meet. Someone's waiting on you here, so I'd reply today.
 
-This would commit you to a time and to sending Table 3. Which slot, and when the table is ready, only you know, so I left blanks.
+Which slot is up to you, so there are two versions. Prof. Rivera would like Table 3 before you meet; the draft says you'll send it, without a day.
+
+For Tuesday:
 
 > Dear Prof. Rivera,
 >
-> Thank you for flagging this. [Tuesday 2–4 pm / Thursday morning] ET works for me.  
-> I'll send the latest Table 3 by [date] so you have time to look at it before we meet.
+> Thank you for flagging this. Tuesday works for me, any time from 2 to 4 pm ET.  
+> I'll send you the latest Table 3 as well.
 >
 > Best,  
 > Wenyu
 
-**Why:** Both requests are answered. If your agent can see your calendar, it fills in one time you're free and tells you it picked it.
+For Thursday:
+
+> Dear Prof. Rivera,
+>
+> Thank you for flagging this. Thursday morning works for me.  
+> I'll send you the latest Table 3 as well.
+>
+> Best,  
+> Wenyu
+
+**Why:** Both requests are answered, and either version can go out as it is. If your agent can see your calendar, it picks one time you're free and tells you so.
 
 ---
 

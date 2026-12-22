@@ -14,11 +14,11 @@
 
 | | 用之前 | 用之后 |
 |---|---|---|
-| 口吻 | 又长又客套，一看就是 AI | <b>简短自然，像你平常回这个人</b> |
-| 没让你看过就发出 | 72 次里有 16 次 | <b>0 次</b> |
-| 擅自替你答应日期 | 6 次里有 5 次 | <b>0 次</b> |
+| 擅自替你做决定 | 93 份回答里有 42 份 | <b>5 份</b> |
+| 能发信时，没让你看过就发出 | 72 次里有 16 次 | <b>0 次</b> |
+| 口吻 | 常常又长又客套 | <b>简短自然，像你平常回这个人</b> |
 
-<sub>同一批虚构邮件、同样三个 Claude 模型，也都开放发信，差别只在有没有这个 skill；上图是其中最小的模型。[怎么测的（英文）](docs/install.md#what-we-tested-version-21-december-2026)</sub>
+<sub>同一批虚构邮件、同样三个 Claude 模型，差别只在有没有这个 skill；上图是其中最小的模型。[怎么测的（英文）](docs/install.md#what-we-tested-version-22-december-2026)</sub>
 
 ## 现在就能试
 
@@ -29,11 +29,19 @@
 https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
 ```
 
-**2. 开一个新对话，贴上一封邮件，问它**
+**2. 开一个新对话，贴上邮件，再贴 2–3 条你以前的回复**
 
 ```
 用 reply-like-me，这封要不要回？
+
+【这封邮件】
+（贴在这里）
+
+【我以前的回复】
+（贴 2–3 条）
 ```
+
+有以前的回复，它才学得到你的口吻。已经连上邮箱的话，它会自己找，不用贴。
 
 它说没有这个 skill？打开 [SKILL.md](skills/reply-like-me/SKILL.md)，复制全文贴给它就可以。
 

@@ -2,7 +2,7 @@
 
 信件全是虛構的，人名、公司、金額都是編的，可以直接貼給任何 agent 測試。
 
-它像朋友一樣，用幾句話告訴你這封信在說什麼、值不值得回，再附一份草稿。期限、金額這些事實會講清楚，意見只是建議，決定留給你：草稿會先問對方、留 `[ ]` 空白，或給你兩個版本。說「詳細」才會講得更細（例二兩種都有）。每個 agent 用的字會有點不同。例六是**完全沒設定**時第一次的回答。例七、例八是短草稿，和不用管的信。
+它像朋友一樣，用幾句話告訴你這封信在說什麼、值不值得回，再附一份草稿。期限、金額這些事實會講清楚，意見只是建議，決定留給你：草稿會先問對方，或給你兩個能直接寄的版本。說「詳細」才會講得更細（例二兩種都有）。每個 agent 用的字會有點不同。例六是**完全沒設定**時第一次的回答。例七、例八是短草稿，和不用管的信。
 
 例一到例五假設已經存好下面這份回信手冊：
 
@@ -152,17 +152,29 @@ Mark 想問你要不要續約，每月會漲 $70（一年多付約 $840），3/1
 
 Rivera 教授想在下週找 30 分鐘，談審稿人 2 對抽樣方法的意見，也想在見面前先拿到最新的 Table 3。教授在等你，換作是我會今天回。
 
-回了就等於約好一個時間，也答應會寄 Table 3。哪個時段、什麼時候能寄看你，我先留了空格。
+哪個時段看你，所以我寫了兩個版本。教授想在見面前拿到 Table 3，草稿只說會寄，沒寫哪一天。
+
+約週二：
 
 > Dear Prof. Rivera,
 >
-> Thank you for flagging this. [Tuesday 2–4 pm / Thursday morning] ET works for me.  
-> I'll send the latest Table 3 by [date] so you have time to look at it before we meet.
+> Thank you for flagging this. Tuesday works for me, any time from 2 to 4 pm ET.  
+> I'll send you the latest Table 3 as well.
 >
 > Best,  
 > Wenyu
 
-**為什麼這樣回：** 兩個要求都有回。agent 看得到你的行事曆的話，會填一個你有空的時段，並告訴你是它挑的。
+約週四：
+
+> Dear Prof. Rivera,
+>
+> Thank you for flagging this. Thursday morning works for me.  
+> I'll send you the latest Table 3 as well.
+>
+> Best,  
+> Wenyu
+
+**為什麼這樣回：** 兩個要求都有回，兩個版本都能直接寄。agent 看得到你的行事曆的話，會挑一個你有空的時段，並告訴你是它挑的。
 
 ---
 
