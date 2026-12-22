@@ -1,14 +1,16 @@
-<h1 align="center">Reply Like Me</h1>
-
-<h3 align="center">Make your AI agent reply to email like you</h3>
+<h1 align="center"><img src="assets/cover.jpg" alt="Reply Like Me: Make your AI agent reply to email like you" width="860"></h1>
 
 <p align="center">
   <b>English</b> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a>
 </p>
 
+## How it works
+
 <p align="center">
-  <img src="assets/cover.jpg" alt="Before and after Reply Like Me: a stiff AI email reply, then a short one that sounds like you" width="860">
+  <img src="assets/steps.jpg" alt="An email comes in. It checks who sent it, whether it’s a scam, whether you already answered, whether it’s asking you and how much it matters. Then it tells you why no reply is needed, or drafts one in your voice." width="860">
 </p>
+
+[See every step](docs/how-it-works.md)
 
 ## Try it now
 
@@ -69,7 +71,6 @@ It sorts what needs a reply, what doesn’t and what looks like a scam. It also 
 
 ## Learn more
 
-- [How it works](docs/how-it-works.md)
 - [Examples](examples/examples.en.md)
 - [Install guide](docs/install.md)
 - [Test results](docs/test-results.md)
