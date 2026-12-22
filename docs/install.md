@@ -69,7 +69,7 @@ If your agent can read your inbox but not your sent mail, it can't tell whether 
 
 ## Check it works
 
-1. Ask "What skills do you have?" and look for `reply-like-me`.
+1. Open a new chat, ask "What skills do you have?" and look for `reply-like-me`. "Saved!" in the same chat doesn't count.
 2. Paste example 2 from [the examples](../examples/examples.en.md) and ask "Should I reply?" You should get the short answer right away, with no questions first. A last line offering to match your voice from 3 replies is normal.
 3. If your mail is connected, ask about a real email you have already answered. It should say `Already done:` and where it saw that.
 4. Ask about an email where you were only copied. It should say no reply is needed.

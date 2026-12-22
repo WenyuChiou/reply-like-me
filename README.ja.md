@@ -36,9 +36,9 @@
 https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
 ```
 
-次に「どんなスキルがある？」と聞いて、`reply-like-me` があるか確認します。なければ [SKILL.md](skills/reply-like-me/SKILL.md) を開き、右上のコピーボタン（Copy raw file）で全文をコピーして貼り付けてください。
+次に**新しいチャットを開いて**「どんなスキルがある？」と聞き、`reply-like-me` があるか確認します。なければ [SKILL.md](skills/reply-like-me/SKILL.md) を開き、右上のコピーボタン（Copy raw file）で全文をコピーして貼り付けてください。
 
-**ご注意：** この 3 つには公式の「SKILL.md を取り込む」ボタンがまだなく、実際のアカウントでの動作も未確認です。新しいチャットでは最初に「reply-like-me を使って」と伝え、なければもう一度送ってください。スキルのアップロードが公式に案内されているのは、下の Claude、ChatGPT、Gemini です。
+**ご注意：** この 3 つには公式の「SKILL.md を取り込む」ボタンがまだなく、実際のアカウントでの動作も未確認です。新しいチャットでは毎回、最初に「reply-like-me を使って」と伝え、なければもう一度送ってください。このスキルがないエージェントは、「返信して」と言われるとそのまま送信することがあります。スキルのアップロードが公式に案内されているのは、下の Claude、ChatGPT、Gemini です。
 
 ### ファイルをアップロードできるアプリ
 

@@ -36,9 +36,9 @@ Save this as a skill named reply-like-me, exactly as written, and use it wheneve
 https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
 ```
 
-Then ask "What skills do you have?" and look for `reply-like-me`. Not there? Open [SKILL.md](skills/reply-like-me/SKILL.md), click the copy button at the top right (Copy raw file) and paste the whole text.
+Then **open a new chat**, ask "What skills do you have?" and look for `reply-like-me`. Not there? Open [SKILL.md](skills/reply-like-me/SKILL.md), click the copy button at the top right (Copy raw file) and paste the whole text.
 
-**Good to know:** these three have no official "import SKILL.md" button yet, and we haven't tested them in a live account. In a new chat, start with "Use reply-like-me"; if it's gone, send the message again. Uploading a skill is officially documented for Claude, ChatGPT and Gemini, below.
+**Good to know:** these three have no official "import SKILL.md" button yet, and we haven't tested them in a live account. Start every new chat with "Use reply-like-me"; if it's gone, send the message again. Without the skill, an agent told "reply for me" may just send something. Uploading a skill is officially documented for Claude, ChatGPT and Gemini, below.
 
 ### Apps with an upload button
 

@@ -30,7 +30,8 @@ nothing before answering unless you can't get the email or can't understand it.
 
 Their voice comes from the first of these you have:
 
-1. **A playbook in memory.** See "Optional: full playbook" below.
+1. **A playbook you saved:** `reply-playbook` in your memory, or `~/.agents/reply-playbook.md`.
+   See "Optional: full playbook" below.
 2. **Their sent mail.** Read their last 3–5 sent replies to this sender (or to similar
    senders). Copy how they write (greeting, wording, sign-off, length, language), never what
    those emails said. Skip ones an AI wrote, if you can tell.
@@ -129,7 +130,8 @@ Add: <item>?   (only when unsure; at most two)
   - `Heads-up: <what replying commits them to, or the deadline>` when the email involves money,
     a commitment or a deadline, or when a step above tells you to. Never guess how the other side will react.
   - `Couldn't check: <what>` when something you couldn't see could change the answer.
-  - `To: <name> only` when the email went to other people too. Default to the sender only.
+  - `To: <name> only` when the email went to other people too. Default to the sender only. If just
+    a few people were on it, name who that leaves out, so the user can choose to include them.
 
 | English | 繁體中文 | 简体中文 | 日本語 |
 |---|---|---|---|
@@ -180,9 +182,9 @@ skill a few times and you offer once.
    Store habits only, never what an email said.
 4. Mark each rule `[seen N]`. A rule the user confirms becomes `[confirmed]`.
 5. Show the user the 5 most important rules: "Are these right?" Their word overrides yours.
-6. **Save it** as `reply-playbook` where you'll still find it in a new chat: your memory, or a
-   file outside the current project. If you have neither, or files here disappear when the chat
-   ends, print the whole playbook in one code block and say "Save this and paste it back next time."
+6. **Save it** where you'll still find it in a new chat: your memory, as `reply-playbook`, or on
+   the user's own computer `~/.agents/reply-playbook.md`. Never put it in a project folder, where
+   it could get shared. If you have neither, or files here disappear when the chat ends, print the whole playbook in one code block and say "Save this and paste it back next time."
 
 Template:
 

@@ -36,9 +36,9 @@
 https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
 ```
 
-接着问它「你有哪些 skill？」，确认有 `reply-like-me`。没有的话，打开 [SKILL.md](skills/reply-like-me/SKILL.md)，点右上角的复制按钮（Copy raw file），把全文贴给它。
+接着**开一个新对话**，问它「你有哪些 skill？」，确认有 `reply-like-me`。没有的话，打开 [SKILL.md](skills/reply-like-me/SKILL.md)，点右上角的复制按钮（Copy raw file），把全文贴给它。
 
-**先知道：** 这三个还没有官方的「导入 SKILL.md」按钮，我们也还没用真实账号测过。开新对话时先说「用 reply-like-me」，它说没有就再发一次。官方写明可以上传 skill 的，是下面的 Claude、ChatGPT 和 Gemini。
+**先知道：** 这三个还没有官方的「导入 SKILL.md」按钮，我们也还没用真实账号测过。每次开新对话先说「用 reply-like-me」，它说没有就再发一次。没有这个 skill 的 agent，听到「帮我回」可能会直接发出去。官方写明可以上传 skill 的，是下面的 Claude、ChatGPT 和 Gemini。
 
 ### 可以上传文件的 app
 
