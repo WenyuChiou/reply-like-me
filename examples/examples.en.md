@@ -132,7 +132,7 @@ The email doesn't mention recording rights or whether you could teach it elsewhe
 > 林小姐您好，
 >
 > 謝謝您的邀請，也謝謝您對我們研究的肯定。  
-> 我對這個合作有興趣，想先多了解課程的形式和預期的學員背景。下週可以安排 30 分鐘線上會議，麻煩您提供幾個方便的時段（台灣時間），我再確認。
+> 我對這個合作有興趣，想先多了解課程的形式和預期的學員背景。下週可以約 30 分鐘線上聊聊，方便的話，可以給我幾個您可以的時段嗎（台灣時間）？
 >
 > Eric
 
@@ -179,14 +179,14 @@ The draft only sets up a call, so nothing is agreed; the split and recording rig
 > 林小姐您好，
 >
 > 謝謝您的邀請。我想先多了解課程形式和學員背景，再決定是否合作。  
-> 下週可以安排 30 分鐘線上會議，麻煩您提供幾個方便的時段，我再確認。
+> 下週可以約 30 分鐘線上聊聊，方便的話，可以給我幾個您可以的時段嗎？
 >
 > 謝謝，  
 > [your name]
 
 If you paste 3 replies you've written, I can match your voice.
 
-**Why:** It still answers right away. The style is neutral until it has seen how you write.
+**Why:** It still answers right away. The style is natural and polite until it has seen how you write.
 
 ---
 

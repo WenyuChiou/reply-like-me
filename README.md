@@ -41,7 +41,7 @@ Then **open a new chat**, ask "What skills do you have?" and look for `reply-lik
 
 **Good to know:**
 
-- Muse, dots and Grok Bot have no official "import SKILL.md" button yet. We tried dots in a live account with [made-up emails](docs/install.md#what-we-tested-version-19-december-2026) (latest: version 1.9); Muse and Grok Bot not yet with a recent version.
+- Muse, dots and Grok Bot have no official "import SKILL.md" button yet. We tried dots in a live account with [made-up emails](docs/install.md#what-we-tested-version-20-december-2026) (latest: version 1.9); Muse and Grok Bot not yet with a recent version.
 - Start every new chat with "Use reply-like-me"; if it's gone, send the message again. Without the skill, an agent told "reply for me" may just send something.
 - For dots, OpenAI's help covers only one way: [connecting a computer that has the skill](docs/install.md).
 
@@ -95,7 +95,8 @@ It works without this: just paste an email. If your agent can read your mail, it
 | It looks at | To find out | If it can't |
 |---|---|---|
 | The email and its thread | What they ask, and by when | It asks you to paste it |
-| Your sent mail | If you already replied, and how you write to them | Neutral style, or paste 3 of your replies |
+| Your sent mail | If you already replied, and how you write to them | It writes naturally and politely, or you paste 3 of your replies |
+| What your agent already knows about the sender, and your past emails | How much this person matters to you, and what's still open between you | It goes by the email |
 | Your calendar | If you're free on the dates in the email | It leaves a `[time]` blank |
 
 It uses only what your agent can already see, and it keeps private things (another offer, a health visit) out of the draft.
@@ -125,6 +126,7 @@ A plain "yes" would lock in the new rent, so this one just asks about the price.
 |---|---|
 | "Should I reply?" · "Reply for me" · "Reply like me" | Whether it seems worth a reply, why, and a draft |
 | "What does this email mean?" | What it means for you, and what's waiting on you |
+| "Which of these emails matter?" | The important ones first, with the reason, and the ones you can skip |
 | "Details" | Every request in the email, and what it couldn't check |
 | "Learn how I reply" | A short playbook of your style, for you to correct |
 | "Send it" | It sends right away only if your agent is allowed to, nothing changed, no blank is left and it goes only to the person who wrote. Otherwise it asks you to confirm first |
@@ -132,7 +134,7 @@ A plain "yes" would lock in the new rent, so this one just asks about the price.
 When you paste an email, include the sender's address, the recipients and the date. The answer will be more accurate. With your mail connected, just name the sender: "Should I reply to Mark?"
 
 <p align="center">
-  <img src="assets/flow.jpg" alt="How Reply Like Me works: you ask, it checks if the email is real, already handled, meant for you and yours to decide, then you get an answer and a draft" width="860">
+  <img src="assets/flow.jpg" alt="How Reply Like Me works: you ask, it checks if the email is real, already handled, meant for you, from someone who matters and yours to decide, then you get an answer and a draft" width="860">
 </p>
 
 ## FAQ

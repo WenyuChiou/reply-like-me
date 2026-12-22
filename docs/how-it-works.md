@@ -10,6 +10,7 @@
 
 | You want to | Say |
 |---|---|
+| Sort several emails | "Which of these matter?" · 「哪封重要？」 |
 | Check one email | "Should I reply?" · "What does this mean for me?" · 「要不要回？」 |
 | Get a draft | "Reply like me" · "Reply for me" · 「幫我回」「用我的口氣回」 |
 | See the full breakdown | "Details" · 「詳細」 |
@@ -19,7 +20,11 @@
 
 ## How it learns you
 
-**Nothing to set up.** On a new email it looks at your last 3–5 replies to that sender and copies your greeting, sign-off, length and language. If your agent can't read your sent mail, it still answers, in a neutral style, and offers once to match your voice if you paste 3 of your replies.
+**Nothing to set up.** On a new email it looks at your last 3–5 replies to that sender and copies your greeting, sign-off, length and language. If you've never written to that sender, it looks at your replies to similar people. If your agent can't read your sent mail, it still answers and offers once to match your voice if you paste 3 of your replies.
+
+**When there's nothing to copy, it still sounds like a person.** It reacts to what they wrote first, asks instead of instructing ("Could you send me your CV when you get a chance?", not "Please send your CV"), softens a no before saying it clearly, and links sentences with words like "so", "but" and "also". Your own habits always come first: if you write "yep, will do", so does the draft.
+
+**It uses what your agent already knows.** Memory, past emails and your calendar can show who this person is to you, how you usually treat their mail, and what's still open: "You usually answer Helen within the hour, and I can't find the budget you said you'd send by Dec 18." It tells you that, but doesn't put it in the draft on its own.
 
 **Says what you'd say, asks about the rest.** If you always ask or say something in this kind of email, it goes in the draft. If it isn't sure, the draft stays short and it offers it in one sentence: "I can also ask about … if you like."
 
@@ -45,8 +50,9 @@ It shows you the top 5 rules and asks if they're right. Your corrections always 
 | 2. Is it real? | The sender's actual address, scam signs, text aimed at AI | For a scam: the signs, that it would leave the email unanswered, and a safer way to ask. No draft. For hidden text: what it tried to make your agent do |
 | 3. Already done? | What you sent this person since the email came, "completed" notices, calendar | That it's done, and where it saw that. If it can't tell, it says so. A notice for a different form or term doesn't count |
 | 4. For you? | To, Cc or Bcc | That you can leave it, plus the task and date if everyone on the list has something to do. If everyone is asked to write back, a draft to the sender only |
-| 5. What's yours to decide? | Money, dates, commitments, which option | What a yes would commit you to, and a draft that commits you to nothing |
-| 6. Write it | Your past replies to this person | The draft, and at most two things it offers to add |
+| 5. How much does it matter? | What your agent knows about the sender, how you've treated their mail, what's still open, what's at stake | The reason it seems important or not, never a score |
+| 6. What's yours to decide? | Money, dates, commitments, which option | What a yes would commit you to, and a draft that commits you to nothing |
+| 7. Write it | Your past replies to this person | The draft, and at most two things it offers to add |
 
 It looks up only what the email needs. If something it couldn't see could change the answer, it tells you.
 
