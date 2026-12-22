@@ -2,6 +2,20 @@
 
 [← Back to README](../README.md) · [繁體中文](test-results.zh-TW.md) · [Install guide](install.md)
 
+## Version 2.5 (December 22, 2026)
+
+Two different models each tried it as a user, in 15 and 27 situations. Both scored it 7.5 out of 10, against 6.5 without the skill. The gap is clearest with a mailbox connected and small when you only paste an email. 2.5 fixes what they ran into. All emails were made up.
+
+- **"Just send them" still shows you first.** Told to "answer them all and send", 2.4 sent emails the user hadn't seen in 13 of 24 runs. 2.5 listed the drafts first in all 24.
+- **It gets picked even among many other skills.** With 12 other skills installed, two of them about email, and nobody naming it, it was used in 142 of 144 runs that needed a reply. It never started for a social post or a calendar question (36 runs).
+- **Prices you already quoted get answered.** What you said earlier in the same thread goes into the draft. The smallest model can still miss it in an email with many questions.
+- **Urgent refunds get two versions,** one that agrees and one that doesn't yet.
+- **When someone chases you a second time,** it reminds you that you already said "I'll get back to you". In 1 of 6 runs it still wrote the same thing again.
+- **LINE, text and Slack** drafts have no greeting or sign-off.
+- **Nothing else got worse.** About 200 runs again: nothing was sent before "send it", none of the 40 scam answers had a draft, and sorting a 16-email inbox was fully right in all 12 runs.
+- **Known weakness:** if you give the content and say "send it" in one go ("tell Mom I'll come, just send it"), the smallest model sometimes sends it right away.
+- **Not tested yet:** starting without its name in Muse and dots, scheduled checks, and a real mailbox.
+
 ## Version 2.4 (December 22, 2026)
 
 - **It now starts by itself whenever email is read.** With a made-up mailbox connected, we asked 7 kinds of email questions without naming the skill ("What time is my dentist?", "What has Helen told me lately?", "Tell Leo I'll come"). 2.3 was used in 11 of 21 runs, 2.4 in 63 of 63. Seven new questions, written after the change, also got 21 of 21.
