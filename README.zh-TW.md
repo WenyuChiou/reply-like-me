@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.zh-TW.jpg" alt="Reply Like Me：給 Muse、dots、Grok Bot、OpenClaw、Claude、Gemini 等 AI agent 用的回信 skill" width="860">
+  <img src="assets/cover.zh-TW.jpg" alt="Reply Like Me：給 Muse、dots、Grok Bot、Claude Duet、OpenClaw、Claude、Gemini 等 AI agent 用的回信 skill" width="860">
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 ## 1. 加到你的 agent
 
-平常用的是 Claude、ChatGPT 或 Gemini？直接看[可以上傳檔案的 app](#可以上傳檔案的-app)。
+平常用的是 Claude、Claude Duet、ChatGPT、Gemini、Perplexity、Copilot 或 Manus？直接看[可以上傳檔案的 app](#可以上傳檔案的-app)。
 
 ### 用聊天的 agent
 
@@ -28,8 +28,9 @@
 | <img src="assets/agents/muse.svg" alt="Muse 圖示" width="44"> | **Muse**（Meta Muse） | Meta 的個人 AI 助理，有自己的 app。[怎麼開始](https://www.meta.com/help/superintelligence/1331373868832401/) |
 | <img src="assets/agents/dots.svg" alt="OpenAI 圖示" width="44"> | **dots**（OpenAI dots） | OpenAI 在 ChatGPT 裡的隨時待命助理，要先建立一個，和一般 ChatGPT 對話不同。[怎麼開始](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) |
 | <img src="assets/agents/grok-bot.svg" alt="Grok Bot 圖示" width="44"> | **Grok Bot** | xAI 的隨時待命助理，和 Grok 聊天 app 是分開的。[怎麼開始](https://docs.x.ai/grok-bot/get-started) |
+| <img src="assets/agents/claude-duet.svg" alt="Claude Duet 圖示" width="44"> | **Claude Duet** | Anthropic 的隨時待命助理，有自己的 app。它會用你 Claude 帳號裡的 skill，所以[加到 Claude](#可以上傳檔案的-app) 就好。[怎麼開始](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) |
 
-把這段話傳給它：
+用 Muse、dots 或 Grok Bot，就把這段話傳給它：
 
 ```
 請把這份內容原封不動存成名叫 reply-like-me 的 skill，之後我問你信件的事就用它：
@@ -40,7 +41,7 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 
 **先知道：**
 
-- 這三個還沒有官方的「匯入 SKILL.md」按鈕，我們也還沒用真實帳號測過。
+- Muse、dots、Grok Bot 還沒有官方的「匯入 SKILL.md」按鈕，我們也還沒用真實帳號測過。
 - 每次開新對話先說「用 reply-like-me」，它說沒有就再傳一次。沒有這個 skill 的 agent，聽到「幫我回」可能會直接寄出。
 - dots 的官方文件目前只寫了另一種方式：[連一台已經裝好 skill 的電腦](docs/install.zh-TW.md)。
 
@@ -48,14 +49,18 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | 在哪裡上傳 |
 |:-:|---|---|
-| <img src="assets/agents/claude.svg" alt="Claude 圖示" width="44"> | **Claude**（網頁或電腦版） | Customize → Skills → **+** → Create skill → Upload a skill。新版介面：Plugins → Add → Upload skill |
+| <img src="assets/agents/claude.svg" alt="Claude 圖示" width="44"> | **Claude**（網頁或電腦版），**Claude Duet** 也用這個 | Plugins → Add → Upload skill（或 Upload plugin）。舊版介面：Customize → Skills → **+** → Create skill → Upload a skill |
 | <img src="assets/agents/chatgpt.svg" alt="ChatGPT 圖示" width="44"> | **ChatGPT** | Plugins → Skills → Add → Upload from your computer（看你的方案有沒有開放） |
-| <img src="assets/agents/gemini.svg" alt="Gemini 圖示" width="44"> | **Gemini**（網頁版） | Customize → Skills → Create → Upload（部分國家還沒有） |
+| <img src="assets/agents/gemini.svg" alt="Gemini 圖示" width="44"> | **Gemini**、**Gemini Spark**（網頁版） | 側邊欄的 Customize 或 Spark → Skills → Upload（部分國家還沒有） |
+| <img src="assets/agents/perplexity.svg" alt="Perplexity 圖示" width="44"> | **Perplexity Computer** | Plugins → Add custom → Upload plugin or skill |
+| <img src="assets/agents/copilot.svg" alt="Microsoft Copilot 圖示" width="44"> | **Microsoft Copilot Cowork** | Plugins → Add → Upload skill |
+| <img src="assets/agents/manus.svg" alt="Manus 圖示" width="44"> | **Manus**、**Cue**（Manus 的個人助理） | Skills → + Add → Upload a skill |
 
 打開 [SKILL.md](skills/reply-like-me/SKILL.md)，按右上角的下載鈕，再上傳那個檔案。
 
 - **Claude：** 先到 Settings → Capabilities 打開 code execution and file creation，才能上傳。
-- **ChatGPT：** 如果它只收 zip，建一個叫 `reply-like-me` 的資料夾，把檔案放進去，再壓縮。
+- **Manus，以及只收 zip 的 ChatGPT：** 建一個叫 `reply-like-me` 的資料夾，把檔案放進去，再壓縮。
+- **Cue：** 它的 skill 和 Manus 分開，要在 Cue 裡再加一次。
 
 這些步驟是照官方說明整理的，我們也還沒用真實帳號測過。
 
@@ -81,7 +86,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 這個安裝工具會送出匿名使用統計，[可以關掉](docs/install.zh-TW.md#指令裝在電腦上的-agent)。skill 本身不會送出任何東西。
 
-用的是 Muse Code、Perplexity、Copilot Cowork、Manus 或其他 agent？看[所有安裝方式](docs/install.zh-TW.md)，裡面也寫了哪些實際測過。
+用的是 Muse Code、Instinct、Poke 或其他 agent？看[所有安裝方式](docs/install.zh-TW.md)，裡面也寫了哪些實際測過。
 
 ## 2. 連信箱（可選）
 
@@ -154,4 +159,4 @@ Wenyu
 
 答得不對？把信改成虛構版本，[開一個 issue](https://github.com/WenyuChiou/reply-like-me/issues) 告訴我。
 
-授權：[MIT](LICENSE)。這是獨立專案，和文中提到的公司沒有合作或背書關係。名稱和標誌屬於各自的公司，只用來說明可以搭配哪些 agent。圖示來源：[Lobe Icons](https://github.com/lobehub/lobe-icons)（MIT）。
+授權：[MIT](LICENSE)。這是獨立專案，和文中提到的公司沒有合作或背書關係。名稱和標誌屬於各自的公司，只用來說明可以搭配哪些 agent。圖示來源：[Lobe Icons](https://github.com/lobehub/lobe-icons)（MIT）；Claude Duet 的圖示來自 [Anthropic 官網](https://claude.com/resources/articles/claude-duet-waitlist-lifted)。

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.ja.jpg" alt="Reply Like Me：Muse、dots、Grok Bot、OpenClaw、Claude、Gemini などの AI エージェント向けメール返信スキル" width="860">
+  <img src="assets/cover.ja.jpg" alt="Reply Like Me：Muse、dots、Grok Bot、Claude Duet、OpenClaw、Claude、Gemini などの AI エージェント向けメール返信スキル" width="860">
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 ## 1. エージェントに追加する
 
-普段 Claude、ChatGPT、Gemini を使っている方は、[ファイルをアップロードできるアプリ](#ファイルをアップロードできるアプリ)へどうぞ。
+普段 Claude、Claude Duet、ChatGPT、Gemini、Perplexity、Copilot、Manus を使っている方は、[ファイルをアップロードできるアプリ](#ファイルをアップロードできるアプリ)へどうぞ。
 
 ### チャットで使うエージェント
 
@@ -28,8 +28,9 @@
 | <img src="assets/agents/muse.svg" alt="Muse のロゴ" width="44"> | **Muse**（Meta Muse） | Meta のパーソナル AI エージェント。専用アプリがあります。[始め方](https://www.meta.com/help/superintelligence/1331373868832401/) |
 | <img src="assets/agents/dots.svg" alt="OpenAI のロゴ" width="44"> | **dots**（OpenAI dots） | ChatGPT の中で常に動く OpenAI のエージェント。普通のチャットとは別に、最初に作成します。[始め方](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) |
 | <img src="assets/agents/grok-bot.svg" alt="Grok Bot のロゴ" width="44"> | **Grok Bot** | xAI の常時稼働エージェント。Grok のチャットアプリとは別のものです。[始め方](https://docs.x.ai/grok-bot/get-started) |
+| <img src="assets/agents/claude-duet.svg" alt="Claude Duet のロゴ" width="44"> | **Claude Duet** | Anthropic の常時稼働エージェント。専用アプリがあります。Claude アカウントのスキルをそのまま使うので、[Claude に追加](#ファイルをアップロードできるアプリ)するだけです。[始め方](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) |
 
-このメッセージを送ってください：
+Muse、dots、Grok Bot には、このメッセージを送ってください：
 
 ```
 次の内容をそのまま reply-like-me という名前のスキルとして保存し、メールについて聞いたときは必ず使ってください：
@@ -40,7 +41,7 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 
 **ご注意：**
 
-- この 3 つには公式の「SKILL.md を取り込む」ボタンがまだなく、実際のアカウントでの動作も未確認です。
+- Muse、dots、Grok Bot には公式の「SKILL.md を取り込む」ボタンがまだなく、実際のアカウントでの動作も未確認です。
 - 新しいチャットでは毎回、最初に「reply-like-me を使って」と伝え、なければもう一度送ってください。このスキルがないエージェントは、「返信して」と言われるとそのまま送信することがあります。
 - dots の公式ヘルプにあるのは、[スキルを入れたパソコンをつなぐ方法](docs/install.md)（英語）だけです。
 
@@ -48,14 +49,18 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | アプリ | アップロードする場所 |
 |:-:|---|---|
-| <img src="assets/agents/claude.svg" alt="Claude のロゴ" width="44"> | **Claude**（Web またはデスクトップ） | Customize → Skills → **+** → Create skill → Upload a skill。新しい画面：Plugins → Add → Upload skill |
+| <img src="assets/agents/claude.svg" alt="Claude のロゴ" width="44"> | **Claude**（Web またはデスクトップ）。**Claude Duet** もここから | Plugins → Add → Upload skill（または Upload plugin）。以前の画面：Customize → Skills → **+** → Create skill → Upload a skill |
 | <img src="assets/agents/chatgpt.svg" alt="ChatGPT のロゴ" width="44"> | **ChatGPT** | Plugins → Skills → Add → Upload from your computer（プランによります） |
-| <img src="assets/agents/gemini.svg" alt="Gemini のロゴ" width="44"> | **Gemini**（Web） | Customize → Skills → Create → Upload（一部の国では未対応） |
+| <img src="assets/agents/gemini.svg" alt="Gemini のロゴ" width="44"> | **Gemini**、**Gemini Spark**（Web） | サイドバーの Customize または Spark → Skills → Upload（一部の国では未対応） |
+| <img src="assets/agents/perplexity.svg" alt="Perplexity のロゴ" width="44"> | **Perplexity Computer** | Plugins → Add custom → Upload plugin or skill |
+| <img src="assets/agents/copilot.svg" alt="Microsoft Copilot のロゴ" width="44"> | **Microsoft Copilot Cowork** | Plugins → Add → Upload skill |
+| <img src="assets/agents/manus.svg" alt="Manus のロゴ" width="44"> | **Manus**、**Cue**（Manus のパーソナルエージェント） | Skills → + Add → Upload a skill |
 
 [SKILL.md](skills/reply-like-me/SKILL.md) を開き、右上のダウンロードボタンで保存して、そのファイルをアップロードします。
 
 - **Claude：** 先に Settings → Capabilities で code execution and file creation をオンにします。
-- **ChatGPT：** zip しか受け付けない場合は、`reply-like-me` という名前のフォルダにファイルを入れて圧縮します。
+- **Manus と、zip しか受け付けない場合の ChatGPT：** `reply-like-me` という名前のフォルダにファイルを入れて圧縮します。
+- **Cue：** スキルは Manus と別に管理されるので、Cue の中でもう一度追加します。
 
 この手順は公式ヘルプをもとにまとめたもので、こちらも実際のアカウントでは未確認です。
 
@@ -81,7 +86,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 このインストーラーは匿名の利用統計を送信します。[オフにできます](docs/install.md#the-command-agents-on-your-computer)（英語）。スキル自体は何も送信しません。
 
-Muse Code、Perplexity、Copilot Cowork、Manus などを使っている場合は、[すべてのインストール方法](docs/install.md)（英語）をご覧ください。実際に試したものも載せています。
+Muse Code、Instinct、Poke などを使っている場合は、[すべてのインストール方法](docs/install.md)（英語）をご覧ください。実際に試したものも載せています。
 
 ## 2. メールをつなぐ（任意）
 
@@ -154,4 +159,4 @@ Wenyu
 
 答えが間違っていたら、メールを架空の内容に変えて [issue を作成](https://github.com/WenyuChiou/reply-like-me/issues)してください。
 
-ライセンス：[MIT](LICENSE)。独立したプロジェクトで、ここに挙げた企業との提携や推奨はありません。名称とロゴは各社のもので、対応エージェントを示すためだけに使っています。アイコン：[Lobe Icons](https://github.com/lobehub/lobe-icons)（MIT）。
+ライセンス：[MIT](LICENSE)。独立したプロジェクトで、ここに挙げた企業との提携や推奨はありません。名称とロゴは各社のもので、対応エージェントを示すためだけに使っています。アイコン：[Lobe Icons](https://github.com/lobehub/lobe-icons)（MIT）。Claude Duet のアイコンは [Anthropic 公式サイト](https://claude.com/resources/articles/claude-duet-waitlist-lifted)より。

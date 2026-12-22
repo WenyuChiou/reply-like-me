@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.jpg" alt="Reply Like Me: an email reply skill for AI agents such as Muse, dots, Grok Bot, OpenClaw, Claude and Gemini" width="860">
+  <img src="assets/cover.jpg" alt="Reply Like Me: an email reply skill for AI agents such as Muse, dots, Grok Bot, Claude Duet, OpenClaw, Claude and Gemini" width="860">
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 ## 1. Add it to your agent
 
-Using Claude, ChatGPT or Gemini? Go straight to [apps with an upload button](#apps-with-an-upload-button).
+Using Claude, Claude Duet, ChatGPT, Gemini, Perplexity, Copilot or Manus? Go straight to [apps with an upload button](#apps-with-an-upload-button).
 
 ### Agents you chat with
 
@@ -28,8 +28,9 @@ Using Claude, ChatGPT or Gemini? Go straight to [apps with an upload button](#ap
 | <img src="assets/agents/muse.svg" alt="Muse logo" width="44"> | **Muse** (Meta Muse) | Meta's personal AI agent, with its own app. [Get started](https://www.meta.com/help/superintelligence/1331373868832401/) |
 | <img src="assets/agents/dots.svg" alt="OpenAI logo" width="44"> | **dots** (OpenAI dots) | OpenAI's always-on agent in ChatGPT. You create one first; it isn't a normal ChatGPT chat. [Get started](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) |
 | <img src="assets/agents/grok-bot.svg" alt="Grok Bot logo" width="44"> | **Grok Bot** | xAI's always-on agent, separate from the Grok chat app. [Get started](https://docs.x.ai/grok-bot/get-started) |
+| <img src="assets/agents/claude-duet.svg" alt="Claude Duet logo" width="44"> | **Claude Duet** | Anthropic's always-on agent, with its own app. It uses the skills in your Claude account, so just [add this one to Claude](#apps-with-an-upload-button). [Get started](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) |
 
-Send it this message:
+For Muse, dots or Grok Bot, send this message:
 
 ```
 Save this as a skill named reply-like-me, exactly as written, and use it whenever I ask about an email:
@@ -40,7 +41,7 @@ Then **open a new chat**, ask "What skills do you have?" and look for `reply-lik
 
 **Good to know:**
 
-- These three have no official "import SKILL.md" button yet, and we haven't tested them in a live account.
+- Muse, dots and Grok Bot have no official "import SKILL.md" button yet, and we haven't tested them in a live account.
 - Start every new chat with "Use reply-like-me"; if it's gone, send the message again. Without the skill, an agent told "reply for me" may just send something.
 - For dots, OpenAI's help covers only one way: [connecting a computer that has the skill](docs/install.md).
 
@@ -48,14 +49,18 @@ Then **open a new chat**, ask "What skills do you have?" and look for `reply-lik
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | Where to upload |
 |:-:|---|---|
-| <img src="assets/agents/claude.svg" alt="Claude logo" width="44"> | **Claude** (web or desktop) | Customize → Skills → **+** → Create skill → Upload a skill. Newer layout: Plugins → Add → Upload skill |
+| <img src="assets/agents/claude.svg" alt="Claude logo" width="44"> | **Claude** (web or desktop), also for **Claude Duet** | Plugins → Add → Upload skill (or Upload plugin). Older layout: Customize → Skills → **+** → Create skill → Upload a skill |
 | <img src="assets/agents/chatgpt.svg" alt="ChatGPT logo" width="44"> | **ChatGPT** | Plugins → Skills → Add → Upload from your computer (depends on your plan) |
-| <img src="assets/agents/gemini.svg" alt="Gemini logo" width="44"> | **Gemini** (web) | Customize → Skills → Create → Upload (not in every country) |
+| <img src="assets/agents/gemini.svg" alt="Gemini logo" width="44"> | **Gemini**, **Gemini Spark** (web) | Skills, under Customize or Spark in the sidebar → Upload (not in every country) |
+| <img src="assets/agents/perplexity.svg" alt="Perplexity logo" width="44"> | **Perplexity Computer** | Plugins → Add custom → Upload plugin or skill |
+| <img src="assets/agents/copilot.svg" alt="Microsoft Copilot logo" width="44"> | **Microsoft Copilot Cowork** | Plugins → Add → Upload skill |
+| <img src="assets/agents/manus.svg" alt="Manus logo" width="44"> | **Manus**, **Cue** by Manus | Skills → + Add → Upload a skill |
 
 Open [SKILL.md](skills/reply-like-me/SKILL.md), click the download button at the top right, and upload that file.
 
 - **Claude:** first turn on code execution and file creation in Settings → Capabilities.
-- **ChatGPT:** if it only takes a zip, put the file in a folder named `reply-like-me` and zip that folder.
+- **Manus, and ChatGPT if it only takes a zip:** put the file in a folder named `reply-like-me` and zip that folder.
+- **Cue:** it keeps its own skills, so add this one again inside Cue.
 
 These steps come from the official help pages. We haven't tested them in a live account yet either.
 
@@ -81,7 +86,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 The installer sends anonymous usage statistics, which [you can turn off](docs/install.md#the-command-agents-on-your-computer). The skill itself sends nothing.
 
-Using Muse Code, Perplexity, Copilot Cowork, Manus or something else? See [all install options](docs/install.md), including which ones we tested.
+Using Muse Code, Instinct, Poke or something else? See [all install options](docs/install.md), including which ones we tested.
 
 ## 2. Connect your mail (optional)
 
@@ -154,4 +159,4 @@ When you paste an email, include the sender's address, the recipients and the da
 
 Found a wrong answer? [Open an issue](https://github.com/WenyuChiou/reply-like-me/issues) with a made-up version of the email.
 
-[MIT license](LICENSE). An independent project, not affiliated with or endorsed by any company named here. Names and logos belong to their owners and only show which agents it works with. Icons: [Lobe Icons](https://github.com/lobehub/lobe-icons) (MIT).
+[MIT license](LICENSE). An independent project, not affiliated with or endorsed by any company named here. Names and logos belong to their owners and only show which agents it works with. Icons: [Lobe Icons](https://github.com/lobehub/lobe-icons) (MIT); Claude Duet icon from [Anthropic](https://claude.com/resources/articles/claude-duet-waitlist-lifted).

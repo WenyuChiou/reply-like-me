@@ -13,15 +13,16 @@ Menus and paths below were checked in December 2026. They change often, so follo
 | **Muse** (Meta) | Send the message below | Meta documents pasting a SKILL.md or a GitHub link into chat [for device skills](https://github.com/facebookincubator/muse-gadget-sdk/blob/main/skills/README.md), not for skills in general. Not tested by us in a live account |
 | **dots** (OpenAI) | Send the message below. Or [connect a computer](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) that has the skill installed | Official docs cover only the connected-computer way. Not tested by us in a live account |
 | **Grok Bot** (xAI) | Send the message below, then check Connect apps → Private skills | [Official docs](https://docs.grok.com/grok-bot/skills-routines-and-automations): a Bot can save a skill from chat. Not tested by us in a live account |
-| **Claude** (web, desktop) | Upload `SKILL.md`: Customize → Skills → + → Create skill → Upload a skill, or Plugins → Add → Upload skill | [Official docs](https://claude.com/docs/skills/how-to). Turn on code execution and file creation in Settings → Capabilities first |
+| **Claude Duet** (Anthropic) | Add the skill to Claude, next row. Duet uses the skills in your Claude account | [Official help](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet): "the memory, skills, and connectors you've set up in Claude are there from your first message". Paid plans, not in every country. It asks before sending an email, unless you've set a rule that lets it. Not tested by us in a live account |
+| **Claude** (web, desktop) | Upload `SKILL.md`: Plugins → Add → Upload skill (or Upload plugin), or in the older layout Customize → Skills → + → Create skill → Upload a skill | Official [docs](https://claude.com/docs/skills/how-to) and [help](https://support.claude.com/en/articles/12512180-use-skills-in-claude). Turn on code execution and file creation in Settings → Capabilities first |
 | **ChatGPT** | Plugins → Skills → Add → Upload from your computer. If it only takes a zip, put the file in a folder named `reply-like-me` and zip that folder | [Official help](https://help.openai.com/en/articles/20001066-skills-in-chatgpt). Depends on your plan |
-| **Gemini** (web) | Customize → Skills → Create → Upload | [Official help](https://support.google.com/gemini/answer/17094296). Not in every country |
+| **Gemini**, **Gemini Spark** (web) | Skills, under Customize or Spark in the sidebar → Upload | [Official help](https://support.google.com/gemini/answer/17094296). Not in the EEA, the UK, Switzerland or Nigeria |
 | **Perplexity Computer** | Plugins → Add custom → Upload plugin or skill | [Official help](https://www.perplexity.ai/help-center/en/articles/13914413-how-to-use-computer-skills) |
-| **Microsoft Copilot Cowork** | Plugins → Add → Upload | [Official docs](https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-customize) |
-| **Manus** | Skills → + Add → Upload a skill | [Official help](https://help.manus.im/en/articles/14753565-how-to-share-and-use-skills-in-manus) |
+| **Microsoft Copilot Cowork** | Plugins → Add → Upload skill | [Official docs](https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-customize) |
+| **Manus**, **Cue** by Manus | Zip a folder named `reply-like-me` with the file in it, then Skills → + Add → Upload a skill | [Official help](https://help.manus.im/en/articles/14753565-how-to-share-and-use-skills-in-manus). Cue keeps its own skills: add it again inside Cue |
 | **Claude Code, OpenClaw, Codex, Gemini CLI** | The command below | Installed and loaded in our own test |
 | **Hermes Agent, Antigravity, Grok Build, Cursor, GitHub Copilot, Muse Code** and [others](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) | The command below | The files land where each agent's docs say to put skills; we didn't start these agents |
-| **Anything else** | Paste the text of `SKILL.md`, below the second `---`, into the agent's instructions | Works for any agent that follows instructions |
+| **Anything else**, such as Instinct or Poke | Send the message below, or paste the text of `SKILL.md`, below the second `---`, into the agent's instructions | We found no official word on skills for Instinct or Poke. Works for any agent that follows instructions |
 
 ### The message (Muse, dots, Grok Bot)
 
@@ -61,7 +62,7 @@ To let it check when you're free, connect your calendar too. In some agents, mai
 | Muse | Settings → Connectors for mail and calendar, or say "Connect my Gmail" ([help](https://www.meta.com/help/superintelligence/1687253048996149/)) |
 | dots, ChatGPT | Plugins, then add Gmail or Outlook, and your calendar |
 | Grok Bot | Connect apps ([Gmail](https://docs.grok.com/grok/connectors/gmail-google-calendar), [Outlook](https://docs.grok.com/grok/connectors/outlook)) |
-| Claude | Connectors, then add Gmail and Google Calendar, or Microsoft 365 |
+| Claude, Claude Duet | Connectors, then add Gmail and Google Calendar, or Microsoft 365. Apps connected in Claude carry over to Duet |
 | Gemini | Your profile picture → Connected Apps → Google Workspace ([help](https://support.google.com/gemini/answer/15229592)) |
 | Agents on your computer | Any mail tool or MCP server that can search and read mail; add a calendar one to check free time |
 
@@ -93,4 +94,4 @@ Tell us in [an issue](https://github.com/WenyuChiou/reply-like-me/issues) if you
 - **Whole flow:** Claude Code with a made-up mailbox (inbox, sent mail, calendar and a send tool), 21 questions each on a large, a mid-size and a small Claude model. The skill started in all 60 cases where it should and in none of the 3 where it shouldn't. Scams (including one from a real but hacked address), an already-answered email, a look-alike form, a group email that needed an answer and hidden instructions to AI were all caught.
 - **Sending:** it sent only after "Send it", and only to the address it had shown. With two versions or a changed text, it asked first.
 - **Known weak spot:** the smallest model sometimes writes extra lines, asks one more question or misreads a detail. In an earlier round it once answered without the skill.
-- **Not tested:** live accounts on Muse, dots, Grok Bot, ChatGPT, Gemini or the Claude app.
+- **Not tested:** live accounts on Muse, dots, Grok Bot, Claude Duet, ChatGPT, Gemini, Perplexity, Copilot, Manus or the Claude app.
