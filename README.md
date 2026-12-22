@@ -41,7 +41,7 @@ Then **open a new chat**, ask "What skills do you have?" and look for `reply-lik
 
 **Good to know:**
 
-- Muse, dots and Grok Bot have no official "import SKILL.md" button yet, and we haven't tested them in a live account.
+- Muse, dots and Grok Bot have no official "import SKILL.md" button yet. We tried dots in a live account (version 1.7, [four made-up emails](docs/install.md#what-we-tested-version-18-december-2026)); Muse and Grok Bot not yet with a recent version.
 - Start every new chat with "Use reply-like-me"; if it's gone, send the message again. Without the skill, an agent told "reply for me" may just send something.
 - For dots, OpenAI's help covers only one way: [connecting a computer that has the skill](docs/install.md).
 
