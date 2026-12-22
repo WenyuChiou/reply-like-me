@@ -7,7 +7,7 @@
 ## 仕組み
 
 <p align="center">
-  <img src="assets/steps.ja.jpg" alt="メールが届くと、だれからか、詐欺ではないか、もう返信したか、自分への質問か、どれくらい大事かを先に確認。返信が不要なら理由を伝え、必要ならあなたらしい下書きを作り、「送って」と言ったら送信します" width="860">
+  <img src="assets/steps.ja.jpg" alt="メールが届くと、だれからか、詐欺ではないか、もう返信したか、自分への質問か、どれくらい大事かを先に確認。返信が不要なら理由を伝え、必要ならあなたらしい下書きを2通り作り、「送って」と言ったら送信します" width="860">
 </p>
 
 [すべての手順を見る（図）](assets/flow.ja.jpg)
@@ -33,14 +33,14 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 
 <img src="assets/agents/chip-claude.svg" alt="Claude" height="28"> <img src="assets/agents/chip-claude-duet.svg" alt="Claude Duet" height="28"> <img src="assets/agents/chip-chatgpt.svg" alt="ChatGPT" height="28"> <img src="assets/agents/chip-gemini.svg" alt="Gemini" height="28">
 
-[SKILL.md](skills/reply-like-me/SKILL.md) をダウンロード（右上のボタン）してアップロードします。Claude は Plugins → Add → Upload skill です。[ほかのアプリ（英語）](docs/install.md#upload-it-to-an-app)
+[SKILL.md](skills/reply-like-me/SKILL.md) をダウンロード（右上のボタン）してアップロードします。Claude は Settings → Capabilities で code execution をオンにしてから、Plugins → Add → Upload skill へ。[ほかのアプリ（英語）](docs/install.md#upload-it-to-an-app)
 
 <img src="assets/agents/chip-openclaw.svg" alt="OpenClaw" height="28"> <img src="assets/agents/chip-claude-code.svg" alt="Claude Code" height="28"> <img src="assets/agents/chip-codex.svg" alt="Codex" height="28"> <img src="assets/agents/chip-cursor.svg" alt="Cursor" height="28">
 
 <details>
 <summary>コマンド 1 行で入れる</summary>
 
-[Node.js](https://nodejs.org) が必要です：
+[Node.js](https://nodejs.org) が必要です。ターミナルに貼り付けて、一覧から使うエージェントを選びます：
 
 ```bash
 npx skills@latest add WenyuChiou/reply-like-me -g
@@ -48,7 +48,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 </details>
 
-実際のアカウントで確認済みなのは Muse と dots です。[ほかのエージェントを使う場合（英語）](docs/install.md#which-way-for-which-agent)
+実際のアカウントで確認済みなのは Muse と dots です（2.5 まで）。[ほかのエージェントを使う場合（英語）](docs/install.md#which-way-for-which-agent)
 
 ### 2. 新しいチャットでメールを貼る
 

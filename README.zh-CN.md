@@ -7,7 +7,7 @@
 ## 怎么运作
 
 <p align="center">
-  <img src="assets/steps.zh-CN.jpg" alt="收到一封信后，先检查是谁发的、是不是诈骗、是不是回过了、是不是在问你、对你有多重要。不用回的会告诉你原因，要回的按你的口吻写草稿，你说「发送」才会发" width="860">
+  <img src="assets/steps.zh-CN.jpg" alt="收到一封信后，先检查是谁发的、是不是诈骗、是不是回过了、是不是在问你、对你有多重要。不用回的会告诉你原因，要回的按你的口吻写两种回法，你说「发送」才会发" width="860">
 </p>
 
 [看完整流程图](assets/flow.zh-CN.jpg)
@@ -32,14 +32,14 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 
 <img src="assets/agents/chip-claude.svg" alt="Claude" height="28"> <img src="assets/agents/chip-claude-duet.svg" alt="Claude Duet" height="28"> <img src="assets/agents/chip-chatgpt.svg" alt="ChatGPT" height="28"> <img src="assets/agents/chip-gemini.svg" alt="Gemini" height="28">
 
-下载 [SKILL.md](skills/reply-like-me/SKILL.md)（右上角的下载按钮），再上传。Claude 在 Plugins → Add → Upload skill，[其他 app 在这里（英文）](docs/install.md#upload-it-to-an-app)。
+下载 [SKILL.md](skills/reply-like-me/SKILL.md)（右上角的下载按钮），再上传。Claude 先到 Settings → Capabilities 打开 code execution，再到 Plugins → Add → Upload skill。[其他 app 在这里（英文）](docs/install.md#upload-it-to-an-app)。
 
 <img src="assets/agents/chip-openclaw.svg" alt="OpenClaw" height="28"> <img src="assets/agents/chip-claude-code.svg" alt="Claude Code" height="28"> <img src="assets/agents/chip-codex.svg" alt="Codex" height="28"> <img src="assets/agents/chip-cursor.svg" alt="Cursor" height="28">
 
 <details>
 <summary>用一行命令装</summary>
 
-需要 [Node.js](https://nodejs.org)：
+需要 [Node.js](https://nodejs.org)。打开终端贴上这行，再从列表选你的 agent：
 
 ```bash
 npx skills@latest add WenyuChiou/reply-like-me -g
@@ -47,7 +47,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 </details>
 
-目前用真实账号测过的是 Muse 和 dots。[用的是别的 agent？（英文）](docs/install.md#which-way-for-which-agent)
+目前用真实账号测过的是 Muse 和 dots，测到 2.5 版。[用的是别的 agent？（英文）](docs/install.md#which-way-for-which-agent)
 
 ### 2. 开一个新对话，贴上邮件
 

@@ -39,7 +39,7 @@
       "r6": "Not interested? You can skip it",
       "q7": "Draft it in your voice",
       "s7": "Based on how you usually write to them.<br>Money, dates and yes or no are up to you.",
-      "o7": "Ben wants to move a meeting",
+      "o7": "Ben wants to move a meeting. If yes:",
       "r7": "yep tuesday at 3 works for me. slides aren’t finished yet, i’ll send them over once they’re ready",
       "send": "It’s sent only when you say “send it”",
       "body": "",
@@ -64,9 +64,10 @@
       "no": "No need to reply",
       "nor": "It tells you why",
       "yes": "Worth a reply",
-      "draft": "yep tuesday at 3 works for me",
-      "send": "Sent only when you<br>say “send it”",
-      "how": "Drafted in your voice"
+      "draft": "yep tuesday at 3 works",
+      "send": "Sent only when you say<br>“send it”",
+      "how": "Yes and no, in your voice",
+      "draft2": "sorry can’t do tuesday"
     }
   },
   "zh-TW": {
@@ -76,7 +77,7 @@
     "cover": {
       "before": "用之前",
       "after": "用之後",
-      "old": "雅婷你好，<br>週二（12/29）下午三點可以，會議就改到那天。<br>簡報我還沒做完，目前還在整理中，完成後再先給你看……",
+      "old": "雅婷你好，<br>週二（12/29）下午三點可以，會議就改到那天。<br>簡報我還沒做完，目前還在整理中……",
       "new": "好喔 週二下午三點可以<br>簡報還沒做完 好了再傳給你",
       "head": "讓 AI agent 像你一樣回信"
     },
@@ -109,7 +110,7 @@
       "r6": "沒興趣的話，可以不回",
       "q7": "照你的口吻寫草稿",
       "s7": "參考你以前怎麼回這個人。<br>錢、日期、要不要答應，都由你決定。",
-      "o7": "雅婷想改會議時間",
+      "o7": "雅婷想改會議時間，答應的版本",
       "r7": "好喔 週二下午三點可以<br>簡報還沒做完 好了再傳給你",
       "send": "你說「寄出」才會寄",
       "body": "",
@@ -127,9 +128,10 @@
       "no": "不用回",
       "nor": "告訴你原因",
       "yes": "要回",
-      "draft": "好喔<br>週二下午三點可以",
+      "draft": "好喔 週二下午三點可以",
       "send": "你說「寄出」才會寄",
-      "how": "照你的口吻寫草稿"
+      "how": "照你的口吻寫兩種回法",
+      "draft2": "週二我不行 改天可以嗎"
     }
   },
   "zh-CN": {
@@ -172,7 +174,7 @@
       "r6": "没兴趣的话，可以不回",
       "q7": "照你的口吻写草稿",
       "s7": "参考你以前怎么回这个人。<br>钱、日期、要不要答应，都由你决定。",
-      "o7": "雅婷想改会议时间",
+      "o7": "雅婷想改会议时间，答应的版本",
       "r7": "好的 周二下午三点可以<br>PPT还没做完 做好了再发你",
       "send": "你说「发送」才会发",
       "body": "",
@@ -190,9 +192,10 @@
       "no": "不用回",
       "nor": "告诉你原因",
       "yes": "要回",
-      "draft": "好的<br>周二下午三点可以",
+      "draft": "好的 周二下午三点可以",
       "send": "你说「发送」才会发",
-      "how": "按你的口吻写草稿"
+      "how": "按你的口吻写两种回法",
+      "draft2": "周二我不行 改天可以吗"
     }
   },
   "ja": {
@@ -235,7 +238,7 @@
       "r6": "興味がなければ返信は不要です",
       "q7": "あなたの口調で下書きを書く",
       "s7": "その相手への以前の返信が手本。お金、日程、受けるかどうかは、あなたが決めます。",
-      "o7": "美咲さんが打ち合わせを変更したい",
+      "o7": "美咲さんが打ち合わせを変更したい（OK の場合）",
       "r7": "了解！火曜の15時で大丈夫だよ。<br>資料はまだ準備中で、<br>できたら送るね。",
       "send": "「送って」と言ってから送信します",
       "body": "",
@@ -253,9 +256,10 @@
       "no": "返信は不要",
       "nor": "理由も伝えます",
       "yes": "返信が必要",
-      "draft": "了解！火曜の15時で<br>大丈夫だよ。",
+      "draft": "了解！火曜15時で大丈夫",
       "send": "「送って」と言ったら送信",
-      "how": "あなたらしい下書き"
+      "how": "あなたらしい2通りの下書き",
+      "draft2": "ごめん、火曜は難しい"
     }
   }
 }
