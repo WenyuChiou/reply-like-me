@@ -41,7 +41,7 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 
 **先知道：**
 
-- Muse、dots、Grok Bot 还没有官方的「导入 SKILL.md」按钮。dots 用真实账号测过（1.8 版，[4 封虚构信](docs/install.md#what-we-tested-version-19-december-2026)，英文）；Muse 和 Grok Bot 的新版还没测。
+- Muse、dots、Grok Bot 还没有官方的「导入 SKILL.md」按钮。dots 用真实账号测过[虚构信](docs/install.md#what-we-tested-version-19-december-2026)（最近一次是 1.9 版，链接为英文）；Muse 和 Grok Bot 的新版还没测。
 - 每次开新对话先说「用 reply-like-me」，它说没有就再发一次。没有这个 skill 的 agent，听到「帮我回」可能会直接发出去。
 - dots 的官方文档目前只写了另一种方式：[连一台已经装好 skill 的电脑](docs/install.md)（英文）。
 

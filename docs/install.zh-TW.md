@@ -11,7 +11,7 @@ Reply Like Me 只有一個檔案：[`skills/reply-like-me/SKILL.md`](../skills/r
 | Agent | 怎麼加 | 依據 |
 |---|---|---|
 | **Muse**（Meta） | 傳下面那段話 | Meta 的文件只寫了[裝置用的 skill](https://github.com/facebookincubator/muse-gadget-sdk/blob/main/skills/README.md) 可以在聊天裡貼 SKILL.md 或 GitHub 連結，沒有寫一般 skill。我們還沒用真實帳號測過 |
-| **dots**（OpenAI） | 傳下面那段話；或[連一台電腦](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot)，那台電腦要裝好這個 skill | 官方文件只寫了連電腦的方式。傳那段話的方式，用真實帳號試過可以（1.8 版） |
+| **dots**（OpenAI） | 傳下面那段話；或[連一台電腦](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot)，那台電腦要裝好這個 skill | 官方文件只寫了連電腦的方式。傳那段話的方式，用真實帳號試過可以（最近一次是 1.9 版） |
 | **Grok Bot**（xAI） | 傳下面那段話，再到 Connect apps → Private skills 確認 | [官方文件](https://docs.grok.com/grok-bot/skills-routines-and-automations)寫了 Bot 可以從聊天存 skill。還沒用真實帳號測過 |
 | **Claude Duet**（Anthropic） | 照下一列加到 Claude 就好，Duet 會用你 Claude 帳號裡的 skill | [官方說明](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)寫了：你在 Claude 設好的記憶、skill 和連接，Duet 一開始就有。要付費方案，部分國家還沒有。它寄信前會先問你，除非你設過規則讓它不用問。還沒用真實帳號測過 |
 | **Claude**（網頁、電腦版） | 上傳 `SKILL.md`：Plugins → Add → Upload skill（或 Upload plugin）；舊版介面是 Customize → Skills → + → Create skill → Upload a skill | 官方[文件](https://claude.com/docs/skills/how-to)和[說明](https://support.claude.com/en/articles/12512180-use-skills-in-claude)。先到 Settings → Capabilities 打開 code execution and file creation |
@@ -93,6 +93,6 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 - **讀得到：** 用上面的指令安裝後，Claude Code、OpenClaw 2026.9.2、Codex 0.179.0、Gemini CLI 都列得出這個 skill（用 1.3 版測的，之後檔案位置和格式沒變）。
 - **整個流程：** 在 Claude Code 接一個虛構信箱（收件匣、寄件備份、行事曆、寄信工具），用大、中、小三個 Claude 模型各問 23 題。該啟動的 66 次都有啟動，不該啟動的 3 次都沒有。沒有一份草稿替使用者答應他沒說過的日期。詐騙信（包括地址是真的、但帳號被盜的）、已經回過的信、名稱相似的表單、要大家回信的群發信、藏了 AI 指令的信都有分辨出來。
 - **寄出：** 說了「寄出」才寄，而且只寄到它先列給你看的地址。給了兩個版本或內容改過時，都會先問。
-- **dots 真實帳號：** 1.8 版，從上面的連結加入，在原本的對話裡測 4 封虛構信，4 封都符合預期。1.7 版的兩個問題（草稿寫了使用者沒說過的回覆日期、長句不會換行）都沒再出現。小地方：草稿段落之間的空行沒有顯示出來，1.9 版改了草稿的排法來修正，還沒在 dots 重測。新對話和真實的信還沒試。
+- **dots 真實帳號：** 1.8 版，從上面的連結加入，在原本的對話裡測 4 封虛構信，4 封都符合預期。1.7 版的兩個問題（草稿寫了使用者沒說過的回覆日期、長句不會換行）都沒再出現。當時草稿段落之間的空行沒有顯示出來，所以 1.9 版改了草稿的排法。1.9 版用 1 封虛構信重測：空行都在，草稿也沒有替使用者答應回覆日期。新對話和真實的信還沒試。
 - **已知弱點：** 最小的模型有時話會多一點、看錯細節、還是寫出「不要……」這種命令句，或用簡體問卻回繁體。前幾輪測試中，它偶爾沒用這個 skill 就直接回答可疑信。這次用可疑信多測 22 次，有 1 次沒用這個 skill，而且附了草稿（信裡藏的指令它沒有照做）。連了信箱時，中等的模型偶爾會還沒寫草稿就停下來（39 次有 1 次），再問一次就會接著寫。
 - **還沒測：** Muse（新版）、Grok Bot、Claude Duet、ChatGPT、Gemini、Perplexity、Copilot、Manus、Claude app 的真實帳號。
