@@ -40,7 +40,7 @@ It says it doesn’t have that skill? Open [SKILL.md](skills/reply-like-me/SKILL
 ## How it works
 
 <p align="center">
-  <img src="assets/flow.jpg" alt="How Reply Like Me works: it reads the email, checks who sent it, whether it is real, already handled, meant for you and how much it matters, then writes a draft in your voice. A scam, an email you already answered, one you were only copied on and a sales email stop along the way" width="860">
+  <img src="assets/flow.jpg" alt="How Reply Like Me works: it gets the background, finds out who sent the email, checks for a scam, sees if it is already handled and if it is asking you, works out how much it matters, then drafts a reply in your voice" width="860">
 </p>
 
 ## Which agent do you use?

@@ -40,7 +40,7 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 ## 它是怎么设计的
 
 <p align="center">
-  <img src="assets/flow.zh-CN.jpg" alt="Reply Like Me 的流程：读邮件、这个人是谁、是真的吗、处理过了吗、是问你的吗、对你多重要，最后照你的口气写草稿。诈骗、已经回过、只是抄送和推销的邮件，会在途中停下" width="860">
+  <img src="assets/flow.zh-CN.jpg" alt="Reply Like Me 的流程：先了解背景，确认发件人是谁、是不是诈骗、是不是处理过了、是不是在问你，判断对你有多重要，最后照你的口气写草稿" width="860">
 </p>
 
 ## 你用哪个 agent？
