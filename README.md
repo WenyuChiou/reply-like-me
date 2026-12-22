@@ -38,7 +38,11 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 
 Then **open a new chat**, ask "What skills do you have?" and look for `reply-like-me`. Not there? Open [SKILL.md](skills/reply-like-me/SKILL.md), click the copy button at the top right (Copy raw file) and paste the whole text.
 
-**Good to know:** these three have no official "import SKILL.md" button yet, and we haven't tested them in a live account. OpenAI's help covers only one way for dots: [connecting a computer that has the skill](docs/install.md). Start every new chat with "Use reply-like-me"; if it's gone, send the message again. Without the skill, an agent told "reply for me" may just send something. Uploading a skill is officially documented for Claude, ChatGPT and Gemini, below.
+**Good to know:**
+
+- These three have no official "import SKILL.md" button yet, and we haven't tested them in a live account.
+- Start every new chat with "Use reply-like-me"; if it's gone, send the message again. Without the skill, an agent told "reply for me" may just send something.
+- For dots, OpenAI's help covers only one way: [connecting a computer that has the skill](docs/install.md).
 
 ### Apps with an upload button
 
