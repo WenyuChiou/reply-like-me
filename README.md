@@ -7,7 +7,7 @@
 ## How it works
 
 <p align="center">
-  <img src="assets/steps.jpg" alt="An email comes in. It checks who sent it, whether it’s a scam, whether you already answered, whether it’s asking you and how much it matters. Then it tells you why no reply is needed, or drafts one in your voice." width="860">
+  <img src="assets/steps.jpg" alt="An email comes in. It checks who sent it, whether it’s a scam, whether you already answered, whether it’s asking you and how much it matters. Then it tells you why no reply is needed, or drafts a yes and a no in your voice." width="860">
 </p>
 
 [See every step](docs/how-it-works.md)
@@ -31,14 +31,14 @@ even if I don’t name it. Please remember that too.
 
 <img src="assets/agents/chip-claude.svg" alt="Claude" height="28"> <img src="assets/agents/chip-claude-duet.svg" alt="Claude Duet" height="28"> <img src="assets/agents/chip-chatgpt.svg" alt="ChatGPT" height="28"> <img src="assets/agents/chip-gemini.svg" alt="Gemini" height="28">
 
-Download [SKILL.md](skills/reply-like-me/SKILL.md) (button at the top right), then upload it. In Claude: Plugins → Add → Upload skill. [Other apps](docs/install.md#upload-it-to-an-app)
+Download [SKILL.md](skills/reply-like-me/SKILL.md) (button at the top right), then upload it. In Claude, turn on code execution in Settings → Capabilities, then go to Plugins → Add → Upload skill. [Other apps](docs/install.md#upload-it-to-an-app)
 
 <img src="assets/agents/chip-openclaw.svg" alt="OpenClaw" height="28"> <img src="assets/agents/chip-claude-code.svg" alt="Claude Code" height="28"> <img src="assets/agents/chip-codex.svg" alt="Codex" height="28"> <img src="assets/agents/chip-cursor.svg" alt="Cursor" height="28">
 
 <details>
 <summary>Install with one command</summary>
 
-Needs [Node.js](https://nodejs.org):
+Needs [Node.js](https://nodejs.org). Paste this into your terminal, then choose your agent from the list:
 
 ```bash
 npx skills@latest add WenyuChiou/reply-like-me -g
@@ -46,7 +46,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 </details>
 
-Tested so far in live Muse and dots accounts. [Using another agent?](docs/install.md#which-way-for-which-agent)
+Tested in live Muse and dots accounts, up to version 2.5. [Using another agent?](docs/install.md#which-way-for-which-agent)
 
 ### 2. Open a new chat and paste an email
 

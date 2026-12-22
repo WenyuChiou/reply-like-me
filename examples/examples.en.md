@@ -1,6 +1,6 @@
 # Reply Like Me: examples
 
-All emails are made up. Names, companies and amounts are fictional, so you can paste them into any agent to test the skill.
+All emails are made up. Names, companies and amounts are fictional (the user is named after the author), so you can paste them into any agent to test the skill.
 
 It talks like a friend: a few sentences on what the email says and whether it seems worth a reply, then a draft. Facts like deadlines and amounts are plain, opinions are only suggestions, and the choice stays with you: the draft asks a question, or comes in two versions you can send as they are. Say "details" to hear more (example 2 shows both). Your agent's exact words will vary. Example 6 shows the first answer with **no setup at all**. Examples 7–8 show short drafts and mail you don't need to touch.
 

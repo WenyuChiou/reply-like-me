@@ -15,7 +15,7 @@ Menus and paths below were checked in December 2026. They change often, so follo
 | **Claude Code, OpenClaw, Codex, Gemini CLI, Cursor, GitHub Copilot, Antigravity, Hermes Agent, Grok Build, Muse Code** and [others on your computer](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) | [Run one command](#the-command-agents-on-your-computer) |
 | **Anything else**, such as Instinct or Poke | Send the message, or paste the text of `SKILL.md`, below the second `---`, into the agent's instructions. We found no official word on skills for these two |
 
-Muse and dots were tested in live accounts. Claude Code, OpenClaw, Codex and Gemini CLI were installed and could read the skill. The rest follow the official instructions and haven't been tested yet.
+Muse and dots were tested in live accounts, up to version 2.5. In a live Claude Duet account the skill was tried by reading the file, not installed. Claude Code, OpenClaw, Codex and Gemini CLI were installed and could read the skill. The rest follow the official instructions and haven't been tested yet.
 
 ### Upload it to an app
 
@@ -95,7 +95,7 @@ To let it check when you're free, connect your calendar too. In some agents, mai
 | Gemini | Your profile picture → Connected Apps → Google Workspace ([help](https://support.google.com/gemini/answer/15229592)) |
 | Agents on your computer | Any mail tool or MCP server that can search and read mail; add a calendar one to check free time |
 
-If your agent can read your inbox but not your sent mail, it can't tell whether you already replied. It should then say so in its answer.
+If your agent can read your inbox but not your sent mail, it can't tell whether you already replied. It mentions this when the email hints that you did.
 
 ## Update or remove it
 

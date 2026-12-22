@@ -1,6 +1,6 @@
 # Examples
 
-Eight before/after examples. All emails are fictional.
+Eight examples. All emails are fictional.
 
 - [English](examples.en.md)
 - [繁體中文](examples.zh-TW.md)
@@ -8,7 +8,7 @@ Eight before/after examples. All emails are fictional.
 | # | Situation | Reply? | Key point |
 |---|---|---|---|
 | 1 | Friend's wedding invite | Yes, this week | Two versions: going is your call |
-| 2 | Landlord raises the rent | Yes, ask first | Quick mode and full mode side by side |
+| 2 | Landlord raises the rent | Yes, ask first | Short answer and “details” side by side |
 | 3 | Gym auto-renewal | No | One line, plus "decide by Jan 25" |
 | 4 | Cold offer to teach a course | Yes, this week | Call first, no money talk |
 | 5 | Professor asks for a meeting | Yes, today | Both requests in one short draft |

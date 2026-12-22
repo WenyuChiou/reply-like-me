@@ -11,10 +11,10 @@ body { height: 640px; padding: 0 38px; display: grid; grid-template-columns: 276
 .outs { display: grid; gap: 34px; }
 .no { background: #d9dbe6; color: #2c3044; padding: 26px 30px; } .no strong, .yes strong { display: block; font-size: 38px; line-height: 1.25; font-weight: 700; } .no span, .yes span { font-size: 31px; line-height: 1.35; font-weight: 500; }
 .yes { background: #fff; color: #15123f; padding: 26px 30px 28px; box-shadow: 0 0 0 5px #ff9ec4, 0 16px 40px rgba(0,0,0,.4); }
-.yes p { font-size: 33px; line-height: 1.4; font-weight: 600; margin: 12px 0 12px; padding: 14px 18px; background: #f3f0ff; border-radius: 16px; } .yes em { font-style: normal; font-size: 28px; line-height: 1.3; font-weight: 700; color: #5b43d6; display: block; }
+.yes p { font-size: 33px; line-height: 1.4; font-weight: 600; margin: 12px 0; padding: 11px 18px; white-space: nowrap; background: #f3f0ff; border-radius: 16px; } .yes em { font-style: normal; font-size: 28px; line-height: 1.3; font-weight: 700; color: #5b43d6; display: block; }
 .arrow::before, .arrow::after { content: ""; position: absolute; top: 50%; }
 .arrow::before { left: -58px; width: 32px; height: 7px; margin-top: -3.5px; background: var(--c); } .arrow::after { left: -28px; border: 14px solid transparent; border-left: 20px solid var(--c); border-right: 0; margin-top: -14px; }
-html[lang="en"] .check li { font-size: 31px; } html[lang="ja"] .yes p { font-size: 29px; } html[lang="ja"] .check li { font-size: 32px; }
+html[lang="en"] .check li { font-size: 31px; } .yes p { font-size: 30px; } html[lang="en"] .yes p { font-size: 28px; } html[lang="ja"] .yes p { font-size: 28px; } html[lang="ja"] .yes span, html[lang="en"] .yes span { font-size: 27px; } html[lang="ja"] .check li { font-size: 32px; }
 </style></head><body>
 <div class="box mail" data-fit="mail"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.4"/><path d="M3.5 7.5l8.5 6 8.5-6"/></svg><div class="lab">{{l1}}</div><p>{{mail}}</p></div>
 <div class="box check arrow" style="--c:#c9beff" data-fit="check"><div class="lab">{{l2}}</div><ul>
@@ -25,6 +25,6 @@ html[lang="en"] .check li { font-size: 31px; } html[lang="ja"] .yes p { font-siz
 <li><svg viewBox="0 0 24 24"><path d="M4 12.5l5.5 5.5L20 7"/></svg>{{c5}}</li></ul></div>
 <div class="outs">
 <div class="box no arrow" style="--c:#d9dbe6" data-fit="no"><strong>{{no}}</strong><span>{{nor}}</span></div>
-<div class="box yes arrow" style="--c:#ff9ec4" data-fit="yes"><strong>{{yes}}</strong><span>{{how}}</span><p>{{draft}}</p><em>{{send}}</em></div>
+<div class="box yes arrow" style="--c:#ff9ec4" data-fit="yes"><strong>{{yes}}</strong><span>{{how}}</span><p>{{draft}}</p><p>{{draft2}}</p><em>{{send}}</em></div>
 </div>
 </body></html>

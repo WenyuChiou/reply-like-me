@@ -15,7 +15,7 @@ Reply Like Me 只有一個檔案：[`skills/reply-like-me/SKILL.md`](../skills/r
 | **Claude Code、OpenClaw、Codex、Gemini CLI、Cursor、GitHub Copilot、Antigravity、Hermes Agent、Grok Build、Muse Code** 和[其他裝在電腦上的](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) | [跑一行指令](#指令裝在電腦上的-agent) |
 | **其他**，例如 Instinct、Poke | 傳那段話，或把 `SKILL.md` 第二個 `---` 以下的文字貼進 agent 的指示。我們找不到官方寫能不能加 skill |
 
-用真實帳號測過的是 Muse 和 dots。Claude Code、OpenClaw、Codex、Gemini CLI 實際裝過，確認讀得到。其他的照官方說明寫，還沒測。
+Muse 和 dots 用真實帳號測過，測到 2.5 版。Claude Duet 也用真實帳號試過，但只是讓它讀檔案，沒有安裝。Claude Code、OpenClaw、Codex、Gemini CLI 實際裝過，確認讀得到。其他的照官方說明寫，還沒測。
 
 ### 上傳到 app
 
@@ -95,7 +95,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 | Gemini | 點你的大頭照 → Connected Apps → Google Workspace（[說明](https://support.google.com/gemini/answer/15229592)） |
 | 裝在電腦上的 agent | 任何能搜尋和讀信的工具或 MCP server；想查空檔，再加一個行事曆的 |
 
-如果 agent 只讀得到收件匣、讀不到你寄出的信，它就沒辦法知道你回過了沒，這時它應該直接跟你說它看不到。
+如果 agent 只讀得到收件匣、讀不到你寄出的信，它就沒辦法知道你回過了沒，信裡看起來像你回過了，它才會提醒你。
 
 ## 更新或移除
 
