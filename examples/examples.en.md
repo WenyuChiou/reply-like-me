@@ -42,8 +42,8 @@ Examples 1–5 assume this reply playbook is already in memory:
 > If you're in the US we totally get it, no pressure~
 
 ```
-Reply this week: a close friend's wedding on March 21; the form is due Jan 31.
-Stance: warm congratulations; you decide: go or not, and whether to send a gift.
+Needs a reply this week: a close friend's wedding on March 21; the form is due Jan 31.
+Stance: warm congratulations; your call: go or not, and whether to send a gift.
 Heads-up: either version is your RSVP; plus-one and vegetarian still go in the form.
 Draft (going):
 恭喜你們！！🎉 好替你們開心
@@ -52,10 +52,10 @@ Draft (going):
 Draft (not going):
 恭喜你們！！🎉 好替你們開心
 可惜 3/21 我沒辦法到 😢 記得多拍照給我看！
-Add: a line about a gift?
+Could add: a line about a gift
 ```
 
-Going or not is your decision, so you get both. It doesn't make up a reason for you, and the gift is only a question.
+Going or not is your decision, so you get both. It doesn't make up a reason for you, and the gift is only a suggestion.
 
 ---
 
@@ -70,9 +70,9 @@ Going or not is your decision, so you get both. It doesn't make up a reason for 
 **Quick mode** (default):
 
 ```
-Reply before March 15: the landlord says rent goes up $70/month (about $840 a year) if you renew.
-Stance: ask about the rate first; you decide: stay or go, and your ceiling.
-Heads-up: answer by March 15; this reply commits you to nothing.
+Needs a reply before March 15: the landlord says rent goes up $70/month (about $840 a year) if you renew.
+Stance: ask about the rate first; your call: stay or go, and your ceiling.
+Heads-up: the deadline is March 15; this reply commits you to nothing.
 Draft:
 Hi Mark,
 
@@ -92,7 +92,7 @@ Requests: (1) renew or not by March 15 → not answered yet; the draft asks abou
           (2) 12 or 6 months → not answered; the 6-month option is $1,520, worse than both
 Commits you to: nothing; agreeing to a price comes later
 Looked at: this email and your past replies to Mark
-Couldn't check: local rents for similar units
+For you to check: local rents for similar units
 Unsure: you have few past emails negotiating with a landlord
 ```
 
@@ -108,7 +108,7 @@ Unsure: you have few past emails negotiating with a landlord
 
 ```
 No reply needed: automated notice, $480 will be charged Feb 1 unless you cancel before Jan 25.
-To do: decide whether to keep the gym, before Jan 25 (cancelling means signing in yourself).
+To do: keep or cancel, before Jan 25 (cancelling needs your own login).
 ```
 
 ---
@@ -124,9 +124,9 @@ To do: decide whether to keep the gym, before Jan 25 (cancelling means signing i
 (Original email in Chinese; the draft is in Chinese to match.)
 
 ```
-Reply, this week: a paid teaching offer; it says nothing about recording rights or exclusivity.
+Needs a reply, this week: a paid teaching offer; it says nothing about recording rights or exclusivity.
 Stance: interested, not committed; agree to a call and let them pick times.
-Heads-up: there's money involved; save rights, exclusivity and the 30% split for the call.
+Heads-up: there's money involved; rights, exclusivity and the 30% split can wait for the call.
 Draft:
 林小姐您好，
 
@@ -150,8 +150,8 @@ Your playbook says no money talk in a first reply, so the draft skips the 30% sp
 > Also, could you send me the latest version of Table 3 before we meet?
 
 ```
-Reply today: a co-author wants 30 minutes on Reviewer 2's point and Table 3 before the meeting.
-Stance: agree to meet; you decide: Tue or Thu, and when Table 3 is ready.
+Needs a reply today: a co-author wants 30 minutes on Reviewer 2's point and Table 3 before the meeting.
+Stance: agree to meet; your call: Tue or Thu, and when Table 3 is ready.
 Heads-up: you're committing to a time and to sending Table 3.
 Draft:
 Dear Prof. Rivera,
@@ -172,10 +172,10 @@ Both requests are answered. If your agent can see your calendar, it fills in one
 No playbook in memory, and this agent can't read your sent mail.
 
 ```
-Reply, this week: a paid teaching offer; it says nothing about recording rights or exclusivity.
-Stance: ask for a call first; you decide: whether you're interested.
-Heads-up: there's money involved; keep the revenue split for the call.
-Couldn't check: whether you already replied.
+Needs a reply, this week: a paid teaching offer; it says nothing about recording rights or exclusivity.
+Stance: ask for a call first; your call: whether you're interested.
+Heads-up: there's money involved; the revenue split can wait for the call.
+For you to check: whether you already replied (I can't see your sent mail).
 Draft:
 林小姐您好，
 
@@ -200,7 +200,7 @@ It still answers right away. The style is neutral until it has seen how you writ
 > For the conference, put registration, hotel and airfare on grant RX-2207.
 
 ```
-Reply, this week: Prof. Rivera answered your question; registration, hotel and airfare go on grant RX-2207.
+Needs a reply, this week: Prof. Rivera answered your question; registration, hotel and airfare go on grant RX-2207.
 Stance: just thank.
 Heads-up: the email doesn't mention meals.
 Draft:
@@ -210,12 +210,12 @@ Thank you for the grant number. I'll file the reimbursement with it.
 
 Best,
 Wenyu
-Add: a question about whether meals go on the grant too?
+Could add: a question about whether meals go on the grant too
 ```
 
 The draft stops there. It doesn't add "no rush on the draft" or "see you in January":
 nobody asked, and your past replies in this situation are one or two lines.
-The one thing it isn't sure about comes as a short question, not as extra text in the draft.
+The one thing it isn't sure about comes as a "Could add" line, not as extra text in the draft.
 
 ---
 
@@ -236,9 +236,9 @@ If the notice were for last fall's worksheet, the answer changes:
 
 ```
 No reply needed: a notice to a list of students.
-To do: complete the spring payment worksheet by Jan 5, if you're on the list.
+To do: the spring payment worksheet, by Jan 5, if you're on the list.
 Heads-up: the one you signed was last fall's, not this one.
-Couldn't check: whether you're on the list.
+For you to check: whether you're on the list (the email names nobody).
 ```
 
 > **From:** A teammate kai@lab.example, to your advisor (you're in Cc) · **Date:** Dec 18 · **Subject:** Slides for the reservoir runs

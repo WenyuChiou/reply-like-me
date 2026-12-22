@@ -109,8 +109,8 @@ It uses only what your agent can already see, and it keeps private things (anoth
 **You:** *Should I reply?*
 
 ```
-Reply, by January 10: Mark says rent goes up $70/month ($840 a year) if you renew.
-Stance: ask about the rate first; you decide: stay or go.
+Needs a reply, by January 10: Mark says rent goes up $70/month ($840 a year) if you renew.
+Stance: ask about the rate first; your call: stay or go.
 Heads-up: this reply commits you to nothing.
 Draft:
 Hi Mark,
