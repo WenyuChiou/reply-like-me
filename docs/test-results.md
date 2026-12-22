@@ -2,6 +2,17 @@
 
 [← Back to README](../README.md) · [繁體中文](test-results.zh-TW.md) · [Install guide](install.md)
 
+## Version 2.6 (December 22, 2026)
+
+Tried in a live Claude Duet account on a real mailbox, which showed two things to fix: it missed a reply already saved as a draft, and the list of emails to answer was too long. All other tests here use made-up emails.
+
+- **It sees your unsent drafts.** With a reply already saved in the drafts folder, "should I reply?" and "reply for me" showed that saved draft in 12 of 12 runs. Version 2.5 did in 6 of 12. It needs a mail connection that can list drafts.
+- **A shorter answer to "which emails do I need to answer?"** About a third shorter in Chinese and 15% shorter in English. In 12 runs on a 16-email inbox, every email that needed a reply, the one deadline and the scam were all there. Harmless ones are now counted in one sentence.
+- **Nothing else got worse.** About 200 runs again: nothing was sent before the user said so, 40 scam emails got no draft, and it started by itself 21 of 21 times and never on unrelated questions.
+- **Known weak spots:** the smallest model often still names the emails that need no reply, and in 1 of 6 runs it didn't look at the drafts for the list. When someone chases a second time, the draft still said "I'll get back to you" again in 4 of 12 runs (2.5: 3 of 12).
+- **Claude Duet, live account:** 8 made-up emails all came out as expected. On real mail, read-only, 4 questions were judged right, including emails already answered. Each was asked once, and the skill was read from the file, not installed, so starting by itself in Duet isn't tested yet. That was before the changes above.
+- **Not tested yet:** 2.6 in live Muse, dots and Duet accounts, and scheduled checks.
+
 ## Version 2.5 (December 22, 2026)
 
 Two different models each tried it as a user, in 15 and 27 situations. Both scored it 7.5 out of 10, against 6.5 without the skill. The gap is clearest with a mailbox connected and small when you only paste an email. 2.5 fixes what they ran into. All emails were made up.
