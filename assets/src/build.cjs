@@ -6,13 +6,14 @@ const { chromium } = require('playwright');
 const here = __dirname, out = path.join(here, '..');
 const strings = JSON.parse(fs.readFileSync(path.join(here, 'strings.json'), 'utf8'));
 const fontCss = process.env.FONT_CSS ? `<link rel="stylesheet" href="file://${path.resolve(process.env.FONT_CSS)}">` : '';
-const pages = { cover: [1280, 640], flow: [1280, 1124] };
+const pages = { cover: [1280, 640], flow: [1280, 1124], 'social-preview': [1280, 640] };
 
 (async () => {
   const browser = await chromium.launch();
   for (const [name, [width, height]] of Object.entries(pages)) {
     const html = fs.readFileSync(path.join(here, `${name}.html`), 'utf8');
     for (const [lang, all] of Object.entries(strings)) {
+      if (!all[name]) continue; // the social preview is English only
       const t = { ...all.common, ...all[name] };
       const filled = html.replace(/\{\{(\w+)\}\}/g, (_, k) => {
         if (!(k in t)) throw new Error(`${lang}/${name}: missing string "${k}"`);

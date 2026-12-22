@@ -46,6 +46,14 @@
       "send": "It goes out only when you say “send it”",
       "body": "",
       "hw": "Where it checks"
+    },
+    "social-preview": {
+      "chip": "Free skill for AI agents",
+      "head": "AI replies don’t sound like you?",
+      "before": "Before",
+      "after": "After",
+      "old": "Hi Ben,<br>Tuesday, Dec 29 at 3 pm works for me, so let’s move the meeting then…",
+      "new": "tuesday works. slides aren’t finished yet, i’ll send them over once they’re ready"
     }
   },
   "zh-TW": {
