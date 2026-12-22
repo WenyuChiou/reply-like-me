@@ -22,7 +22,7 @@ With this skill, your AI agent looks at how you’ve replied to that person befo
 
 ## Try it now
 
-**1. Send this to your agent** (Muse, dots, Grok Bot)
+**1. Send this to your agent** (Muse, dots, Grok Bot; [other agents](#how-to-install))
 
 ```
 Save this as a skill named reply-like-me, exactly as written, and use it whenever I ask about an email:
@@ -51,37 +51,63 @@ It says it doesn’t have that skill? Open [SKILL.md](skills/reply-like-me/SKILL
   <img src="assets/flow.jpg" alt="How Reply Like Me works: it gets the background, finds out who sent the email, checks for a scam, sees if it is already handled and if it is asking you, works out how much it matters, then drafts a reply in your voice" width="860">
 </p>
 
-## Which agent do you use?
+## Works with
 
-### Send the message above
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/muse.svg" alt="Muse logo" width="56"><br><b>Muse</b><br><sub>Meta’s personal AI</sub></td>
-<td align="center" width="33%"><img src="assets/agents/dots.svg" alt="dots logo" width="56"><br><b>dots</b><br><sub>OpenAI’s always-on agent</sub></td>
-<td align="center" width="33%"><img src="assets/agents/grok-bot.svg" alt="Grok Bot logo" width="56"><br><b>Grok Bot</b><br><sub>xAI’s always-on agent</sub></td>
-</tr>
-</table>
-
-### Upload one file
-
-Download [SKILL.md](skills/reply-like-me/SKILL.md) (button at the top right), then upload it.
+### Personal agents
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="assets/agents/claude.svg" alt="Claude logo" width="56"><br><b>Claude</b><br><sub>Anthropic</sub></td>
-<td align="center" width="33%"><img src="assets/agents/claude-duet.svg" alt="Claude Duet logo" width="56"><br><b>Claude Duet</b><br><sub>shares Claude’s skills</sub></td>
-<td align="center" width="33%"><img src="assets/agents/chatgpt.svg" alt="ChatGPT logo" width="56"><br><b>ChatGPT</b><br><sub>OpenAI</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/gemini.svg" alt="Gemini logo" width="56"><br><b>Gemini</b><br><sub>Google, also Spark</sub></td>
-<td align="center" width="33%"><img src="assets/agents/perplexity.svg" alt="Perplexity logo" width="56"><br><b>Perplexity</b><br><sub>Computer</sub></td>
-<td align="center" width="33%"><img src="assets/agents/copilot.svg" alt="Copilot logo" width="56"><br><b>Copilot</b><br><sub>Microsoft Cowork</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/manus.svg" alt="Manus logo" width="56"><br><b>Manus</b><br><sub>and Cue</sub></td>
+<td align="center" width="25%"><img src="assets/agents/muse.svg" alt="Muse logo" width="56"><br><b>Muse</b></td>
+<td align="center" width="25%"><img src="assets/agents/dots.svg" alt="dots logo" width="56"><br><b>dots</b></td>
+<td align="center" width="25%"><img src="assets/agents/grok-bot.svg" alt="Grok Bot logo" width="56"><br><b>Grok Bot</b></td>
+<td align="center" width="25%"><img src="assets/agents/claude-duet.svg" alt="Claude Duet logo" width="56"><br><b>Claude Duet</b></td>
 </tr>
 </table>
+
+### AI agents
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/claude.svg" alt="Claude logo" width="56"><br><b>Claude</b></td>
+<td align="center" width="33%"><img src="assets/agents/chatgpt.svg" alt="ChatGPT logo" width="56"><br><b>ChatGPT</b></td>
+<td align="center" width="33%"><img src="assets/agents/gemini.svg" alt="Gemini logo" width="56"><br><b>Gemini</b></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/openclaw.svg" alt="OpenClaw logo" width="56"><br><b>OpenClaw</b></td>
+<td align="center" width="33%"><img src="assets/agents/perplexity.svg" alt="Perplexity logo" width="56"><br><b>Perplexity</b></td>
+<td align="center" width="33%"><img src="assets/agents/manus.svg" alt="Manus logo" width="56"><br><b>Manus</b></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/copilot.svg" alt="Microsoft Copilot logo" width="56"><br><b>Microsoft Copilot</b></td>
+<td align="center" width="33%"><img src="assets/agents/hermes.svg" alt="Hermes Agent logo" width="56"><br><b>Hermes Agent</b></td>
+<td align="center" width="33%"><img src="assets/agents/claude-code.svg" alt="Claude Code logo" width="56"><br><b>Claude Code</b></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/codex.svg" alt="Codex logo" width="56"><br><b>Codex</b></td>
+<td align="center" width="33%"><img src="assets/agents/gemini-cli.svg" alt="Gemini CLI logo" width="56"><br><b>Gemini CLI</b></td>
+<td align="center" width="33%"><img src="assets/agents/antigravity.svg" alt="Antigravity logo" width="56"><br><b>Antigravity</b></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/cursor.svg" alt="Cursor logo" width="56"><br><b>Cursor</b></td>
+<td align="center" width="33%"><img src="assets/agents/github-copilot.svg" alt="GitHub Copilot logo" width="56"><br><b>GitHub Copilot</b></td>
+<td align="center" width="33%"><img src="assets/agents/grok-build.svg" alt="Grok Build logo" width="56"><br><b>Grok Build</b></td>
+</tr>
+</table>
+
+### How to install
+
+| Your agent | What to do |
+|---|---|
+| Muse, dots, Grok Bot | Send [the message above](#try-it-now) |
+| Claude Duet, Claude | Download [SKILL.md](skills/reply-like-me/SKILL.md) (button at the top right) and upload it to Claude. Duet uses it too |
+| ChatGPT, Gemini, Perplexity, Manus, Microsoft Copilot | Download the same file and upload it to the app |
+| OpenClaw and other agents on your computer | Run the command below |
+
+```bash
+npx skills@latest add WenyuChiou/reply-like-me -g
+```
+
+Needs [Node.js](https://nodejs.org). Works with [many more agents](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) too.
 
 <details>
 <summary>Where to upload it in each app</summary>
@@ -99,33 +125,7 @@ Claude: turn on code execution and file creation in Settings → Capabilities fi
 
 </details>
 
-### Run one command
-
-```bash
-npx skills@latest add WenyuChiou/reply-like-me -g
-```
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/openclaw.svg" alt="OpenClaw logo" width="56"><br><b>OpenClaw</b><br><sub>open source</sub></td>
-<td align="center" width="33%"><img src="assets/agents/hermes.svg" alt="Hermes Agent logo" width="56"><br><b>Hermes Agent</b><br><sub>Nous Research</sub></td>
-<td align="center" width="33%"><img src="assets/agents/claude-code.svg" alt="Claude Code logo" width="56"><br><b>Claude Code</b><br><sub>Anthropic</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/codex.svg" alt="Codex logo" width="56"><br><b>Codex</b><br><sub>OpenAI</sub></td>
-<td align="center" width="33%"><img src="assets/agents/gemini-cli.svg" alt="Gemini CLI logo" width="56"><br><b>Gemini CLI</b><br><sub>Google</sub></td>
-<td align="center" width="33%"><img src="assets/agents/antigravity.svg" alt="Antigravity logo" width="56"><br><b>Antigravity</b><br><sub>Google</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/grok-build.svg" alt="Grok Build logo" width="56"><br><b>Grok Build</b><br><sub>xAI</sub></td>
-<td align="center" width="33%"><img src="assets/agents/cursor.svg" alt="Cursor logo" width="56"><br><b>Cursor</b><br><sub>code editor</sub></td>
-<td align="center" width="33%"><img src="assets/agents/github-copilot.svg" alt="GitHub Copilot logo" width="56"><br><b>GitHub Copilot</b><br><sub>GitHub</sub></td>
-</tr>
-</table>
-
-Needs [Node.js](https://nodejs.org). Works with [many more agents](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) too.
-
-<sub>Tried in live accounts with made-up emails: Muse and dots (December 2026). Grok Bot and the upload apps haven’t been tried in one yet. [All install options and test results](docs/install.md)</sub>
+<sub>Tried in live accounts with made-up emails: Muse and dots (December 2026). Grok Bot, Claude Duet and the upload apps haven’t been tried in one yet. [All install options and test results](docs/install.md)</sub>
 
 ## Connect your mail to match your voice better
 

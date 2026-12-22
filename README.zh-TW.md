@@ -22,7 +22,7 @@
 
 ## 現在就能試
 
-**1. 把這段話傳給你的 agent**（Muse、dots、Grok Bot）
+**1. 把這段話傳給你的 agent**（Muse、dots、Grok Bot；[其他 agent](#怎麼裝)）
 
 ```
 請把這份內容原封不動存成名叫 reply-like-me 的 skill，之後我問你信件的事就用它：
@@ -51,37 +51,63 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
   <img src="assets/flow.zh-TW.jpg" alt="Reply Like Me 的流程：先了解背景，確認寄件人是誰、是不是詐騙、是不是處理過了、是不是在問你，判斷對你有多重要，最後照你的口吻寫草稿" width="860">
 </p>
 
-## 你用哪個 agent？
+## 支援的 agent
 
-### 傳上面那段話
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/muse.svg" alt="Muse 圖示" width="56"><br><b>Muse</b><br><sub>Meta 的個人 AI</sub></td>
-<td align="center" width="33%"><img src="assets/agents/dots.svg" alt="dots 圖示" width="56"><br><b>dots</b><br><sub>OpenAI 的隨身助理</sub></td>
-<td align="center" width="33%"><img src="assets/agents/grok-bot.svg" alt="Grok Bot 圖示" width="56"><br><b>Grok Bot</b><br><sub>xAI 的隨身助理</sub></td>
-</tr>
-</table>
-
-### 上傳一個檔案
-
-下載 [SKILL.md](skills/reply-like-me/SKILL.md)（右上角的下載鈕），再上傳到 app。
+### Personal agent
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="assets/agents/claude.svg" alt="Claude 圖示" width="56"><br><b>Claude</b><br><sub>Anthropic</sub></td>
-<td align="center" width="33%"><img src="assets/agents/claude-duet.svg" alt="Claude Duet 圖示" width="56"><br><b>Claude Duet</b><br><sub>和 Claude 共用</sub></td>
-<td align="center" width="33%"><img src="assets/agents/chatgpt.svg" alt="ChatGPT 圖示" width="56"><br><b>ChatGPT</b><br><sub>OpenAI</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/gemini.svg" alt="Gemini 圖示" width="56"><br><b>Gemini</b><br><sub>Google，含 Spark</sub></td>
-<td align="center" width="33%"><img src="assets/agents/perplexity.svg" alt="Perplexity 圖示" width="56"><br><b>Perplexity</b><br><sub>Computer</sub></td>
-<td align="center" width="33%"><img src="assets/agents/copilot.svg" alt="Copilot 圖示" width="56"><br><b>Copilot</b><br><sub>Microsoft Cowork</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/manus.svg" alt="Manus 圖示" width="56"><br><b>Manus</b><br><sub>含 Cue</sub></td>
+<td align="center" width="25%"><img src="assets/agents/muse.svg" alt="Muse 圖示" width="56"><br><b>Muse</b></td>
+<td align="center" width="25%"><img src="assets/agents/dots.svg" alt="dots 圖示" width="56"><br><b>dots</b></td>
+<td align="center" width="25%"><img src="assets/agents/grok-bot.svg" alt="Grok Bot 圖示" width="56"><br><b>Grok Bot</b></td>
+<td align="center" width="25%"><img src="assets/agents/claude-duet.svg" alt="Claude Duet 圖示" width="56"><br><b>Claude Duet</b></td>
 </tr>
 </table>
+
+### AI agent
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/claude.svg" alt="Claude 圖示" width="56"><br><b>Claude</b></td>
+<td align="center" width="33%"><img src="assets/agents/chatgpt.svg" alt="ChatGPT 圖示" width="56"><br><b>ChatGPT</b></td>
+<td align="center" width="33%"><img src="assets/agents/gemini.svg" alt="Gemini 圖示" width="56"><br><b>Gemini</b></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/openclaw.svg" alt="OpenClaw 圖示" width="56"><br><b>OpenClaw</b></td>
+<td align="center" width="33%"><img src="assets/agents/perplexity.svg" alt="Perplexity 圖示" width="56"><br><b>Perplexity</b></td>
+<td align="center" width="33%"><img src="assets/agents/manus.svg" alt="Manus 圖示" width="56"><br><b>Manus</b></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/copilot.svg" alt="Microsoft Copilot 圖示" width="56"><br><b>Microsoft Copilot</b></td>
+<td align="center" width="33%"><img src="assets/agents/hermes.svg" alt="Hermes Agent 圖示" width="56"><br><b>Hermes Agent</b></td>
+<td align="center" width="33%"><img src="assets/agents/claude-code.svg" alt="Claude Code 圖示" width="56"><br><b>Claude Code</b></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/codex.svg" alt="Codex 圖示" width="56"><br><b>Codex</b></td>
+<td align="center" width="33%"><img src="assets/agents/gemini-cli.svg" alt="Gemini CLI 圖示" width="56"><br><b>Gemini CLI</b></td>
+<td align="center" width="33%"><img src="assets/agents/antigravity.svg" alt="Antigravity 圖示" width="56"><br><b>Antigravity</b></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/cursor.svg" alt="Cursor 圖示" width="56"><br><b>Cursor</b></td>
+<td align="center" width="33%"><img src="assets/agents/github-copilot.svg" alt="GitHub Copilot 圖示" width="56"><br><b>GitHub Copilot</b></td>
+<td align="center" width="33%"><img src="assets/agents/grok-build.svg" alt="Grok Build 圖示" width="56"><br><b>Grok Build</b></td>
+</tr>
+</table>
+
+### 怎麼裝
+
+| 你用的 agent | 裝法 |
+|---|---|
+| Muse、dots、Grok Bot | 傳[上面那段話](#現在就能試) |
+| Claude Duet、Claude | 下載 [SKILL.md](skills/reply-like-me/SKILL.md)（右上角的下載鈕），上傳到 Claude，Duet 也會用到 |
+| ChatGPT、Gemini、Perplexity、Manus、Microsoft Copilot | 下載同一個檔案，上傳到 app |
+| OpenClaw 和其他裝在電腦上的 agent | 跑下面這行指令 |
+
+```bash
+npx skills@latest add WenyuChiou/reply-like-me -g
+```
+
+需要 [Node.js](https://nodejs.org)。[還有更多 agent](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) 也能用。
 
 <details>
 <summary>每個 app 在哪裡上傳</summary>
@@ -99,33 +125,7 @@ Claude 要先到 Settings → Capabilities 打開 code execution and file creati
 
 </details>
 
-### 跑一行指令
-
-```bash
-npx skills@latest add WenyuChiou/reply-like-me -g
-```
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/openclaw.svg" alt="OpenClaw 圖示" width="56"><br><b>OpenClaw</b><br><sub>開源</sub></td>
-<td align="center" width="33%"><img src="assets/agents/hermes.svg" alt="Hermes Agent 圖示" width="56"><br><b>Hermes Agent</b><br><sub>Nous Research</sub></td>
-<td align="center" width="33%"><img src="assets/agents/claude-code.svg" alt="Claude Code 圖示" width="56"><br><b>Claude Code</b><br><sub>Anthropic</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/codex.svg" alt="Codex 圖示" width="56"><br><b>Codex</b><br><sub>OpenAI</sub></td>
-<td align="center" width="33%"><img src="assets/agents/gemini-cli.svg" alt="Gemini CLI 圖示" width="56"><br><b>Gemini CLI</b><br><sub>Google</sub></td>
-<td align="center" width="33%"><img src="assets/agents/antigravity.svg" alt="Antigravity 圖示" width="56"><br><b>Antigravity</b><br><sub>Google</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/grok-build.svg" alt="Grok Build 圖示" width="56"><br><b>Grok Build</b><br><sub>xAI</sub></td>
-<td align="center" width="33%"><img src="assets/agents/cursor.svg" alt="Cursor 圖示" width="56"><br><b>Cursor</b><br><sub>程式編輯器</sub></td>
-<td align="center" width="33%"><img src="assets/agents/github-copilot.svg" alt="GitHub Copilot 圖示" width="56"><br><b>GitHub Copilot</b><br><sub>GitHub</sub></td>
-</tr>
-</table>
-
-需要 [Node.js](https://nodejs.org)。[還有更多 agent](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) 也能用。
-
-<sub>用真實帳號和虛構信測過：Muse 和 dots（2026 年 12 月）。Grok Bot 和要上傳檔案的 app 還沒用真實帳號測。[所有裝法和測試結果](docs/install.zh-TW.md)</sub>
+<sub>用真實帳號和虛構信測過：Muse 和 dots（2026 年 12 月）。Grok Bot、Claude Duet 和要上傳檔案的 app 還沒用真實帳號測。[所有裝法和測試結果](docs/install.zh-TW.md)</sub>
 
 ## 連上信箱，更懂你的口吻
 

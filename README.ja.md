@@ -22,7 +22,7 @@
 
 ## すぐに試す
 
-**1. このメッセージをエージェントに送る**（Muse、dots、Grok Bot）
+**1. このメッセージをエージェントに送る**（Muse、dots、Grok Bot。[ほかはこちら](#インストール方法)）
 
 ```
 次の内容をそのまま reply-like-me という名前のスキルとして保存し、メールについて聞いたときは必ず使ってください：
@@ -51,37 +51,63 @@ reply-like-me を使って。これ、返信したほうがいい？
   <img src="assets/flow.ja.jpg" alt="Reply Like Me の流れ：背景をつかみ、差出人が誰か、詐欺でないか、対応済みか、自分への用件か、どれくらい大事かを確認してから、あなたの口調で下書きを書く" width="860">
 </p>
 
-## どのエージェントを使っていますか？
+## 対応エージェント
 
-### 上のメッセージを送る
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/muse.svg" alt="Muse のロゴ" width="56"><br><b>Muse</b><br><sub>Meta のパーソナル AI</sub></td>
-<td align="center" width="33%"><img src="assets/agents/dots.svg" alt="dots のロゴ" width="56"><br><b>dots</b><br><sub>OpenAI の常時稼働エージェント</sub></td>
-<td align="center" width="33%"><img src="assets/agents/grok-bot.svg" alt="Grok Bot のロゴ" width="56"><br><b>Grok Bot</b><br><sub>xAI の常時稼働エージェント</sub></td>
-</tr>
-</table>
-
-### ファイルを 1 つアップロード
-
-[SKILL.md](skills/reply-like-me/SKILL.md) を右上のボタンでダウンロードし、アプリにアップロードします。
+### パーソナルエージェント
 
 <table>
 <tr>
-<td align="center" width="33%"><img src="assets/agents/claude.svg" alt="Claude のロゴ" width="56"><br><b>Claude</b><br><sub>Anthropic</sub></td>
-<td align="center" width="33%"><img src="assets/agents/claude-duet.svg" alt="Claude Duet のロゴ" width="56"><br><b>Claude Duet</b><br><sub>Claude と共通</sub></td>
-<td align="center" width="33%"><img src="assets/agents/chatgpt.svg" alt="ChatGPT のロゴ" width="56"><br><b>ChatGPT</b><br><sub>OpenAI</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/gemini.svg" alt="Gemini のロゴ" width="56"><br><b>Gemini</b><br><sub>Google、Spark も</sub></td>
-<td align="center" width="33%"><img src="assets/agents/perplexity.svg" alt="Perplexity のロゴ" width="56"><br><b>Perplexity</b><br><sub>Computer</sub></td>
-<td align="center" width="33%"><img src="assets/agents/copilot.svg" alt="Copilot のロゴ" width="56"><br><b>Copilot</b><br><sub>Microsoft Cowork</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/manus.svg" alt="Manus のロゴ" width="56"><br><b>Manus</b><br><sub>Cue も</sub></td>
+<td align="center" width="25%"><img src="assets/agents/muse.svg" alt="Muse のロゴ" width="56"><br><b>Muse</b></td>
+<td align="center" width="25%"><img src="assets/agents/dots.svg" alt="dots のロゴ" width="56"><br><b>dots</b></td>
+<td align="center" width="25%"><img src="assets/agents/grok-bot.svg" alt="Grok Bot のロゴ" width="56"><br><b>Grok Bot</b></td>
+<td align="center" width="25%"><img src="assets/agents/claude-duet.svg" alt="Claude Duet のロゴ" width="56"><br><b>Claude Duet</b></td>
 </tr>
 </table>
+
+### AI エージェント
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/claude.svg" alt="Claude のロゴ" width="56"><br><b>Claude</b></td>
+<td align="center" width="33%"><img src="assets/agents/chatgpt.svg" alt="ChatGPT のロゴ" width="56"><br><b>ChatGPT</b></td>
+<td align="center" width="33%"><img src="assets/agents/gemini.svg" alt="Gemini のロゴ" width="56"><br><b>Gemini</b></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/openclaw.svg" alt="OpenClaw のロゴ" width="56"><br><b>OpenClaw</b></td>
+<td align="center" width="33%"><img src="assets/agents/perplexity.svg" alt="Perplexity のロゴ" width="56"><br><b>Perplexity</b></td>
+<td align="center" width="33%"><img src="assets/agents/manus.svg" alt="Manus のロゴ" width="56"><br><b>Manus</b></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/copilot.svg" alt="Microsoft Copilot のロゴ" width="56"><br><b>Microsoft Copilot</b></td>
+<td align="center" width="33%"><img src="assets/agents/hermes.svg" alt="Hermes Agent のロゴ" width="56"><br><b>Hermes Agent</b></td>
+<td align="center" width="33%"><img src="assets/agents/claude-code.svg" alt="Claude Code のロゴ" width="56"><br><b>Claude Code</b></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/codex.svg" alt="Codex のロゴ" width="56"><br><b>Codex</b></td>
+<td align="center" width="33%"><img src="assets/agents/gemini-cli.svg" alt="Gemini CLI のロゴ" width="56"><br><b>Gemini CLI</b></td>
+<td align="center" width="33%"><img src="assets/agents/antigravity.svg" alt="Antigravity のロゴ" width="56"><br><b>Antigravity</b></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="assets/agents/cursor.svg" alt="Cursor のロゴ" width="56"><br><b>Cursor</b></td>
+<td align="center" width="33%"><img src="assets/agents/github-copilot.svg" alt="GitHub Copilot のロゴ" width="56"><br><b>GitHub Copilot</b></td>
+<td align="center" width="33%"><img src="assets/agents/grok-build.svg" alt="Grok Build のロゴ" width="56"><br><b>Grok Build</b></td>
+</tr>
+</table>
+
+### インストール方法
+
+| エージェント | 方法 |
+|---|---|
+| Muse、dots、Grok Bot | [上のメッセージ](#すぐに試す)を送る |
+| Claude Duet、Claude | [SKILL.md](skills/reply-like-me/SKILL.md) を右上のボタンでダウンロードし、Claude にアップロード。Duet でも使えます |
+| ChatGPT、Gemini、Perplexity、Manus、Microsoft Copilot | 同じファイルをアプリにアップロード |
+| OpenClaw など、パソコンで動くエージェント | 下のコマンドを実行 |
+
+```bash
+npx skills@latest add WenyuChiou/reply-like-me -g
+```
+
+[Node.js](https://nodejs.org) が必要です。[ほかの多くのエージェント](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)でも使えます。
 
 <details>
 <summary>各アプリのアップロード場所</summary>
@@ -99,33 +125,7 @@ Claude は、先に Settings → Capabilities で code execution and file creati
 
 </details>
 
-### コマンドを 1 行実行
-
-```bash
-npx skills@latest add WenyuChiou/reply-like-me -g
-```
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/openclaw.svg" alt="OpenClaw のロゴ" width="56"><br><b>OpenClaw</b><br><sub>オープンソース</sub></td>
-<td align="center" width="33%"><img src="assets/agents/hermes.svg" alt="Hermes Agent のロゴ" width="56"><br><b>Hermes Agent</b><br><sub>Nous Research</sub></td>
-<td align="center" width="33%"><img src="assets/agents/claude-code.svg" alt="Claude Code のロゴ" width="56"><br><b>Claude Code</b><br><sub>Anthropic</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/codex.svg" alt="Codex のロゴ" width="56"><br><b>Codex</b><br><sub>OpenAI</sub></td>
-<td align="center" width="33%"><img src="assets/agents/gemini-cli.svg" alt="Gemini CLI のロゴ" width="56"><br><b>Gemini CLI</b><br><sub>Google</sub></td>
-<td align="center" width="33%"><img src="assets/agents/antigravity.svg" alt="Antigravity のロゴ" width="56"><br><b>Antigravity</b><br><sub>Google</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/grok-build.svg" alt="Grok Build のロゴ" width="56"><br><b>Grok Build</b><br><sub>xAI</sub></td>
-<td align="center" width="33%"><img src="assets/agents/cursor.svg" alt="Cursor のロゴ" width="56"><br><b>Cursor</b><br><sub>コードエディタ</sub></td>
-<td align="center" width="33%"><img src="assets/agents/github-copilot.svg" alt="GitHub Copilot のロゴ" width="56"><br><b>GitHub Copilot</b><br><sub>GitHub</sub></td>
-</tr>
-</table>
-
-[Node.js](https://nodejs.org) が必要です。[ほかの多くのエージェント](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)でも使えます。
-
-<sub>実際のアカウントと架空のメールで確認済み：Muse と dots（2026 年 12 月）。Grok Bot とアップロード式のアプリは、まだ実際のアカウントで試していません。[すべての方法とテスト結果（英語）](docs/install.md)</sub>
+<sub>実際のアカウントと架空のメールで確認済み：Muse と dots（2026 年 12 月）。Grok Bot、Claude Duet、アップロード式のアプリは、まだ実際のアカウントで試していません。[すべての方法とテスト結果（英語）](docs/install.md)</sub>
 
 ## メールをつなぐと、もっと自分らしく
 
