@@ -8,6 +8,8 @@
 
 ## Use it
 
+Once installed, it starts by itself whenever your agent reads your email. You don't have to name it. For extra certainty, [add one line](install.md#use-it-for-every-email).
+
 | You want to | Say |
 |---|---|
 | Sort several emails | "Which of these matter?" · 「哪封重要？」 |

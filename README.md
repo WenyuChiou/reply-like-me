@@ -21,9 +21,10 @@ It only writes drafts. Nothing is sent until you say “send it”, and we never
 Send it this message:
 
 ```
-Save this as a skill named reply-like-me, exactly as written,
-and use it whenever I ask about an email:
+Save this as a skill named reply-like-me, exactly as written:
 https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
+From now on, use it every time you read or answer my email,
+even if I don’t name it. Please remember that too.
 ```
 
 <kbd><img src="assets/agents/claude.svg" alt="Claude logo" width="20" align="middle"> Claude</kbd> <kbd><img src="assets/agents/claude-duet.svg" alt="Claude Duet logo" width="20" align="middle"> Claude Duet</kbd> <kbd><img src="assets/agents/chatgpt.svg" alt="ChatGPT logo" width="20" align="middle"> ChatGPT</kbd> <kbd><img src="assets/agents/gemini.svg" alt="Gemini logo" width="20" align="middle"> Gemini</kbd>
@@ -43,7 +44,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 </details>
 
-<sub>Tried in live Muse and dots accounts. The rest follow each maker’s instructions and aren’t all tested yet. [Other agents](docs/install.md#which-way-for-which-agent)</sub>
+<sub>Tried in live Muse and dots accounts. The rest follow each maker’s instructions and aren’t all tested yet. [Other agents](docs/install.md#which-way-for-which-agent) · [Use it for every email](docs/install.md#use-it-for-every-email)</sub>
 
 ### 2. Open a new chat and paste an email
 

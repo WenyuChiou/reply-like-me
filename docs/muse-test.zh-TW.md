@@ -5,8 +5,9 @@
 在 Muse 的聊天裡傳這段話：
 
 ```
-請把這份內容原封不動存成名叫 reply-like-me 的 skill，之後我問你信件的事就用它：
+請把這份內容原封不動存成名叫 reply-like-me 的 skill：
 https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
+以後只要讀我的信或幫我回信，都先用它，不用等我說名字。這點也請你記住。
 ```
 
 - 它打不開連結的話，把 SKILL.md 的全文貼給它。

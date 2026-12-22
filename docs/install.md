@@ -34,8 +34,9 @@ Muse and dots were tested in live accounts. Claude Code, OpenClaw, Codex and Gem
 ### The message (Muse, dots, Grok Bot)
 
 ```
-Save this as a skill named reply-like-me, exactly as written, and use it whenever I ask about an email:
+Save this as a skill named reply-like-me, exactly as written:
 https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
+From now on, use it every time you read or answer my email, even if I don't name it. Please remember that too.
 ```
 
 If it can't open links, open `SKILL.md`, click the copy button at the top right (Copy raw file) and paste the whole text. In a new chat, start with "Use reply-like-me"; if it's gone, send the message again.
@@ -57,6 +58,27 @@ By hand: copy the `skills/reply-like-me` folder to one of these.
 | OpenClaw (its own folder) | `~/.openclaw/skills/` |
 | Hermes Agent | `~/.hermes/skills/` |
 | Antigravity | `~/.gemini/config/skills/` |
+
+## Use it for every email
+
+Once installed, agents usually pick this skill up by themselves when email comes up. The agent decides, so one extra line makes it more reliable:
+
+```
+Use reply-like-me every time you read, sort or answer my email, even if I don't name it.
+```
+
+| Agent | Where to put it |
+|---|---|
+| Muse, dots, Grok Bot | The install message already says it, and the agent remembers it |
+| Claude, ChatGPT, Gemini and other apps | Your personal instructions in the settings, or ask it in chat to remember |
+| Claude Code | `~/.claude/CLAUDE.md` |
+| Other agents on your computer | Their global instructions file, often `AGENTS.md` |
+
+The skill doesn't start by itself when new mail arrives. For a daily check, connect your mail and use your agent's scheduling:
+
+```
+Every morning at 8, use reply-like-me to look at my new email and tell me which ones need a reply. Don't send anything.
+```
 
 ## Connect your mail (optional)
 

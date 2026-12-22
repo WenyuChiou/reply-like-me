@@ -34,8 +34,9 @@ Reply Like Me 只有一個檔案：[`skills/reply-like-me/SKILL.md`](../skills/r
 ### 要傳的話（Muse、dots、Grok Bot）
 
 ```
-請把這份內容原封不動存成名叫 reply-like-me 的 skill，之後我問你信件的事就用它：
+請把這份內容原封不動存成名叫 reply-like-me 的 skill：
 https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
+以後只要讀我的信或幫我回信，都先用它，不用等我說名字。這點也請你記住。
 ```
 
 它打不開連結時，打開 `SKILL.md`，按右上角的複製鈕（Copy raw file），把全文貼給它。開新對話時先說「用 reply-like-me」，它說沒有就再傳一次。
@@ -57,6 +58,27 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 | OpenClaw（它自己的資料夾） | `~/.openclaw/skills/` |
 | Hermes Agent | `~/.hermes/skills/` |
 | Antigravity | `~/.gemini/config/skills/` |
+
+## 讓它每次讀信都用
+
+裝好以後，只要說到信件，agent 通常會自己用這個 skill。要不要用是 agent 決定的，所以再加一句話會更穩：
+
+```
+只要讀我的信、整理信箱或幫我回信，都先用 reply-like-me，不用等我說名字。
+```
+
+| Agent | 加在哪裡 |
+|---|---|
+| Muse、dots、Grok Bot | 安裝那段話已經包含這句，它會記起來 |
+| Claude、ChatGPT、Gemini 等 app | 設定裡給 agent 的個人指示，或直接在聊天裡請它記住 |
+| Claude Code | `~/.claude/CLAUDE.md` |
+| 其他裝在電腦上的 agent | 它的全域指示檔，多半叫 `AGENTS.md` |
+
+新信寄來時，skill 不會自己啟動。想每天自動看信，連上信箱後用 agent 的排程功能：
+
+```
+每天早上 8 點，用 reply-like-me 看我信箱裡的新信，告訴我哪些要回。不要寄出任何信。
+```
 
 ## 連信箱（可選）
 

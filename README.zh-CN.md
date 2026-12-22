@@ -22,8 +22,10 @@
 
 ```
 请把这份内容原封不动存成名叫 reply-like-me
-的 skill，之后我问你邮件的事就用它：
+的 skill：
 https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
+以后只要读我的邮件或帮我回邮件，都先用它，
+不用等我说名字。这点也请你记住。
 ```
 
 <kbd><img src="assets/agents/claude.svg" alt="Claude 图标" width="20" align="middle"> Claude</kbd> <kbd><img src="assets/agents/claude-duet.svg" alt="Claude Duet 图标" width="20" align="middle"> Claude Duet</kbd> <kbd><img src="assets/agents/chatgpt.svg" alt="ChatGPT 图标" width="20" align="middle"> ChatGPT</kbd> <kbd><img src="assets/agents/gemini.svg" alt="Gemini 图标" width="20" align="middle"> Gemini</kbd>
@@ -43,7 +45,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 </details>
 
-<sub>Muse 和 dots 用真实账号测过，其他照各家的官方说明写，还没全部测过。[其他 agent（英文）](docs/install.md#which-way-for-which-agent)</sub>
+<sub>Muse 和 dots 用真实账号测过，其他照各家的官方说明写，还没全部测过。[其他 agent（英文）](docs/install.md#which-way-for-which-agent) · [让它每次读邮件都用（英文）](docs/install.md#use-it-for-every-email)</sub>
 
 ### 2. 开一个新对话，贴上邮件
 

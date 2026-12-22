@@ -22,8 +22,10 @@
 
 ```
 請把這份內容原封不動存成名叫 reply-like-me
-的 skill，之後我問你信件的事就用它：
+的 skill：
 https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
+以後只要讀我的信或幫我回信，都先用它，
+不用等我說名字。這點也請你記住。
 ```
 
 <kbd><img src="assets/agents/claude.svg" alt="Claude 圖示" width="20" align="middle"> Claude</kbd> <kbd><img src="assets/agents/claude-duet.svg" alt="Claude Duet 圖示" width="20" align="middle"> Claude Duet</kbd> <kbd><img src="assets/agents/chatgpt.svg" alt="ChatGPT 圖示" width="20" align="middle"> ChatGPT</kbd> <kbd><img src="assets/agents/gemini.svg" alt="Gemini 圖示" width="20" align="middle"> Gemini</kbd>
@@ -43,7 +45,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 </details>
 
-<sub>Muse 和 dots 用真實帳號測過，其他照各家的官方說明寫，還沒全部測過。[其他 agent](docs/install.zh-TW.md#哪個-agent-用哪種方式)</sub>
+<sub>Muse 和 dots 用真實帳號測過，其他照各家的官方說明寫，還沒全部測過。[其他 agent](docs/install.zh-TW.md#哪個-agent-用哪種方式) · [讓它每次讀信都用](docs/install.zh-TW.md#讓它每次讀信都用)</sub>
 
 ### 2. 開一個新對話，貼上信
 

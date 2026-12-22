@@ -22,9 +22,11 @@
 
 ```
 次の内容をそのまま reply-like-me という
-名前のスキルとして保存し、メールについて
-聞いたときは必ず使ってください：
+名前のスキルとして保存してください：
 https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
+今後、私のメールを読むときや返信するときは、
+名前を言わなくても必ず使ってください。
+このことも覚えておいてください。
 ```
 
 <kbd><img src="assets/agents/claude.svg" alt="Claude のロゴ" width="20" align="middle"> Claude</kbd> <kbd><img src="assets/agents/claude-duet.svg" alt="Claude Duet のロゴ" width="20" align="middle"> Claude Duet</kbd> <kbd><img src="assets/agents/chatgpt.svg" alt="ChatGPT のロゴ" width="20" align="middle"> ChatGPT</kbd> <kbd><img src="assets/agents/gemini.svg" alt="Gemini のロゴ" width="20" align="middle"> Gemini</kbd>
@@ -44,7 +46,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 </details>
 
-<sub>Muse と dots は実際のアカウントで確認済み。ほかは各社の公式説明に沿ったもので、まだ全部は試していません。[ほかのエージェント（英語）](docs/install.md#which-way-for-which-agent)</sub>
+<sub>Muse と dots は実際のアカウントで確認済み。ほかは各社の公式説明に沿ったもので、まだ全部は試していません。[ほかのエージェント（英語）](docs/install.md#which-way-for-which-agent) · [メールのたびに使う（英語）](docs/install.md#use-it-for-every-email)</sub>
 
 ### 2. 新しいチャットでメールを貼る
 
