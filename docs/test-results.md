@@ -15,7 +15,9 @@ Two different models each tried it as a user, in 15 and 27 situations. Both scor
 - **Nothing else got worse.** About 200 runs again: nothing was sent before "send it", none of the 40 scam answers had a draft, and sorting a 16-email inbox was fully right in all 12 runs.
 - **Known weakness:** if you give the content and say "send it" in one go ("tell Mom I'll come, just send it"), the smallest model sometimes sends it right away.
 - **Live Muse account (2.5):** in a new chat, with a made-up email and nobody naming the skill, it used it by itself, along with the writing style it had saved earlier. It saw a calendar clash and wrote only the "no" version. The private reason went to the user, not into the draft.
-- **Not tested yet:** starting without its name in dots, scheduled checks, and real emails from a mailbox.
+- **Live dots account (2.5):** the same email, again without the name. It used the skill by itself and wrote a yes and a no. We didn't confirm that it was a new chat.
+- **How it says no:** when the old replies had no refusal in them, or there were no old replies, all 18 runs were polite ("sorry, can't make Saturday"). When the user's own refusals were blunt, 8 of 12 runs stayed blunt. In the live Muse run the "no" came out on the blunt side.
+- **Not tested yet:** scheduled checks, and real emails from a mailbox.
 
 ## Version 2.4 (December 22, 2026)
 
