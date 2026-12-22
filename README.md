@@ -6,11 +6,11 @@
   <b>English</b> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a>
 </p>
 
-# Reply Like Me: AI email replies in your own voice
+# Reply Like Me: an email skill that learns your style and replies like you
 
 **No canned AI replies. Every draft is tailored to the way you write.**
 
-With this free skill, your agent looks at how you’ve replied to that person before, then matches your greeting, wording and length. You decide what gets sent.
+With this skill, your AI agent looks at how you’ve replied to that person before, then matches your greeting, wording and length. You decide what gets sent.
 
 | | Without it | With it |
 |---|---|---|

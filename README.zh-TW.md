@@ -6,11 +6,11 @@
   <a href="README.md">English</a> · <b>繁體中文</b> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a>
 </p>
 
-# Reply Like Me：讓 AI agent 用你的口吻回信
+# Reply Like Me：學習你的風格，像你一樣回信
 
 **不是 AI 罐頭信，每一封都照你的口吻客製。**
 
-裝上這個免費 skill，你的 agent 會先看你以前怎麼回這個人，再照你的稱呼、用詞和長短寫草稿。要不要寄，由你決定。
+裝上這個 skill，你的 AI agent 會先看你以前怎麼回這個人，再照你的稱呼、用詞和長短寫草稿。要不要寄，由你決定。
 
 | | 用之前 | 用之後 |
 |---|---|---|

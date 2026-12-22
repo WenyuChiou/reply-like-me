@@ -6,11 +6,11 @@
   <a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <b>简体中文</b> · <a href="README.ja.md">日本語</a>
 </p>
 
-# Reply Like Me：让 AI agent 用你的口吻回邮件
+# Reply Like Me：学习你的风格，像你一样回邮件
 
 **不是 AI 套模板，每一封都照你的口吻定制。**
 
-装上这个免费 skill，你的 agent 会先看你以前怎么回这个人，再照你的称呼、用词和长短写草稿。要不要发，由你决定。
+装上这个 skill，你的 AI agent 会先看你以前怎么回这个人，再照你的称呼、用词和长短写草稿。要不要发，由你决定。
 
 | | 用之前 | 用之后 |
 |---|---|---|
