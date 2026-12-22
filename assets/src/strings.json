@@ -4,8 +4,7 @@
       "lang": "en"
     },
     "cover": {
-      "chip": "Skill · Checks first, then drafts",
-      "head": "Make your AI agent reply like you",
+      "head": "Make your AI agent reply like you. It checks first, then drafts.",
       "before": "Before",
       "after": "After",
       "old": "<p>Hi Ben,</p><p>Tuesday, Dec 29 at 3 pm works for me, so let’s move the meeting then.</p><p>I haven’t finished the slides yet, so I’ll send them over once they’re ready. Let me know if you need anything before then.</p><p>Thanks,<br>Jo</p>",
@@ -48,8 +47,7 @@
       "hw": "What it uses"
     },
     "social-preview": {
-      "chip": "Skill · Checks first, then drafts",
-      "head": "Make your AI agent reply like you",
+      "head": "Make your AI agent reply like you. It checks first, then drafts.",
       "before": "Before",
       "after": "After",
       "old": "Hi Ben,<br>Tuesday, Dec 29 at 3 pm works for me, so let’s move the meeting then…",
@@ -61,8 +59,7 @@
       "lang": "zh-TW"
     },
     "cover": {
-      "chip": "Skill · 先幫你把關，再寫草稿",
-      "head": "讓 AI agent 像你一樣回信",
+      "head": "讓 AI agent 像你一樣回信，還會先幫你把關",
       "before": "用之前",
       "after": "用之後",
       "old": "<p>雅婷你好，</p><p>週二（12/29）下午三點可以，會議就改到那天。</p><p>簡報我還沒做完，目前還在整理中，完成後再先給你看。</p><p>謝謝，<br>Jo</p>",
@@ -110,8 +107,7 @@
       "lang": "zh-CN"
     },
     "cover": {
-      "chip": "Skill · 先帮你把关，再写草稿",
-      "head": "让 AI agent 像你一样回邮件",
+      "head": "让 AI agent 像你一样回邮件，还会先帮你把关",
       "before": "用之前",
       "after": "用之后",
       "old": "<p>雅婷你好，</p><p>周二（12/29）下午三点可以，那就把会议改到那天。</p><p>PPT 目前还没做完，我会尽快完成，预计[日期/时间]前先发给你看。如果有特别想先确认的部分，告诉我，我会优先处理。</p><p>谢谢！<br>Jo</p>",
@@ -159,8 +155,7 @@
       "lang": "ja"
     },
     "cover": {
-      "chip": "スキル · 確認してから下書き",
-      "head": "AI エージェントが、あなたらしく返信",
+      "head": "AI エージェントが、しっかり確認してから、あなたらしく返信",
       "before": "使う前",
       "after": "使った後",
       "old": "<p>美咲さん</p><p>お疲れさまです。<br>火曜（12/29）の15時で大丈夫です。日程の変更ありがとうございます。</p><p>資料はまだ準備できておらず、申し訳ありません。できあがり次第お送りしますので、もう少しお待ちいただけますでしょうか。</p>",

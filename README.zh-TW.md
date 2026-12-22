@@ -6,11 +6,15 @@
   <a href="README.md">English</a> · <b>繁體中文</b> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a>
 </p>
 
-# Reply Like Me：讓 AI agent 像你一樣回信
+<h1 align="center">Reply Like Me</h1>
 
-**先幫你把關，再照你的風格寫草稿，不是 AI 罐頭信。**
+<h3 align="center">讓 AI agent 像你一樣回信</h3>
 
-裝上這個 skill，你的 agent 會先確認寄件人是誰、是不是詐騙、你有沒有回過、需不需要回，再照你平常回這個人的方式寫草稿。要不要寄，由你決定。
+<div align="center">
+
+先幫你把關，再照你的風格寫草稿，不是 AI 罐頭信。
+
+它會先確認寄件人是誰、是不是詐騙、你有沒有回過、需不需要回。要不要寄，由你決定。
 
 **Personal agent** &nbsp; <kbd><img src="assets/agents/muse.svg" alt="Muse 圖示" width="20" align="middle"> Muse</kbd> <kbd><img src="assets/agents/dots.svg" alt="dots 圖示" width="20" align="middle"> dots</kbd> <kbd><img src="assets/agents/grok-bot.svg" alt="Grok Bot 圖示" width="20" align="middle"> Grok Bot</kbd> <kbd><img src="assets/agents/claude-duet.svg" alt="Claude Duet 圖示" width="20" align="middle"> Claude Duet</kbd>
 
@@ -23,6 +27,8 @@
 | 口吻 | 常常又長又客套 | <b>簡短自然，像你平常回這個人</b> |
 
 <sub>同一批虛構信、同樣三個 Claude 模型，差別只在有沒有這個 skill；上圖是其中最小的模型。[怎麼測的](docs/install.zh-TW.md#我們測過什麼22-版2026-年-12-月)</sub>
+
+</div>
 
 ## 現在就能試
 

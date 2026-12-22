@@ -1,10 +1,8 @@
 <!doctype html><html lang="{{lang}}"><head><meta charset="utf-8"><!--fonts--><link rel="stylesheet" href="base.css">
 <style>
 body { height: 640px; padding: 40px 56px 0; }
-.top { display: flex; align-items: center; justify-content: space-between; }
-.name { font-size: 34px; font-weight: 800; letter-spacing: -.6px; }
-.chip { padding: 8px 20px; border-radius: 99px; font-size: 20px; font-weight: 600; background: rgba(255,255,255,.10); border: 1.5px solid rgba(255,255,255,.24); }
-h1 { font-size: 66px; line-height: 1.25; letter-spacing: -1.4px; font-weight: 800; margin-top: 8px; white-space: nowrap; }
+h1 { font-size: 70px; line-height: 1.1; letter-spacing: -2px; font-weight: 800; text-align: center; margin-top: -4px; }
+.tagline { font-size: 36px; line-height: 1.35; font-weight: 700; text-align: center; white-space: nowrap; margin-top: 6px; }
 .cards { display: grid; grid-template: 344px / 1fr 1fr; gap: 60px; margin-top: 18px; position: relative; }
 .card { position: relative; border-radius: 26px; padding: 22px 30px; min-height: 0; }
 .label { display: inline-block; font-size: 23px; font-weight: 800; border-radius: 99px; padding: 5px 18px; }
@@ -23,8 +21,8 @@ html[lang="zh-CN"] .new p { font-size: 36px; line-height: 1.5; }
 .agents div { display: flex; align-items: center; gap: 11px; font-size: 21px; font-weight: 700; white-space: nowrap; }
 .agents img { width: 52px; height: 52px; }
 </style></head><body>
-<div class="top"><span class="name brand">Reply Like Me</span><span class="chip" data-fit="chip">{{chip}}</span></div>
-<h1 data-fit="headline">{{head}}</h1>
+<h1><span class="brand">Reply Like Me</span></h1>
+<p class="tagline" data-fit="tagline">{{head}}</p>
 <div class="cards">
   <div class="card old" data-fit="before"><span class="label">{{before}}</span>{{old}}</div>
   <div class="card new" data-fit="after"><span class="label">{{after}}</span><p data-fit="after text">{{new}}</p><div class="why" data-fit="why">{{why}}</div></div>

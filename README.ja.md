@@ -6,11 +6,15 @@
   <a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a> · <b>日本語</b>
 </p>
 
-# Reply Like Me：AI エージェントが、あなたらしくメールに返信
+<h1 align="center">Reply Like Me</h1>
 
-**先にしっかり確認してから、あなたの書き方で下書きします。AI の定型文ではありません。**
+<h3 align="center">AI エージェントが、あなたらしくメールに返信</h3>
 
-このスキルを入れると、エージェントがまず、差出人は誰か、詐欺でないか、もう返信したか、返信が必要かを確認します。そのうえで、その相手への普段の書き方で下書きします。送るかどうかは、あなたが決めます。
+<div align="center">
+
+先にしっかり確認してから、あなたの書き方で下書きします。AI の定型文ではありません。
+
+差出人は誰か、詐欺でないか、もう返信したか、返信が必要かを先に確認します。送るかどうかは、あなたが決めます。
 
 **パーソナルエージェント** &nbsp; <kbd><img src="assets/agents/muse.svg" alt="Muse のロゴ" width="20" align="middle"> Muse</kbd> <kbd><img src="assets/agents/dots.svg" alt="dots のロゴ" width="20" align="middle"> dots</kbd> <kbd><img src="assets/agents/grok-bot.svg" alt="Grok Bot のロゴ" width="20" align="middle"> Grok Bot</kbd> <kbd><img src="assets/agents/claude-duet.svg" alt="Claude Duet のロゴ" width="20" align="middle"> Claude Duet</kbd>
 
@@ -23,6 +27,8 @@
 | 書き方 | 長くて堅いことが多い | <b>短く、その相手への普段の口調で</b> |
 
 <sub>同じ架空のメールと同じ 3 つの Claude モデルで、違いはこのスキルの有無だけ。上の画像は一番小さいモデルの例です。[テスト方法（英語）](docs/install.md#what-we-tested-version-22-december-2026)</sub>
+
+</div>
 
 ## すぐに試す
 

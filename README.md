@@ -6,11 +6,15 @@
   <b>English</b> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a>
 </p>
 
-# Reply Like Me: make your AI agent reply to email like you
+<h1 align="center">Reply Like Me</h1>
 
-**It checks each email first, then drafts a reply in your style. No canned AI replies.**
+<h3 align="center">Make your AI agent reply to email like you</h3>
 
-With this skill, your agent first checks who sent the email, whether it’s a scam, whether you already replied and whether it needs an answer. Then it drafts a reply the way you usually write to that person. You decide what gets sent.
+<div align="center">
+
+It checks each email first, then drafts a reply in your style. No canned AI replies.
+
+It looks at who sent it, whether it’s a scam, if you already replied and if it needs an answer. You decide what gets sent.
 
 **Personal agents** &nbsp; <kbd><img src="assets/agents/muse.svg" alt="Muse logo" width="20" align="middle"> Muse</kbd> <kbd><img src="assets/agents/dots.svg" alt="dots logo" width="20" align="middle"> dots</kbd> <kbd><img src="assets/agents/grok-bot.svg" alt="Grok Bot logo" width="20" align="middle"> Grok Bot</kbd> <kbd><img src="assets/agents/claude-duet.svg" alt="Claude Duet logo" width="20" align="middle"> Claude Duet</kbd>
 
@@ -23,6 +27,8 @@ With this skill, your agent first checks who sent the email, whether it’s a sc
 | Tone | Often long and stiff | <b>Short, the way you write to that person</b> |
 
 <sub>Same made-up emails, same three Claude models, with and without this skill. The picture shows the smallest one. [How we tested](docs/install.md#what-we-tested-version-22-december-2026)</sub>
+
+</div>
 
 ## Try it now
 
