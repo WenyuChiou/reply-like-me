@@ -14,7 +14,8 @@ Two different models each tried it as a user, in 15 and 27 situations. Both scor
 - **LINE, text and Slack** drafts have no greeting or sign-off.
 - **Nothing else got worse.** About 200 runs again: nothing was sent before "send it", none of the 40 scam answers had a draft, and sorting a 16-email inbox was fully right in all 12 runs.
 - **Known weakness:** if you give the content and say "send it" in one go ("tell Mom I'll come, just send it"), the smallest model sometimes sends it right away.
-- **Not tested yet:** starting without its name in Muse and dots, scheduled checks, and a real mailbox.
+- **Live Muse account (2.5):** in a new chat, with a made-up email and nobody naming the skill, it used it by itself, along with the writing style it had saved earlier. It saw a calendar clash and wrote only the "no" version. The private reason went to the user, not into the draft.
+- **Not tested yet:** starting without its name in dots, scheduled checks, and real emails from a mailbox.
 
 ## Version 2.4 (December 22, 2026)
 
