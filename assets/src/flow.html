@@ -5,21 +5,21 @@ body.tall { --row: 160px; --q: 41px; --s: 26px; --node: 66px; --t: 68px; --last:
 body { height: 1124px; padding: var(--top) 56px 0; }
 body.tall { height: 1600px; padding-left: 46px; padding-right: 46px; }
 .tall .heads, .tall .st { grid-template-columns: 1fr 548px; column-gap: 68px; }
-.name { font-size: calc(var(--t) * .5); font-weight: 800; letter-spacing: -.6px; }
-h1 { font-size: var(--t); line-height: 1.25; letter-spacing: -1.4px; font-weight: 800; white-space: nowrap; }
+.name { font-size: calc(var(--t) * .5); font-weight: 600; letter-spacing: -.6px; }
+h1 { font-size: var(--t); line-height: 1.25; letter-spacing: -1.4px; font-weight: 600; white-space: nowrap; }
 .heads, .st { display: grid; grid-template-columns: 1fr 520px; column-gap: 76px; }
 .heads { margin: 16px 0 6px; font-size: var(--s); font-weight: 700; }
 .heads span:first-child { padding-left: calc(var(--node) + 26px); color: #c9beff; } .heads span:last-child { color: #6ff0dc; }
 .stop { align-self: end; padding-bottom: 14px; font-size: var(--s); font-weight: 700; color: #ffb0bf; }
 .st { height: var(--row); align-items: center; position: relative; }
 .what { display: flex; align-items: center; gap: 26px; min-width: 0; }
-.what b { flex: none; width: var(--node); height: var(--node); border-radius: 50%; display: grid; place-items: center; font-size: calc(var(--node) * .47); font-weight: 800; background: #c9beff; color: #15123f; position: relative; z-index: 1; }
-.what h2 { font-size: var(--q); line-height: 1.22; font-weight: 800; }
+.what b { flex: none; width: var(--node); height: var(--node); border-radius: 50%; display: grid; place-items: center; font-size: calc(var(--node) * .47); font-weight: 600; background: #c9beff; color: #15123f; position: relative; z-index: 1; }
+.what h2 { font-size: var(--q); line-height: 1.22; font-weight: 600; }
 .what p { font-size: var(--s); line-height: 1.3; font-weight: 500; color: #ccd2ee; margin-top: 3px; }
 .st:not(.last)::before { content: ""; position: absolute; left: calc(var(--node) / 2 - 4px); top: 50%; width: 8px; height: 100%; background: linear-gradient(#c9beff, #c9beff); }
 .st:nth-last-child(2)::before { background: linear-gradient(#c9beff, #ff9ec4); height: calc(var(--row) / 2 + var(--last) / 2); }
 .out { position: relative; border-radius: 18px; padding: 0 24px; height: calc(var(--row) - 18px); display: flex; flex-direction: column; justify-content: center; background: #d9dbe6; color: #2c3044; }
-.out strong { font-size: calc(var(--s) + 2px); font-weight: 800; line-height: 1.28; } .out span { font-size: var(--s); font-weight: 500; line-height: 1.3; }
+.out strong { font-size: calc(var(--s) + 2px); font-weight: 600; line-height: 1.28; } .out span { font-size: var(--s); font-weight: 500; line-height: 1.3; }
 .out.scam { background: #ffc9d3; color: #5a1027; }
 .out::before, .draft::before { content: ""; position: absolute; left: -66px; top: 50%; width: 46px; height: 5px; margin-top: -2.5px; background: #d9dbe6; }
 .out::after, .draft::after { content: ""; position: absolute; left: -24px; top: 50%; border: 11px solid transparent; border-left: 16px solid #d9dbe6; border-right: 0; margin-top: -11px; }
@@ -32,7 +32,7 @@ h1 { font-size: var(--t); line-height: 1.25; letter-spacing: -1.4px; font-weight
 .draft { position: relative; background: #fff; color: #15123f; border-radius: 22px; padding: 0 26px; height: calc(var(--last) - 26px); display: flex; flex-direction: column; justify-content: center; box-shadow: 0 0 0 5px #ff9ec4, 0 16px 40px rgba(0,0,0,.4); }
 .draft::before { background: #ff9ec4; } .draft::after { border-left-color: #ff9ec4; }
 .draft small { font-size: calc(var(--s) - 1px); font-weight: 700; color: #6b6f86; } .draft p { font-size: var(--d); line-height: 1.36; font-weight: 700; margin: 5px 0 9px; }
-.draft em { font-style: normal; font-size: var(--s); font-weight: 800; color: #5b43d6; }
+.draft em { font-style: normal; font-size: var(--s); font-weight: 600; color: #5b43d6; }
 </style></head><body class="{{body}}">
 <div class="name brand">Reply Like Me</div>
 <h1 data-fit="title">{{title}}</h1>

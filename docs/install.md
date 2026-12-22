@@ -68,6 +68,12 @@ To let it check when you're free, connect your calendar too. In some agents, mai
 
 If your agent can read your inbox but not your sent mail, it can't tell whether you already replied. It should then say so in its answer.
 
+## Update or remove it
+
+- Installed with the command: `npx skills@latest update reply-like-me -g` or `npx skills@latest remove reply-like-me -g`.
+- Uploaded to an app: upload the new file, or delete the skill.
+- Added by chat: send the message again, or ask it to delete the skill.
+
 ## Check it works
 
 1. Open a new chat, ask "What skills do you have?" and look for `reply-like-me`. "Saved!" in the same chat doesn't count.

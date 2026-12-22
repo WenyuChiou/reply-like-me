@@ -4,12 +4,10 @@
       "lang": "en"
     },
     "cover": {
-      "head": "Make your AI agent reply like you. It checks first, then drafts.",
       "before": "Before",
       "after": "After",
-      "old": "<p>Hi Ben,</p><p>Tuesday, Dec 29 at 3 pm works for me, so let’s move the meeting then.</p><p>I haven’t finished the slides yet, so I’ll send them over once they’re ready. Let me know if you need anything before then.</p><p>Thanks,<br>Jo</p>",
-      "new": "yep tuesday at 3 works for me. slides aren’t finished yet, i’ll send them over once they’re ready",
-      "why": "You usually write: “yep, will send tonight”"
+      "old": "Hi Ben,<br>Tuesday, Dec 29 at 3 pm works for me, so let’s move the meeting then.<br>I haven’t finished the slides yet, so I’ll send them over once they’re ready…",
+      "new": "yep tuesday at 3 works for me. slides aren’t finished yet, i’ll send them over once they’re ready"
     },
     "flow": {
       "title": "It checks first, then writes your draft",
@@ -47,10 +45,10 @@
       "hw": "What it uses"
     },
     "social-preview": {
-      "head": "Make your AI agent reply like you. It checks first, then drafts.",
+      "head": "Make your AI agent reply to email like you",
       "before": "Before",
       "after": "After",
-      "old": "Hi Ben,<br>Tuesday, Dec 29 at 3 pm works for me, so let’s move the meeting then…",
+      "old": "Hi Ben,<br>Tuesday, Dec 29 at 3 pm works for me, so let’s move the meeting then.<br>I haven’t finished the slides yet, so I’ll send them over once they’re ready…",
       "new": "yep tuesday at 3 works for me. slides aren’t finished yet, i’ll send them over once they’re ready"
     }
   },
@@ -59,12 +57,10 @@
       "lang": "zh-TW"
     },
     "cover": {
-      "head": "讓 AI agent 像你一樣回信，還會先幫你把關",
       "before": "用之前",
       "after": "用之後",
-      "old": "<p>雅婷你好，</p><p>週二（12/29）下午三點可以，會議就改到那天。</p><p>簡報我還沒做完，目前還在整理中，完成後再先給你看。</p><p>謝謝，<br>Jo</p>",
-      "new": "好喔 週二下午三點可以<br>簡報還沒做完 好了再傳給你",
-      "why": "因為你平常都這樣回：「好喔 晚點傳」"
+      "old": "雅婷你好，<br>週二（12/29）下午三點可以，會議就改到那天。<br>簡報我還沒做完，目前還在整理中，完成後再先給你看……",
+      "new": "好喔 週二下午三點可以<br>簡報還沒做完 好了再傳給你"
     },
     "flow": {
       "title": "先層層把關，再幫你寫草稿",
@@ -107,12 +103,10 @@
       "lang": "zh-CN"
     },
     "cover": {
-      "head": "让 AI agent 像你一样回邮件，还会先帮你把关",
       "before": "用之前",
       "after": "用之后",
-      "old": "<p>雅婷你好，</p><p>周二（12/29）下午三点可以，那就把会议改到那天。</p><p>PPT 目前还没做完，我会尽快完成，预计[日期/时间]前先发给你看。如果有特别想先确认的部分，告诉我，我会优先处理。</p><p>谢谢！<br>Jo</p>",
-      "new": "好的 周二下午三点可以<br>PPT还没做完 做好了再发你",
-      "why": "因为你平常都这样回：「好的 晚点发」"
+      "old": "雅婷你好，<br>周二（12/29）下午三点可以，那就把会议改到那天。<br>PPT 目前还没做完，我会尽快完成……",
+      "new": "好的 周二下午三点可以<br>PPT还没做完 做好了再发你"
     },
     "flow": {
       "title": "先层层把关，再帮你写草稿",
@@ -155,12 +149,10 @@
       "lang": "ja"
     },
     "cover": {
-      "head": "AI エージェントが、しっかり確認してから、あなたらしく返信",
       "before": "使う前",
       "after": "使った後",
-      "old": "<p>美咲さん</p><p>お疲れさまです。<br>火曜（12/29）の15時で大丈夫です。日程の変更ありがとうございます。</p><p>資料はまだ準備できておらず、申し訳ありません。できあがり次第お送りしますので、もう少しお待ちいただけますでしょうか。</p>",
-      "new": "了解！<br>火曜の15時で大丈夫だよ。<br>資料はまだ準備中で、<br>できたら送るね。",
-      "why": "いつもの書き方：「りょうかい、あとで送るね」"
+      "old": "美咲さん<br>お疲れさまです。火曜（12/29）の15時で大丈夫です。日程の変更ありがとうございます。<br>資料はまだ準備できておらず、申し訳ありません……",
+      "new": "了解！火曜の15時で大丈夫だよ。<br>資料はまだ準備中で、<br>できたら送るね。"
     },
     "flow": {
       "title": "しっかり確認してから、下書きを書く",

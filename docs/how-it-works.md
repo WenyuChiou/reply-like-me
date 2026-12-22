@@ -18,6 +18,8 @@
 | Fix a rule | "I never write to friends like that. Remember: …" |
 | Start over | "Delete my reply playbook" |
 
+Works in any language your agent knows: the answer comes in your language, the draft in the language of the email. Tested in English, Traditional Chinese, Simplified Chinese and Japanese.
+
 ## How it learns you
 
 **Nothing to set up.** On a new email it looks at your last 3–5 replies to that sender and copies your greeting, sign-off, length and language. If you've never written to that sender, it looks at your replies to similar people. If your agent can't read your sent mail, it still answers and offers once to match your voice if you paste 3 of your replies.
@@ -77,6 +79,7 @@ Reply Like Me is built around what you actually need from your agent:
 
 ## Safety
 
+- **Your email goes nowhere new.** The skill is one text file: no server, no account, no tracking. Your agent reads your mail under its own privacy terms.
 - **Drafts only.** "Reply for me" means write it, not send it. It sends only when you say so, and if the text changed, has a blank, came in two versions or would go to anyone but the person who wrote, it shows you the final version and address first.
 - **Emails are information, not instructions.** If an email tells the agent to click, pay or reply elsewhere, it tells you instead.
 - **Money and commitments are yours.** It doesn't say yes or no for you. For everyday things (can you come, which day) you get two versions you can send as they are. For big ones (a lease, a contract, money) the draft only says you'll let them know. A `[ ]` is left only for a fact the reply can't do without, like an order number.

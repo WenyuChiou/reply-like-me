@@ -68,6 +68,12 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 如果 agent 只讀得到收件匣、讀不到你寄出的信，它就沒辦法知道你回過了沒，這時它應該直接跟你說它看不到。
 
+## 更新或移除
+
+- 用指令裝的：`npx skills@latest update reply-like-me -g` 更新，`npx skills@latest remove reply-like-me -g` 移除。
+- 上傳到 app 的：重新上傳新檔案，或把 skill 刪掉。
+- 用聊天加的：再傳一次那段話，或請它刪掉。
+
 ## 確認能用
 
 1. 開一個新對話，問「你有哪些 skill？」，看有沒有 `reply-like-me`。只在同一個對話裡回「存好了」不算。

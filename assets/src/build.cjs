@@ -6,7 +6,7 @@ const { chromium } = require('playwright');
 const here = __dirname, out = path.join(here, '..');
 const strings = JSON.parse(fs.readFileSync(path.join(here, 'strings.json'), 'utf8'));
 const fontCss = process.env.FONT_CSS ? `<link rel="stylesheet" href="file://${path.resolve(process.env.FONT_CSS)}">` : '';
-const pages = { cover: [1280, 640], flow: [1280, 1124], 'social-preview': [1280, 640] };
+const pages = { cover: [1280, 392], flow: [1280, 1124], 'social-preview': [1280, 640] };
 
 (async () => {
   const browser = await chromium.launch();
