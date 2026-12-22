@@ -232,11 +232,12 @@ Your agent also sees an e-signature notice from yesterday: "Completed: Spring pa
 Already done: you signed the spring payment worksheet yesterday (e-signature notice).
 ```
 
-If the notice were for last fall's worksheet, or there were no notice at all, the answer changes:
+If the notice were for last fall's worksheet, the answer changes:
 
 ```
 No reply needed: a notice to a list of students.
 To do: complete the spring payment worksheet by Jan 5, if you're on the list.
+Heads-up: the one you signed was last fall's, not this one.
 Couldn't check: whether you're on the list.
 ```
 

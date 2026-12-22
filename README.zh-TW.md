@@ -19,13 +19,15 @@
 
 ## 1. 加到你的 agent
 
+平常用的是 Claude、ChatGPT 或 Gemini？直接看[可以上傳檔案的 app](#可以上傳檔案的-app)。
+
 ### 用聊天的 agent
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Agent | 這是什麼 |
 |:-:|---|---|
-| <img src="assets/agents/muse.svg" alt="Muse 圖示" width="44"> | **Muse**（Meta Muse） | Meta 的個人 AI 助理 |
-| <img src="assets/agents/dots.svg" alt="OpenAI 圖示" width="44"> | **dots**（OpenAI dots） | OpenAI 在 ChatGPT 裡的隨時待命助理 |
-| <img src="assets/agents/grok-bot.svg" alt="Grok Bot 圖示" width="44"> | **Grok Bot** | xAI 的隨時待命助理，和 Grok 聊天 app 是分開的 |
+| <img src="assets/agents/muse.svg" alt="Muse 圖示" width="44"> | **Muse**（Meta Muse） | Meta 的個人 AI 助理，有自己的 app。[怎麼開始](https://www.meta.com/help/superintelligence/1331373868832401/) |
+| <img src="assets/agents/dots.svg" alt="OpenAI 圖示" width="44"> | **dots**（OpenAI dots） | OpenAI 在 ChatGPT 裡的隨時待命助理，要先建立一個，和一般 ChatGPT 對話不同。[怎麼開始](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) |
+| <img src="assets/agents/grok-bot.svg" alt="Grok Bot 圖示" width="44"> | **Grok Bot** | xAI 的隨時待命助理，和 Grok 聊天 app 是分開的。[怎麼開始](https://docs.x.ai/grok-bot/get-started) |
 
 把這段話傳給它：
 
@@ -34,7 +36,9 @@
 https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
 ```
 
-它打不開連結的話，改貼 [SKILL.md](skills/reply-like-me/SKILL.md) 的全文。這幾個 agent 還沒有官方的「匯入 SKILL.md」按鈕，如果開新對話後它忘了，再傳一次就好。
+接著問它「你有哪些 skill？」，確認有 `reply-like-me`。沒有的話，打開 [SKILL.md](skills/reply-like-me/SKILL.md)，按右上角的複製鈕（Copy raw file），把全文貼給它。
+
+**先知道：** 這三個還沒有官方的「匯入 SKILL.md」按鈕，我們也還沒用真實帳號測過。開新對話時先說「用 reply-like-me」，它說沒有就再傳一次。官方有寫明可以上傳 skill 的，是下面的 Claude、ChatGPT 和 Gemini。
 
 ### 可以上傳檔案的 app
 
@@ -44,7 +48,10 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 | <img src="assets/agents/chatgpt.svg" alt="ChatGPT 圖示" width="44"> | **ChatGPT** | Plugins → Skills → Add → Upload from your computer（看你的方案有沒有開放） |
 | <img src="assets/agents/gemini.svg" alt="Gemini 圖示" width="44"> | **Gemini**（網頁版） | Customize → Skills → Create → Upload（部分國家還沒有） |
 
-打開 [SKILL.md](skills/reply-like-me/SKILL.md)，按右上角的下載鈕，再上傳那個檔案。Claude 和 Gemini 都不用壓成 zip。
+打開 [SKILL.md](skills/reply-like-me/SKILL.md)，按右上角的下載鈕，再上傳那個檔案。
+
+- **Claude：** 先到 Settings → Capabilities 打開 code execution and file creation，才能上傳。
+- **ChatGPT：** 如果它只收 zip，建一個叫 `reply-like-me` 的資料夾，把檔案放進去，再壓縮。
 
 ### 裝在電腦上的 agent
 
@@ -60,17 +67,19 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 | <img src="assets/agents/cursor.svg" alt="Cursor 圖示" width="44"> | **Cursor** | AI 程式編輯器 |
 | <img src="assets/agents/github-copilot.svg" alt="GitHub Copilot 圖示" width="44"> | **GitHub Copilot** | GitHub 的寫程式 agent |
 
-以上全部用同一行指令，[還有更多 agent](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) 也能用：
+以上全部用同一行指令，[還有更多 agent](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) 也能用。打開終端機（Terminal）貼上，電腦要先裝 [Node.js](https://nodejs.org)：
 
 ```bash
 npx skills@latest add WenyuChiou/reply-like-me -g
 ```
 
+這個安裝工具會送出匿名使用統計，[可以關掉](docs/install.zh-TW.md#指令裝在電腦上的-agent)。skill 本身不會送出任何東西。
+
 用的是 Muse Code、Perplexity、Copilot Cowork、Manus 或其他 agent？看[所有安裝方式](docs/install.zh-TW.md)，裡面也寫了哪些實際測過。
 
 ## 2. 連信箱（可選）
 
-不連也能用，把信貼上就好。agent 讀得到你的信箱時，它還會檢查你是不是已經回過，並照你平常回這個人的方式寫。只要開「讀取」權限就夠。
+不連也能用，把信貼上就好。agent 讀得到你的信箱時，它還會檢查你是不是已經回過，並照你平常回這個人的方式寫。只要開「讀取」權限就夠；想叫它幫你寄，才需要寄信權限。[每個 agent 怎麼連](docs/install.zh-TW.md#連信箱可選)
 
 | 它會看 | 為了知道 | 看不到的話 |
 |---|---|---|
@@ -107,7 +116,9 @@ Wenyu
 | 「這封信什麼意思？」 | 它對你代表什麼，以及你要做什麼 |
 | 「詳細」 | 信裡的每個要求，以及它沒辦法確認的事 |
 | 「先學我怎麼回信」 | 一份你的回信習慣，讓你修正 |
-| 「寄出」 | agent 能寄信、內容沒改過、也沒有空白時才會寄 |
+| 「寄出」 | agent 有寄信權限，內容沒改過、沒有空白，而且只寄給原寄件人時，才會直接寄。其他情況會先給你確認 |
+
+貼信的時候，把寄件地址、收件人和日期一起貼上，答案會更準。有連信箱的話不用貼，說寄件人就好：「Mark 那封要不要回？」
 
 <p align="center">
   <img src="assets/flow.zh-TW.jpg" alt="Reply Like Me 的流程：你問一句，它檢查信是不是真的、你處理過沒、是不是寄給你、哪些要你決定，然後給你答案和草稿" width="860">
@@ -127,7 +138,7 @@ Wenyu
 
 **和 Smart Reply 或「幫我寫」有什麼不同？** 那些只幫你寫字。這個先告訴你該不該回，以及回了等於答應什麼。
 
-**怎麼更新或移除？** `npx skills@latest update reply-like-me` 或 `npx skills@latest remove reply-like-me`。用 app 的話，重新上傳新檔案，或把 skill 刪掉。
+**怎麼更新或移除？** `npx skills@latest update reply-like-me -g` 或 `npx skills@latest remove reply-like-me -g`。用 app 的話，重新上傳新檔案，或把 skill 刪掉。用聊天加的，再傳一次那段話，或叫它刪掉。
 
 ## 更多
 

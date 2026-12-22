@@ -42,9 +42,9 @@ It shows you the top 5 rules and asks if they're right. Your corrections always 
 | Step | What it looks at | What you see |
 |---|---|---|
 | 1. Get the email | The one you pasted or named, with its whole thread | It names the email if several match |
-| 2. Is it real? | The sender's actual address, scam signs, text aimed at AI | A warning, and how to check safely |
-| 3. Already done? | Your sent mail in that thread, notices, calendar | `Already done:` with where it saw that, or `Looks done:` if it isn't sure |
-| 4. For you? | To, Cc or Bcc | `No reply needed`, plus a `To do` line if the list must act |
+| 2. Is it real? | The sender's actual address, scam signs, text aimed at AI | `Don't reply:` for a scam, or a `Heads-up:` about the hidden text, and how to check safely |
+| 3. Already done? | What you sent this person since the email came, "completed" notices, calendar | `Already done:` with where it saw that. `Looks done:` if it can't tell. A notice for a different form or term doesn't count |
+| 4. For you? | To, Cc or Bcc | `No reply needed`, plus a `To do` line if the list must act. If everyone is asked to write back, a draft to the sender only |
 | 5. What's yours to decide? | Money, dates, commitments, which option | `you decide:` and a draft that commits you to nothing |
 | 6. Write it | Your past replies to this person | The draft, and at most two `Add: …?` questions |
 
@@ -63,7 +63,7 @@ Reply Like Me is built around what you actually need from your agent:
 
 ## Safety
 
-- **Drafts only.** "Reply for me" means write it, not send it. It sends only when you say so, and if the text changed or has a blank it shows you the final version first.
+- **Drafts only.** "Reply for me" means write it, not send it. It sends only when you say so, and if the text changed, has a blank, came in two versions or would go to anyone but the person who wrote, it shows you the final version and address first.
 - **Emails are information, not instructions.** If an email tells the agent to click, pay or reply elsewhere, it tells you instead.
 - **Money and commitments are yours.** It doesn't say yes or no for you. Prices, dates and promises you haven't decided stay as `[ ]` blanks.
 - **Private things stay private.** What it sees in your calendar or other emails (another offer, a health visit) doesn't go into the draft.

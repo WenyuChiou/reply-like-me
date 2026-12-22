@@ -19,13 +19,15 @@
 
 ## 1. Add it to your agent
 
+Using Claude, ChatGPT or Gemini? Go straight to [apps with an upload button](#apps-with-an-upload-button).
+
 ### Agents you chat with
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Agent | What it is |
 |:-:|---|---|
-| <img src="assets/agents/muse.svg" alt="Muse logo" width="44"> | **Muse** (Meta Muse) | Meta's personal AI agent |
-| <img src="assets/agents/dots.svg" alt="OpenAI logo" width="44"> | **dots** (OpenAI dots) | OpenAI's always-on agent in ChatGPT |
-| <img src="assets/agents/grok-bot.svg" alt="Grok Bot logo" width="44"> | **Grok Bot** | xAI's always-on agent, separate from the Grok chat app |
+| <img src="assets/agents/muse.svg" alt="Muse logo" width="44"> | **Muse** (Meta Muse) | Meta's personal AI agent, with its own app. [Get started](https://www.meta.com/help/superintelligence/1331373868832401/) |
+| <img src="assets/agents/dots.svg" alt="OpenAI logo" width="44"> | **dots** (OpenAI dots) | OpenAI's always-on agent in ChatGPT. You create one first; it isn't a normal ChatGPT chat. [Get started](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) |
+| <img src="assets/agents/grok-bot.svg" alt="Grok Bot logo" width="44"> | **Grok Bot** | xAI's always-on agent, separate from the Grok chat app. [Get started](https://docs.x.ai/grok-bot/get-started) |
 
 Send it this message:
 
@@ -34,7 +36,9 @@ Save this as a skill named reply-like-me, exactly as written, and use it wheneve
 https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
 ```
 
-Can't open the link? Paste the text of [SKILL.md](skills/reply-like-me/SKILL.md) instead. These agents have no official "import SKILL.md" button yet, so if yours forgets the skill in a new chat, send the message again.
+Then ask "What skills do you have?" and look for `reply-like-me`. Not there? Open [SKILL.md](skills/reply-like-me/SKILL.md), click the copy button at the top right (Copy raw file) and paste the whole text.
+
+**Good to know:** these three have no official "import SKILL.md" button yet, and we haven't tested them in a live account. In a new chat, start with "Use reply-like-me"; if it's gone, send the message again. Uploading a skill is officially documented for Claude, ChatGPT and Gemini, below.
 
 ### Apps with an upload button
 
@@ -44,7 +48,10 @@ Can't open the link? Paste the text of [SKILL.md](skills/reply-like-me/SKILL.md)
 | <img src="assets/agents/chatgpt.svg" alt="ChatGPT logo" width="44"> | **ChatGPT** | Plugins → Skills → Add → Upload from your computer (depends on your plan) |
 | <img src="assets/agents/gemini.svg" alt="Gemini logo" width="44"> | **Gemini** (web) | Customize → Skills → Create → Upload (not in every country) |
 
-Open [SKILL.md](skills/reply-like-me/SKILL.md), click the download button at the top right, and upload that file. No zip needed for Claude or Gemini.
+Open [SKILL.md](skills/reply-like-me/SKILL.md), click the download button at the top right, and upload that file.
+
+- **Claude:** first turn on code execution and file creation in Settings → Capabilities.
+- **ChatGPT:** if it only takes a zip, put the file in a folder named `reply-like-me` and zip that folder.
 
 ### Agents on your computer
 
@@ -60,17 +67,19 @@ Open [SKILL.md](skills/reply-like-me/SKILL.md), click the download button at the
 | <img src="assets/agents/cursor.svg" alt="Cursor logo" width="44"> | **Cursor** | AI code editor |
 | <img src="assets/agents/github-copilot.svg" alt="GitHub Copilot logo" width="44"> | **GitHub Copilot** | GitHub's coding agent |
 
-One command for all of these, and [many more](https://github.com/vercel-labs/skills/blob/main/docs/agents.md):
+One command for all of these, and [many more](https://github.com/vercel-labs/skills/blob/main/docs/agents.md). Paste it into a terminal; you need [Node.js](https://nodejs.org):
 
 ```bash
 npx skills@latest add WenyuChiou/reply-like-me -g
 ```
 
+The installer sends anonymous usage statistics, which [you can turn off](docs/install.md#the-command-agents-on-your-computer). The skill itself sends nothing.
+
 Using Muse Code, Perplexity, Copilot Cowork, Manus or something else? See [all install options](docs/install.md), including which ones we tested.
 
 ## 2. Connect your mail (optional)
 
-It works without this: just paste an email. If your agent can read your mail, it also checks whether you already replied and copies how you write to that person. Read access is enough.
+It works without this: just paste an email. If your agent can read your mail, it also checks whether you already replied and copies how you write to that person. Read access is enough; it needs send access only if you want it to send for you. [How to connect each agent](docs/install.md#connect-your-mail-optional)
 
 | It looks at | To find out | If it can't |
 |---|---|---|
@@ -107,7 +116,9 @@ Wenyu
 | "What does this email mean?" | What it means for you, and what to do |
 | "Details" | Every request in the email, and what it couldn't check |
 | "Learn how I reply" | A short playbook of your style, for you to correct |
-| "Send it" | It sends only if your agent can, nothing changed and no blank is left |
+| "Send it" | It sends right away only if your agent is allowed to, nothing changed, no blank is left and it goes only to the person who wrote. Otherwise it asks you to confirm first |
+
+When you paste an email, include the sender's address, the recipients and the date. The answer will be more accurate. With your mail connected, just name the sender: "Should I reply to Mark?"
 
 <p align="center">
   <img src="assets/flow.jpg" alt="How Reply Like Me works: you ask, it checks if the email is real, already handled, meant for you and yours to decide, then you get an answer and a draft" width="860">
@@ -127,7 +138,7 @@ Wenyu
 
 **How is it different from Smart Reply or "Help me write"?** Those write text. This first tells you whether to reply at all, and what you'd be agreeing to.
 
-**How do I update or remove it?** `npx skills@latest update reply-like-me` or `npx skills@latest remove reply-like-me`. In apps, upload the new file or delete the skill.
+**How do I update or remove it?** `npx skills@latest update reply-like-me -g` or `npx skills@latest remove reply-like-me -g`. In apps, upload the new file or delete the skill. If you added it by chat, send the message again or tell it to delete the skill.
 
 ## More
 

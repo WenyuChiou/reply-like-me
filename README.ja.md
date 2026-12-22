@@ -19,13 +19,15 @@
 
 ## 1. エージェントに追加する
 
+普段 Claude、ChatGPT、Gemini を使っている方は、[ファイルをアップロードできるアプリ](#ファイルをアップロードできるアプリ)へどうぞ。
+
 ### チャットで使うエージェント
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | エージェント | 何のこと？ |
 |:-:|---|---|
-| <img src="assets/agents/muse.svg" alt="Muse のロゴ" width="44"> | **Muse**（Meta Muse） | Meta のパーソナル AI エージェント |
-| <img src="assets/agents/dots.svg" alt="OpenAI のロゴ" width="44"> | **dots**（OpenAI dots） | ChatGPT の中で常に動く OpenAI のエージェント |
-| <img src="assets/agents/grok-bot.svg" alt="Grok Bot のロゴ" width="44"> | **Grok Bot** | xAI の常時稼働エージェント。Grok のチャットアプリとは別のものです |
+| <img src="assets/agents/muse.svg" alt="Muse のロゴ" width="44"> | **Muse**（Meta Muse） | Meta のパーソナル AI エージェント。専用アプリがあります。[始め方](https://www.meta.com/help/superintelligence/1331373868832401/) |
+| <img src="assets/agents/dots.svg" alt="OpenAI のロゴ" width="44"> | **dots**（OpenAI dots） | ChatGPT の中で常に動く OpenAI のエージェント。普通のチャットとは別に、最初に作成します。[始め方](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) |
+| <img src="assets/agents/grok-bot.svg" alt="Grok Bot のロゴ" width="44"> | **Grok Bot** | xAI の常時稼働エージェント。Grok のチャットアプリとは別のものです。[始め方](https://docs.x.ai/grok-bot/get-started) |
 
 このメッセージを送ってください：
 
@@ -34,7 +36,9 @@
 https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
 ```
 
-リンクを開けない場合は、[SKILL.md](skills/reply-like-me/SKILL.md) の全文を貼り付けてください。これらのエージェントには公式の「SKILL.md を取り込む」ボタンがまだありません。新しいチャットで忘れていたら、もう一度送ってください。
+次に「どんなスキルがある？」と聞いて、`reply-like-me` があるか確認します。なければ [SKILL.md](skills/reply-like-me/SKILL.md) を開き、右上のコピーボタン（Copy raw file）で全文をコピーして貼り付けてください。
+
+**ご注意：** この 3 つには公式の「SKILL.md を取り込む」ボタンがまだなく、実際のアカウントでの動作も未確認です。新しいチャットでは最初に「reply-like-me を使って」と伝え、なければもう一度送ってください。スキルのアップロードが公式に案内されているのは、下の Claude、ChatGPT、Gemini です。
 
 ### ファイルをアップロードできるアプリ
 
@@ -44,7 +48,10 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 | <img src="assets/agents/chatgpt.svg" alt="ChatGPT のロゴ" width="44"> | **ChatGPT** | Plugins → Skills → Add → Upload from your computer（プランによります） |
 | <img src="assets/agents/gemini.svg" alt="Gemini のロゴ" width="44"> | **Gemini**（Web） | Customize → Skills → Create → Upload（一部の国では未対応） |
 
-[SKILL.md](skills/reply-like-me/SKILL.md) を開き、右上のダウンロードボタンで保存して、そのファイルをアップロードします。Claude と Gemini では zip にする必要はありません。
+[SKILL.md](skills/reply-like-me/SKILL.md) を開き、右上のダウンロードボタンで保存して、そのファイルをアップロードします。
+
+- **Claude：** 先に Settings → Capabilities で code execution and file creation をオンにします。
+- **ChatGPT：** zip しか受け付けない場合は、`reply-like-me` という名前のフォルダにファイルを入れて圧縮します。
 
 ### パソコンで動くエージェント
 
@@ -60,17 +67,19 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 | <img src="assets/agents/cursor.svg" alt="Cursor のロゴ" width="44"> | **Cursor** | AI コードエディタ |
 | <img src="assets/agents/github-copilot.svg" alt="GitHub Copilot のロゴ" width="44"> | **GitHub Copilot** | GitHub のコーディングエージェント |
 
-どれも同じコマンド 1 つで追加できます。[ほかの多くのエージェント](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)にも対応しています：
+どれも同じコマンド 1 つで追加できます。[ほかの多くのエージェント](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)にも対応しています。ターミナルに貼り付けて実行します（先に [Node.js](https://nodejs.org) が必要です）：
 
 ```bash
 npx skills@latest add WenyuChiou/reply-like-me -g
 ```
 
+このインストーラーは匿名の利用統計を送信します。[オフにできます](docs/install.md#the-command-agents-on-your-computer)（英語）。スキル自体は何も送信しません。
+
 Muse Code、Perplexity、Copilot Cowork、Manus などを使っている場合は、[すべてのインストール方法](docs/install.md)（英語）をご覧ください。実際に試したものも載せています。
 
 ## 2. メールをつなぐ（任意）
 
-つながなくても、メールを貼り付ければ使えます。エージェントがメールを読めるなら、すでに返信したかを確認し、その相手への普段の書き方に合わせます。読み取り権限だけで十分です。
+つながなくても、メールを貼り付ければ使えます。エージェントがメールを読めるなら、すでに返信したかを確認し、その相手への普段の書き方に合わせます。読み取り権限だけで十分です。送信まで任せたいときだけ、送信権限が必要です。[エージェントごとのつなぎ方](docs/install.md#connect-your-mail-optional)（英語）
 
 | 見るもの | わかること | 見られないとき |
 |---|---|---|
@@ -107,7 +116,9 @@ Wenyu
 | 「このメールはどういう意味？」 | あなたにとっての意味と、やること |
 | 「詳しく」 | メールのすべての要望と、確認できなかったこと |
 | 「返信の書き方を覚えて」 | あなたの書き方のまとめ（自分で直せます） |
-| 「送って」 | エージェントが送信でき、文面に変更も空欄もないときだけ送ります |
+| 「送って」 | 送信権限があり、文面に変更も空欄もなく、元の差出人だけに送る場合は、そのまま送ります。それ以外は先に確認します |
+
+メールを貼り付けるときは、差出人のアドレス、宛先、日付も一緒に貼ると、より正確に答えられます。メールをつないでいれば、貼らずに「Mark さんのメール、返信したほうがいい？」と聞くだけで大丈夫です。
 
 <p align="center">
   <img src="assets/flow.ja.jpg" alt="Reply Like Me の流れ：聞くと、本物か、対応済みか、自分宛てか、自分で決めることは何かを確認し、答えと下書きを返します" width="860">
@@ -127,7 +138,7 @@ Wenyu
 
 **Smart Reply や「文書作成サポート」との違いは？** それらは文章を書くだけです。これは、そもそも返信すべきか、返信すると何に同意することになるかを先に伝えます。
 
-**更新や削除の方法は？** `npx skills@latest update reply-like-me` または `npx skills@latest remove reply-like-me`。アプリの場合は、新しいファイルをアップロードするか、スキルを削除します。
+**更新や削除の方法は？** `npx skills@latest update reply-like-me -g` または `npx skills@latest remove reply-like-me -g`。アプリの場合は、新しいファイルをアップロードするか、スキルを削除します。チャットで追加した場合は、もう一度メッセージを送るか、削除するように伝えます。
 
 ## もっと見る
 
