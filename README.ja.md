@@ -41,7 +41,7 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 
 **ご注意：**
 
-- Muse、dots、Grok Bot には公式の「SKILL.md を取り込む」ボタンがまだありません。dots は実際のアカウントで試しました（バージョン 1.7、[架空のメール 4 通](docs/install.md#what-we-tested-version-18-december-2026)、英語）。Muse と Grok Bot は、最近のバージョンではまだ試していません。
+- Muse、dots、Grok Bot には公式の「SKILL.md を取り込む」ボタンがまだありません。dots は実際のアカウントで試しました（バージョン 1.8、[架空のメール 4 通](docs/install.md#what-we-tested-version-18-december-2026)、英語）。Muse と Grok Bot は、最近のバージョンではまだ試していません。
 - 新しいチャットでは毎回、最初に「reply-like-me を使って」と伝え、なければもう一度送ってください。このスキルがないエージェントは、「返信して」と言われるとそのまま送信することがあります。
 - dots の公式ヘルプにあるのは、[スキルを入れたパソコンをつなぐ方法](docs/install.md)（英語）だけです。
 
