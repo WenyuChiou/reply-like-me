@@ -16,7 +16,7 @@ It only writes drafts. Nothing is sent until you say “send it”, and we never
 
 ### 1. Add it to your agent
 
-<kbd><img src="assets/agents/muse.svg" alt="Muse logo" width="20" align="middle"> Muse</kbd> <kbd><img src="assets/agents/dots.svg" alt="dots logo" width="20" align="middle"> dots</kbd> <kbd><img src="assets/agents/grok-bot.svg" alt="Grok Bot logo" width="20" align="middle"> Grok Bot</kbd>
+<img src="assets/agents/chip-muse.svg" alt="Muse" height="28"> <img src="assets/agents/chip-dots.svg" alt="dots" height="28"> <img src="assets/agents/chip-grok-bot.svg" alt="Grok Bot" height="28">
 
 Send it this message:
 
@@ -27,11 +27,11 @@ From now on, use it every time you read or answer my email,
 even if I don’t name it. Please remember that too.
 ```
 
-<kbd><img src="assets/agents/claude.svg" alt="Claude logo" width="20" align="middle"> Claude</kbd> <kbd><img src="assets/agents/claude-duet.svg" alt="Claude Duet logo" width="20" align="middle"> Claude Duet</kbd> <kbd><img src="assets/agents/chatgpt.svg" alt="ChatGPT logo" width="20" align="middle"> ChatGPT</kbd> <kbd><img src="assets/agents/gemini.svg" alt="Gemini logo" width="20" align="middle"> Gemini</kbd>
+<img src="assets/agents/chip-claude.svg" alt="Claude" height="28"> <img src="assets/agents/chip-claude-duet.svg" alt="Claude Duet" height="28"> <img src="assets/agents/chip-chatgpt.svg" alt="ChatGPT" height="28"> <img src="assets/agents/chip-gemini.svg" alt="Gemini" height="28">
 
 Download [SKILL.md](skills/reply-like-me/SKILL.md) (button at the top right), then upload it. In Claude: Plugins → Add → Upload skill. [Other apps](docs/install.md#upload-it-to-an-app)
 
-<kbd><img src="assets/agents/openclaw.svg" alt="OpenClaw logo" width="20" align="middle"> OpenClaw</kbd> <kbd><img src="assets/agents/claude-code.svg" alt="Claude Code logo" width="20" align="middle"> Claude Code</kbd> <kbd><img src="assets/agents/codex.svg" alt="Codex logo" width="20" align="middle"> Codex</kbd> <kbd><img src="assets/agents/cursor.svg" alt="Cursor logo" width="20" align="middle"> Cursor</kbd>
+<img src="assets/agents/chip-openclaw.svg" alt="OpenClaw" height="28"> <img src="assets/agents/chip-claude-code.svg" alt="Claude Code" height="28"> <img src="assets/agents/chip-codex.svg" alt="Codex" height="28"> <img src="assets/agents/chip-cursor.svg" alt="Cursor" height="28">
 
 <details>
 <summary>Install with one command</summary>
