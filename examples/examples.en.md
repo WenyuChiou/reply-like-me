@@ -35,7 +35,7 @@ Examples 1–5 assume this reply playbook is already in memory:
 
 ## 1. A friend's wedding invite
 
-> **From:** An (college friend) · **Subject:** We're getting married! 🎉
+> **From:** An (college friend) an@friend.example · **Date:** Jan 12 · **Subject:** We're getting married! 🎉
 >
 > Eric! We're having our wedding lunch in Taichung on Sat, March 21, and we'd love you to come.
 > Please fill in the form by Jan 31: coming or not, plus-one, vegetarian or not.
@@ -44,7 +44,7 @@ Examples 1–5 assume this reply playbook is already in memory:
 ```
 Reply this week: a close friend's wedding on March 21; the form is due Jan 31.
 Stance: warm congratulations; you decide: go or not, and whether to send a gift.
-Heads-up: either version is your RSVP; the form is still yours to fill in.
+Heads-up: either version is your RSVP; plus-one and vegetarian still go in the form.
 Draft (going):
 恭喜你們！！🎉 好替你們開心
 3/21 我會到，[一個人／帶伴]！
@@ -61,7 +61,7 @@ Going or not is your decision, so you get both. It doesn't make up a reason for 
 
 ## 2. Landlord renewal with a rent increase
 
-> **From:** Mark Lee (Maple Court Apartments) · **Subject:** Lease renewal – Unit 3B
+> **From:** Mark Lee (Maple Court Apartments) mark@maplecourt.example · **Date:** Mar 2 · **Subject:** Lease renewal – Unit 3B
 >
 > Hi Eric, your lease ends on May 31. We'd like to offer a 12-month renewal at $1,450/month
 > (current: $1,380). Please let us know by March 15 whether you'll renew.
@@ -100,7 +100,7 @@ Unsure: you have few past emails negotiating with a landlord
 
 ## 3. Gym auto-renewal notice
 
-> **From:** FitZone Membership · **Subject:** Your membership renews on Feb 1
+> **From:** FitZone Membership no-reply@fitzone.example · **Date:** Jan 10 · **Subject:** Your membership renews on Feb 1
 >
 > Your annual membership will automatically renew on Feb 1 for $480.
 > To cancel, visit your account page before Jan 25.
@@ -115,7 +115,7 @@ To do: decide whether to keep the gym, before Jan 25 (cancelling means signing i
 
 ## 4. Cold offer to teach an online course
 
-> **From:** Ms. Lin (content manager, an online course platform) · **Subject:** Invitation to teach "Building AI Agents"
+> **From:** Ms. Lin (content manager, an online course platform) lin@courses.example · **Date:** Jan 14 · **Subject:** Invitation to teach "Building AI Agents"
 >
 > Hello, we saw your poster at the conference and love your work on LLM agent simulation.
 > We'd like to invite you to teach a 6-hour online course. The course would sell for about NT$2,000,
@@ -143,7 +143,7 @@ Your playbook says no money talk in a first reply, so the draft skips the 30% sp
 
 ## 5. A professor asks for a meeting
 
-> **From:** Prof. Rivera · **Subject:** Quick sync on the survey paper revisions
+> **From:** Prof. Rivera rivera@univ.example · **Date:** Feb 3 · **Subject:** Quick sync on the survey paper revisions
 >
 > Hi Wenyu, Reviewer 2 raised a point about our sampling method. Could we find 30 minutes
 > next week to discuss? I'm free Tue 2–4 pm or Thu morning (ET).
@@ -194,7 +194,7 @@ It still answers right away. The style is neutral until it has seen how you writ
 
 ## 7. Your advisor answers your question
 
-> **From:** Prof. Rivera · **Subject:** Re: Conference reimbursement
+> **From:** Prof. Rivera rivera@univ.example · **Date:** Dec 12 · **Subject:** Re: Conference reimbursement
 >
 > Hi Wenyu, I'm traveling and won't get to your draft until January.
 > For the conference, put registration, hotel and airfare on grant RX-2207.
@@ -221,7 +221,7 @@ The one thing it isn't sure about comes as a short question, not as extra text i
 
 ## 8. Already done, or only copied
 
-> **From:** Graduate Office (you're in Bcc) · **Subject:** Action needed: tuition worksheet
+> **From:** Graduate Office gradoffice@univ.example (you're in Bcc) · **Date:** Dec 18 · **Subject:** Action needed: tuition worksheet
 >
 > Some students' tuition awards haven't posted yet. If you're on the list,
 > please complete the spring payment worksheet by Jan 5.
@@ -241,7 +241,7 @@ Heads-up: the one you signed was last fall's, not this one.
 Couldn't check: whether you're on the list.
 ```
 
-> **From:** A teammate, to your advisor (you're in Cc) · **Subject:** Slides for the reservoir runs
+> **From:** A teammate kai@lab.example, to your advisor (you're in Cc) · **Date:** Dec 18 · **Subject:** Slides for the reservoir runs
 
 ```
 No reply needed: sent to your advisor, you're only copied.

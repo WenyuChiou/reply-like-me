@@ -38,7 +38,7 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 
 Then **open a new chat**, ask "What skills do you have?" and look for `reply-like-me`. Not there? Open [SKILL.md](skills/reply-like-me/SKILL.md), click the copy button at the top right (Copy raw file) and paste the whole text.
 
-**Good to know:** these three have no official "import SKILL.md" button yet, and we haven't tested them in a live account. Start every new chat with "Use reply-like-me"; if it's gone, send the message again. Without the skill, an agent told "reply for me" may just send something. Uploading a skill is officially documented for Claude, ChatGPT and Gemini, below.
+**Good to know:** these three have no official "import SKILL.md" button yet, and we haven't tested them in a live account. OpenAI's help covers only one way for dots: [connecting a computer that has the skill](docs/install.md). Start every new chat with "Use reply-like-me"; if it's gone, send the message again. Without the skill, an agent told "reply for me" may just send something. Uploading a skill is officially documented for Claude, ChatGPT and Gemini, below.
 
 ### Apps with an upload button
 
@@ -52,6 +52,8 @@ Open [SKILL.md](skills/reply-like-me/SKILL.md), click the download button at the
 
 - **Claude:** first turn on code execution and file creation in Settings → Capabilities.
 - **ChatGPT:** if it only takes a zip, put the file in a folder named `reply-like-me` and zip that folder.
+
+These steps come from the official help pages. We haven't tested them in a live account yet either.
 
 ### Agents on your computer
 
@@ -79,7 +81,7 @@ Using Muse Code, Perplexity, Copilot Cowork, Manus or something else? See [all i
 
 ## 2. Connect your mail (optional)
 
-It works without this: just paste an email. If your agent can read your mail, it also checks whether you already replied and copies how you write to that person. Read access is enough; it needs send access only if you want it to send for you. [How to connect each agent](docs/install.md#connect-your-mail-optional)
+It works without this: just paste an email. If your agent can read your mail, it also checks whether you already replied and copies how you write to that person. Read access is enough; it needs send access only if you want it to send for you. To let it check when you're free, connect your calendar too. [How to connect each agent](docs/install.md#connect-your-mail-optional)
 
 | It looks at | To find out | If it can't |
 |---|---|---|
@@ -91,7 +93,7 @@ It uses only what your agent can already see, and it keeps private things (anoth
 
 ## 3. Ask
 
-> **From:** Mark Lee (Maple Court Apartments)
+> **From:** Mark Lee (Maple Court Apartments) mark@maplecourt.example · **Date:** Dec 20
 >
 > Your lease ends on February 28. We'd like to offer a 12-month renewal at $1,450/month (current: $1,380). Please let us know by January 10.
 

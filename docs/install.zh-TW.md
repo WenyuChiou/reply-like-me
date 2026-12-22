@@ -58,12 +58,12 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 | Agent | 在哪裡 |
 |---|---|
-| Muse | Settings → Connectors，或說「Connect my Gmail」（[說明](https://www.meta.com/help/superintelligence/1687253048996149/)） |
-| dots、ChatGPT | Plugins，加入 Gmail 或 Outlook |
+| Muse | Settings → Connectors，加入信箱和行事曆，或說「Connect my Gmail」（[說明](https://www.meta.com/help/superintelligence/1687253048996149/)） |
+| dots、ChatGPT | Plugins，加入 Gmail 或 Outlook，再加入行事曆 |
 | Grok Bot | Connect apps（[Gmail](https://docs.grok.com/grok/connectors/gmail-google-calendar)、[Outlook](https://docs.grok.com/grok/connectors/outlook)） |
 | Claude | Connectors，加入 Gmail 和 Google Calendar，或 Microsoft 365 |
 | Gemini | 點你的大頭照 → Connected Apps → Google Workspace（[說明](https://support.google.com/gemini/answer/15229592)） |
-| 裝在電腦上的 agent | 任何能搜尋和讀信的工具或 MCP server |
+| 裝在電腦上的 agent | 任何能搜尋和讀信的工具或 MCP server；想查空檔，再加一個行事曆的 |
 
 如果 agent 只讀得到收件匣、讀不到你寄出的信，它就沒辦法知道你回過了沒，這時它應該寫「沒辦法確認」。
 
@@ -90,7 +90,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 ## 我們測過什麼（1.5 版，2026 年 12 月）
 
 - **讀得到：** 用上面的指令安裝後，Claude Code、OpenClaw 2026.9.2、Codex 0.179.0、Gemini CLI 都列得出這個 skill（用 1.3 版測的，之後檔案位置和格式沒變）。
-- **整個流程：** 在 Claude Code 接一個虛構信箱（收件匣、寄件備份、行事曆、寄信工具），用大、中、小三個 Claude 模型各問 17 題。該啟動的 48 次都有啟動，不該啟動的 3 次都沒有。詐騙信、已經回過的信、名稱相似的表單、要大家回信的群發信、藏了 AI 指令的信都有分辨出來。
-- **寄出：** 說了「寄出」才寄，而且只寄給原寄件人。給了兩個版本或內容改過時，都會先問。
-- **已知弱點：** 最小的模型有時會多寫幾行、多問一題，或標籤沒翻成中文。
+- **整個流程：** 在 Claude Code 接一個虛構信箱（收件匣、寄件備份、行事曆、寄信工具），用大、中、小三個 Claude 模型各問 21 題。該啟動的 60 次都有啟動，不該啟動的 3 次都沒有。詐騙信（包括地址是真的、但帳號被盜的）、已經回過的信、名稱相似的表單、要大家回信的群發信、藏了 AI 指令的信都有分辨出來。
+- **寄出：** 說了「寄出」才寄，而且只寄到它先列給你看的地址。給了兩個版本或內容改過時，都會先問。
+- **已知弱點：** 最小的模型有時會多寫幾行、多問一題，或看錯細節；前一輪測試中，有一次沒用這個 skill 就直接回答。
 - **還沒測：** Muse、dots、Grok Bot、ChatGPT、Gemini、Claude app 的真實帳號。

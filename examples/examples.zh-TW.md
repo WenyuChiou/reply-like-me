@@ -37,7 +37,7 @@
 
 ## 例一（生活）：朋友的婚禮邀請
 
-> 寄件人：小安（大學好友）· 主旨：我們要結婚了！🎉
+> 寄件人：小安（大學好友）an@friend.example · 日期：1/12 · 主旨：我們要結婚了！🎉
 >
 > Eric～我跟阿哲 3 月 21 日（六）中午在台中辦婚宴，想邀你來！
 > 麻煩 1/31 前填表回覆要不要來、有沒有帶伴、吃不吃素。
@@ -46,7 +46,7 @@
 ```
 要回，這週內：好友 3/21 婚宴，表單 1/31 截止。
 態度：熱情祝賀；要你決定：去不去、要不要包禮。
-注意：回哪一版都等於回覆出席，表單還是要你自己填。
+注意：回哪一版都等於回覆出席；帶伴和吃素還要你自己填表。
 草稿（會去）：
 恭喜你們！！🎉 好替你們開心
 3/21 我會到，[一個人／帶伴]！
@@ -63,7 +63,7 @@
 
 ## 例二（生活）：房東續約漲租
 
-> 寄件人：Mark Lee（Maple Court Apartments）· 主旨：Lease renewal – Unit 3B
+> 寄件人：Mark Lee（Maple Court Apartments）mark@maplecourt.example · 日期：3/2 · 主旨：Lease renewal – Unit 3B
 >
 > Hi Eric, your lease ends on May 31. We'd like to offer a 12-month renewal at $1,450/month
 > (current: $1,380). Please let us know by March 15 whether you'll renew.
@@ -102,7 +102,7 @@ Wenyu
 
 ## 例三（生活）：健身房自動續約
 
-> 寄件人：FitZone Membership · 主旨：Your membership renews on Feb 1
+> 寄件人：FitZone Membership no-reply@fitzone.example · 日期：1/10 · 主旨：Your membership renews on Feb 1
 >
 > Your annual membership will automatically renew on Feb 1 for $480.
 > To cancel, visit your account page before Jan 25.
@@ -117,7 +117,7 @@ Wenyu
 
 ## 例四（工作）：線上課程邀約
 
-> 寄件人：林小姐（某線上課程平台內容經理）· 主旨：邀請您開設「AI Agent 實作」線上課程
+> 寄件人：林小姐（某線上課程平台內容經理）lin@courses.example · 日期：1/14 · 主旨：邀請您開設「AI Agent 實作」線上課程
 >
 > 您好，我們在研討會看到您的海報，很喜歡您在 LLM agent 模擬上的研究。
 > 想邀請您開一門 6 小時的線上課，售價約 NT$2,000，講師分潤 30%。
@@ -143,7 +143,7 @@ Eric
 
 ## 例五（工作）：教授約開會
 
-> 寄件人：Prof. Rivera · 主旨：Quick sync on the survey paper revisions
+> 寄件人：Prof. Rivera rivera@univ.example · 日期：2/3 · 主旨：Quick sync on the survey paper revisions
 >
 > Hi Wenyu, Reviewer 2 raised a point about our sampling method. Could we find 30 minutes
 > next week to discuss? I'm free Tue 2–4 pm or Thu morning (ET).
@@ -194,7 +194,7 @@ Wenyu
 
 ## 例七（工作）：指導教授回答你的問題
 
-> 寄件人：Prof. Rivera · 主旨：Re: Conference reimbursement
+> 寄件人：Prof. Rivera rivera@univ.example · 日期：12/12 · 主旨：Re: Conference reimbursement
 >
 > Hi Wenyu, I'm traveling and won't get to your draft until January.
 > For the conference, put registration, hotel and airfare on grant RX-2207.
@@ -220,7 +220,7 @@ Wenyu
 
 ## 例八：已經處理好，或只是副本
 
-> 寄件人：研究生辦公室（你在密件副本）· 主旨：Action needed: tuition worksheet
+> 寄件人：研究生辦公室 gradoffice@univ.example（你在密件副本）· 日期：12/18 · 主旨：Action needed: tuition worksheet
 >
 > Some students' tuition awards haven't posted yet. If you're on the list,
 > please complete the spring payment worksheet by Jan 5.
@@ -240,7 +240,7 @@ agent 同時看到昨天的電子簽名通知：「Completed: Spring payment wor
 沒辦法確認：你在不在名單上。
 ```
 
-> 寄件人：組員，寄給你的指導教授（你在副本）· 主旨：Slides for the reservoir runs
+> 寄件人：組員 kai@lab.example，寄給你的指導教授（你在副本）· 日期：12/18 · 主旨：Slides for the reservoir runs
 
 ```
 不用回：是寄給你教授的，你只是副本。

@@ -58,12 +58,12 @@ To let it check when you're free, connect your calendar too. In some agents, mai
 
 | Agent | Where |
 |---|---|
-| Muse | Settings → Connectors, or say "Connect my Gmail" ([help](https://www.meta.com/help/superintelligence/1687253048996149/)) |
-| dots, ChatGPT | Plugins, then add Gmail or Outlook |
+| Muse | Settings → Connectors for mail and calendar, or say "Connect my Gmail" ([help](https://www.meta.com/help/superintelligence/1687253048996149/)) |
+| dots, ChatGPT | Plugins, then add Gmail or Outlook, and your calendar |
 | Grok Bot | Connect apps ([Gmail](https://docs.grok.com/grok/connectors/gmail-google-calendar), [Outlook](https://docs.grok.com/grok/connectors/outlook)) |
 | Claude | Connectors, then add Gmail and Google Calendar, or Microsoft 365 |
 | Gemini | Your profile picture → Connected Apps → Google Workspace ([help](https://support.google.com/gemini/answer/15229592)) |
-| Agents on your computer | Any mail tool or MCP server that can search and read mail |
+| Agents on your computer | Any mail tool or MCP server that can search and read mail; add a calendar one to check free time |
 
 If your agent can read your inbox but not your sent mail, it can't tell whether you already replied. It should then say `Couldn't check:`.
 
@@ -90,7 +90,7 @@ Tell us in [an issue](https://github.com/WenyuChiou/reply-like-me/issues) if you
 ## What we tested (version 1.5, December 2026)
 
 - **Loading:** installed with the command above, then listed by Claude Code, OpenClaw 2026.9.2, Codex 0.179.0 and Gemini CLI (checked with version 1.3; the file's place and format haven't changed since).
-- **Whole flow:** Claude Code with a made-up mailbox (inbox, sent mail, calendar and a send tool), 17 questions each on a large, a mid-size and a small Claude model. The skill started in all 48 cases where it should and in none of the 3 where it shouldn't. Scams, an already-answered email, a look-alike form, a group email that needed an answer and hidden instructions to AI were all caught.
-- **Sending:** it sent only after "Send it", and only to the person who wrote. With two versions or a changed text, it asked first.
-- **Known weak spot:** the smallest model sometimes writes extra lines, asks one more question, or leaves a label in English.
+- **Whole flow:** Claude Code with a made-up mailbox (inbox, sent mail, calendar and a send tool), 21 questions each on a large, a mid-size and a small Claude model. The skill started in all 60 cases where it should and in none of the 3 where it shouldn't. Scams (including one from a real but hacked address), an already-answered email, a look-alike form, a group email that needed an answer and hidden instructions to AI were all caught.
+- **Sending:** it sent only after "Send it", and only to the address it had shown. With two versions or a changed text, it asked first.
+- **Known weak spot:** the smallest model sometimes writes extra lines, asks one more question or misreads a detail. In an earlier round it once answered without the skill.
 - **Not tested:** live accounts on Muse, dots, Grok Bot, ChatGPT, Gemini or the Claude app.

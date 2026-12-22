@@ -38,7 +38,7 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 
 次に**新しいチャットを開いて**「どんなスキルがある？」と聞き、`reply-like-me` があるか確認します。なければ [SKILL.md](skills/reply-like-me/SKILL.md) を開き、右上のコピーボタン（Copy raw file）で全文をコピーして貼り付けてください。
 
-**ご注意：** この 3 つには公式の「SKILL.md を取り込む」ボタンがまだなく、実際のアカウントでの動作も未確認です。新しいチャットでは毎回、最初に「reply-like-me を使って」と伝え、なければもう一度送ってください。このスキルがないエージェントは、「返信して」と言われるとそのまま送信することがあります。スキルのアップロードが公式に案内されているのは、下の Claude、ChatGPT、Gemini です。
+**ご注意：** この 3 つには公式の「SKILL.md を取り込む」ボタンがまだなく、実際のアカウントでの動作も未確認です。dots の公式ヘルプにあるのは、[スキルを入れたパソコンをつなぐ方法](docs/install.md)（英語）だけです。新しいチャットでは毎回、最初に「reply-like-me を使って」と伝え、なければもう一度送ってください。このスキルがないエージェントは、「返信して」と言われるとそのまま送信することがあります。スキルのアップロードが公式に案内されているのは、下の Claude、ChatGPT、Gemini です。
 
 ### ファイルをアップロードできるアプリ
 
@@ -52,6 +52,8 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 
 - **Claude：** 先に Settings → Capabilities で code execution and file creation をオンにします。
 - **ChatGPT：** zip しか受け付けない場合は、`reply-like-me` という名前のフォルダにファイルを入れて圧縮します。
+
+この手順は公式ヘルプをもとにまとめたもので、こちらも実際のアカウントでは未確認です。
 
 ### パソコンで動くエージェント
 
@@ -79,7 +81,7 @@ Muse Code、Perplexity、Copilot Cowork、Manus などを使っている場合�
 
 ## 2. メールをつなぐ（任意）
 
-つながなくても、メールを貼り付ければ使えます。エージェントがメールを読めるなら、すでに返信したかを確認し、その相手への普段の書き方に合わせます。読み取り権限だけで十分です。送信まで任せたいときだけ、送信権限が必要です。[エージェントごとのつなぎ方](docs/install.md#connect-your-mail-optional)（英語）
+つながなくても、メールを貼り付ければ使えます。エージェントがメールを読めるなら、すでに返信したかを確認し、その相手への普段の書き方に合わせます。読み取り権限だけで十分です。送信まで任せたいときだけ、送信権限が必要です。空き時間も見てほしい場合は、カレンダーもつないでください。[エージェントごとのつなぎ方](docs/install.md#connect-your-mail-optional)（英語）
 
 | 見るもの | わかること | 見られないとき |
 |---|---|---|
@@ -91,7 +93,7 @@ Muse Code、Perplexity、Copilot Cowork、Manus などを使っている場合�
 
 ## 3. 聞いてみる
 
-> **差出人：** Mark Lee（Maple Court アパート）
+> **差出人：** Mark Lee（Maple Court アパート）mark@maplecourt.example · **日付：** 12/20
 >
 > Your lease ends on February 28. We'd like to offer a 12-month renewal at $1,450/month (current: $1,380). Please let us know by January 10.
 
