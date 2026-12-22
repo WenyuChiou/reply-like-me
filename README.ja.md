@@ -6,11 +6,15 @@
   <a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a> · <b>日本語</b>
 </p>
 
-# Reply Like Me：書き方を学んで、あなたらしくメールに返信
+# Reply Like Me：AI エージェントが、あなたらしくメールに返信
 
-**AI の定型文ではなく、1 通ずつあなたの口調に合わせて書きます。**
+**先にしっかり確認してから、あなたの書き方で下書きします。AI の定型文ではありません。**
 
-このスキルを入れると、AI エージェントがその相手への以前の返信を見て、呼びかけ、言葉づかい、長さを合わせて下書きします。送るかどうかは、あなたが決めます。
+このスキルを入れると、エージェントがまず、差出人は誰か、詐欺でないか、もう返信したか、返信が必要かを確認します。そのうえで、その相手への普段の書き方で下書きします。送るかどうかは、あなたが決めます。
+
+**パーソナルエージェント** &nbsp; <kbd><img src="assets/agents/muse.svg" alt="Muse のロゴ" width="20" align="middle"> Muse</kbd> <kbd><img src="assets/agents/dots.svg" alt="dots のロゴ" width="20" align="middle"> dots</kbd> <kbd><img src="assets/agents/grok-bot.svg" alt="Grok Bot のロゴ" width="20" align="middle"> Grok Bot</kbd> <kbd><img src="assets/agents/claude-duet.svg" alt="Claude Duet のロゴ" width="20" align="middle"> Claude Duet</kbd>
+
+**AI エージェント** &nbsp; <kbd><img src="assets/agents/claude.svg" alt="Claude のロゴ" width="20" align="middle"> Claude</kbd> <kbd><img src="assets/agents/chatgpt.svg" alt="ChatGPT のロゴ" width="20" align="middle"> ChatGPT</kbd> <kbd><img src="assets/agents/gemini.svg" alt="Gemini のロゴ" width="20" align="middle"> Gemini</kbd> <kbd><img src="assets/agents/openclaw.svg" alt="OpenClaw のロゴ" width="20" align="middle"> OpenClaw</kbd> <kbd><img src="assets/agents/claude-code.svg" alt="Claude Code のロゴ" width="20" align="middle"> Claude Code</kbd> <kbd><img src="assets/agents/codex.svg" alt="Codex のロゴ" width="20" align="middle"> Codex</kbd> <kbd><img src="assets/agents/cursor.svg" alt="Cursor のロゴ" width="20" align="middle"> Cursor</kbd> &nbsp; [ほかにも（英語）](docs/install.md#which-way-for-which-agent)
 
 | | 使う前 | 使った後 |
 |---|---|---|
@@ -22,7 +26,7 @@
 
 ## すぐに試す
 
-**1. このメッセージをエージェントに送る**（Muse、dots、Grok Bot。[ほかはこちら](#インストール方法)）
+**1. このメッセージをエージェントに送る**（Muse、dots、Grok Bot。[ほかはこちら](#ほかのインストール方法)）
 
 ```
 次の内容をそのまま reply-like-me という名前のスキルとして保存し、メールについて聞いたときは必ず使ってください：
@@ -45,69 +49,9 @@ reply-like-me を使って。これ、返信したほうがいい？
 
 スキルがないと言われたら、[SKILL.md](skills/reply-like-me/SKILL.md) を開き、全文をコピーして貼り付ければ使えます。
 
-## 仕組み
+### ほかのインストール方法
 
-<p align="center">
-  <img src="assets/flow.ja.jpg" alt="Reply Like Me の流れ：背景をつかみ、差出人が誰か、詐欺でないか、対応済みか、自分への用件か、どれくらい大事かを確認してから、あなたの口調で下書きを書く" width="860">
-</p>
-
-## 対応エージェント
-
-### パーソナルエージェント
-
-<table>
-<tr>
-<td align="center" width="25%"><img src="assets/agents/muse.svg" alt="Muse のロゴ" width="56"><br><b>Muse</b></td>
-<td align="center" width="25%"><img src="assets/agents/dots.svg" alt="dots のロゴ" width="56"><br><b>dots</b></td>
-<td align="center" width="25%"><img src="assets/agents/grok-bot.svg" alt="Grok Bot のロゴ" width="56"><br><b>Grok Bot</b></td>
-<td align="center" width="25%"><img src="assets/agents/claude-duet.svg" alt="Claude Duet のロゴ" width="56"><br><b>Claude Duet</b></td>
-</tr>
-</table>
-
-### AI エージェント
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/claude.svg" alt="Claude のロゴ" width="56"><br><b>Claude</b></td>
-<td align="center" width="33%"><img src="assets/agents/chatgpt.svg" alt="ChatGPT のロゴ" width="56"><br><b>ChatGPT</b></td>
-<td align="center" width="33%"><img src="assets/agents/gemini.svg" alt="Gemini のロゴ" width="56"><br><b>Gemini</b></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/openclaw.svg" alt="OpenClaw のロゴ" width="56"><br><b>OpenClaw</b></td>
-<td align="center" width="33%"><img src="assets/agents/perplexity.svg" alt="Perplexity のロゴ" width="56"><br><b>Perplexity</b></td>
-<td align="center" width="33%"><img src="assets/agents/manus.svg" alt="Manus のロゴ" width="56"><br><b>Manus</b></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/copilot.svg" alt="Microsoft Copilot のロゴ" width="56"><br><b>Microsoft Copilot</b></td>
-<td align="center" width="33%"><img src="assets/agents/hermes.svg" alt="Hermes Agent のロゴ" width="56"><br><b>Hermes Agent</b></td>
-<td align="center" width="33%"><img src="assets/agents/claude-code.svg" alt="Claude Code のロゴ" width="56"><br><b>Claude Code</b></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/codex.svg" alt="Codex のロゴ" width="56"><br><b>Codex</b></td>
-<td align="center" width="33%"><img src="assets/agents/gemini-cli.svg" alt="Gemini CLI のロゴ" width="56"><br><b>Gemini CLI</b></td>
-<td align="center" width="33%"><img src="assets/agents/antigravity.svg" alt="Antigravity のロゴ" width="56"><br><b>Antigravity</b></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/cursor.svg" alt="Cursor のロゴ" width="56"><br><b>Cursor</b></td>
-<td align="center" width="33%"><img src="assets/agents/github-copilot.svg" alt="GitHub Copilot のロゴ" width="56"><br><b>GitHub Copilot</b></td>
-<td align="center" width="33%"><img src="assets/agents/grok-build.svg" alt="Grok Build のロゴ" width="56"><br><b>Grok Build</b></td>
-</tr>
-</table>
-
-### インストール方法
-
-| エージェント | 方法 |
-|---|---|
-| Muse、dots、Grok Bot | [上のメッセージ](#すぐに試す)を送る |
-| Claude Duet、Claude | [SKILL.md](skills/reply-like-me/SKILL.md) を右上のボタンでダウンロードし、Claude にアップロード。Duet でも使えます |
-| ChatGPT、Gemini、Perplexity、Manus、Microsoft Copilot | 同じファイルをアプリにアップロード |
-| OpenClaw など、パソコンで動くエージェント | 下のコマンドを実行 |
-
-```bash
-npx skills@latest add WenyuChiou/reply-like-me -g
-```
-
-[Node.js](https://nodejs.org) が必要です。[ほかの多くのエージェント](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)でも使えます。
+**アプリの場合**（Claude、Claude Duet、ChatGPT、Gemini）：[SKILL.md](skills/reply-like-me/SKILL.md) を右上のボタンでダウンロードし、アップロードします。Claude Duet は、Claude にアップロードしたものを使います。
 
 <details>
 <summary>各アプリのアップロード場所</summary>
@@ -125,7 +69,19 @@ Claude は、先に Settings → Capabilities で code execution and file creati
 
 </details>
 
+**パソコンのエージェントの場合**（OpenClaw、Claude Code、Codex、Cursor）：このコマンドを実行します。[Node.js](https://nodejs.org) が必要です。
+
+```bash
+npx skills@latest add WenyuChiou/reply-like-me -g
+```
+
 <sub>実際のアカウントと架空のメールで確認済み：Muse と dots（2026 年 12 月）。Grok Bot、Claude Duet、アップロード式のアプリは、まだ実際のアカウントで試していません。[すべての方法とテスト結果（英語）](docs/install.md)</sub>
+
+## 仕組み
+
+<p align="center">
+  <img src="assets/flow.ja.jpg" alt="Reply Like Me の流れ：背景をつかみ、差出人が誰か、詐欺でないか、対応済みか、自分への用件か、どれくらい大事かを確認してから、あなたの口調で下書きを書く" width="860">
+</p>
 
 ## メールをつなぐと、もっと自分らしく
 

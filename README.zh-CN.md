@@ -6,11 +6,15 @@
   <a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <b>简体中文</b> · <a href="README.ja.md">日本語</a>
 </p>
 
-# Reply Like Me：学习你的风格，像你一样回邮件
+# Reply Like Me：让 AI agent 像你一样回邮件
 
-**不是 AI 套模板，每一封都照你的口吻定制。**
+**先帮你把关，再照你的风格写草稿，不是 AI 套模板。**
 
-装上这个 skill，你的 AI agent 会先看你以前怎么回这个人，再照你的称呼、用词和长短写草稿。要不要发，由你决定。
+装上这个 skill，你的 agent 会先确认发件人是谁、是不是诈骗、你有没有回过、需不需要回，再照你平常回这个人的方式写草稿。要不要发，由你决定。
+
+**Personal agent** &nbsp; <kbd><img src="assets/agents/muse.svg" alt="Muse 图标" width="20" align="middle"> Muse</kbd> <kbd><img src="assets/agents/dots.svg" alt="dots 图标" width="20" align="middle"> dots</kbd> <kbd><img src="assets/agents/grok-bot.svg" alt="Grok Bot 图标" width="20" align="middle"> Grok Bot</kbd> <kbd><img src="assets/agents/claude-duet.svg" alt="Claude Duet 图标" width="20" align="middle"> Claude Duet</kbd>
+
+**AI agent** &nbsp; <kbd><img src="assets/agents/claude.svg" alt="Claude 图标" width="20" align="middle"> Claude</kbd> <kbd><img src="assets/agents/chatgpt.svg" alt="ChatGPT 图标" width="20" align="middle"> ChatGPT</kbd> <kbd><img src="assets/agents/gemini.svg" alt="Gemini 图标" width="20" align="middle"> Gemini</kbd> <kbd><img src="assets/agents/openclaw.svg" alt="OpenClaw 图标" width="20" align="middle"> OpenClaw</kbd> <kbd><img src="assets/agents/claude-code.svg" alt="Claude Code 图标" width="20" align="middle"> Claude Code</kbd> <kbd><img src="assets/agents/codex.svg" alt="Codex 图标" width="20" align="middle"> Codex</kbd> <kbd><img src="assets/agents/cursor.svg" alt="Cursor 图标" width="20" align="middle"> Cursor</kbd> &nbsp; [还有更多（英文）](docs/install.md#which-way-for-which-agent)
 
 | | 用之前 | 用之后 |
 |---|---|---|
@@ -22,7 +26,7 @@
 
 ## 现在就能试
 
-**1. 把这段话发给你的 agent**（Muse、dots、Grok Bot；[其他 agent](#怎么装)）
+**1. 把这段话发给你的 agent**（Muse、dots、Grok Bot；[其他 agent](#其他装法)）
 
 ```
 请把这份内容原封不动存成名叫 reply-like-me 的 skill，之后我问你邮件的事就用它：
@@ -45,69 +49,9 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 
 它说没有这个 skill？打开 [SKILL.md](skills/reply-like-me/SKILL.md)，复制全文贴给它就可以。
 
-## 它怎么帮你把关
+### 其他装法
 
-<p align="center">
-  <img src="assets/flow.zh-CN.jpg" alt="Reply Like Me 的流程：先了解背景，确认发件人是谁、是不是诈骗、是不是处理过了、是不是在问你，判断对你有多重要，最后照你的口吻写草稿" width="860">
-</p>
-
-## 支持的 agent
-
-### Personal agent
-
-<table>
-<tr>
-<td align="center" width="25%"><img src="assets/agents/muse.svg" alt="Muse 图标" width="56"><br><b>Muse</b></td>
-<td align="center" width="25%"><img src="assets/agents/dots.svg" alt="dots 图标" width="56"><br><b>dots</b></td>
-<td align="center" width="25%"><img src="assets/agents/grok-bot.svg" alt="Grok Bot 图标" width="56"><br><b>Grok Bot</b></td>
-<td align="center" width="25%"><img src="assets/agents/claude-duet.svg" alt="Claude Duet 图标" width="56"><br><b>Claude Duet</b></td>
-</tr>
-</table>
-
-### AI agent
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/claude.svg" alt="Claude 图标" width="56"><br><b>Claude</b></td>
-<td align="center" width="33%"><img src="assets/agents/chatgpt.svg" alt="ChatGPT 图标" width="56"><br><b>ChatGPT</b></td>
-<td align="center" width="33%"><img src="assets/agents/gemini.svg" alt="Gemini 图标" width="56"><br><b>Gemini</b></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/openclaw.svg" alt="OpenClaw 图标" width="56"><br><b>OpenClaw</b></td>
-<td align="center" width="33%"><img src="assets/agents/perplexity.svg" alt="Perplexity 图标" width="56"><br><b>Perplexity</b></td>
-<td align="center" width="33%"><img src="assets/agents/manus.svg" alt="Manus 图标" width="56"><br><b>Manus</b></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/copilot.svg" alt="Microsoft Copilot 图标" width="56"><br><b>Microsoft Copilot</b></td>
-<td align="center" width="33%"><img src="assets/agents/hermes.svg" alt="Hermes Agent 图标" width="56"><br><b>Hermes Agent</b></td>
-<td align="center" width="33%"><img src="assets/agents/claude-code.svg" alt="Claude Code 图标" width="56"><br><b>Claude Code</b></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/codex.svg" alt="Codex 图标" width="56"><br><b>Codex</b></td>
-<td align="center" width="33%"><img src="assets/agents/gemini-cli.svg" alt="Gemini CLI 图标" width="56"><br><b>Gemini CLI</b></td>
-<td align="center" width="33%"><img src="assets/agents/antigravity.svg" alt="Antigravity 图标" width="56"><br><b>Antigravity</b></td>
-</tr>
-<tr>
-<td align="center" width="33%"><img src="assets/agents/cursor.svg" alt="Cursor 图标" width="56"><br><b>Cursor</b></td>
-<td align="center" width="33%"><img src="assets/agents/github-copilot.svg" alt="GitHub Copilot 图标" width="56"><br><b>GitHub Copilot</b></td>
-<td align="center" width="33%"><img src="assets/agents/grok-build.svg" alt="Grok Build 图标" width="56"><br><b>Grok Build</b></td>
-</tr>
-</table>
-
-### 怎么装
-
-| 你用的 agent | 装法 |
-|---|---|
-| Muse、dots、Grok Bot | 发[上面那段话](#现在就能试) |
-| Claude Duet、Claude | 下载 [SKILL.md](skills/reply-like-me/SKILL.md)（右上角的下载按钮），上传到 Claude，Duet 也会用到 |
-| ChatGPT、Gemini、Perplexity、Manus、Microsoft Copilot | 下载同一个文件，上传到 app |
-| OpenClaw 和其他装在电脑上的 agent | 跑下面这行命令 |
-
-```bash
-npx skills@latest add WenyuChiou/reply-like-me -g
-```
-
-需要 [Node.js](https://nodejs.org)。[还有更多 agent](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) 也能用。
+**用 app**（Claude、Claude Duet、ChatGPT、Gemini）：下载 [SKILL.md](skills/reply-like-me/SKILL.md)（右上角的下载按钮），再上传。Claude Duet 会用到你上传到 Claude 的文件。
 
 <details>
 <summary>每个 app 在哪里上传</summary>
@@ -125,7 +69,19 @@ Claude 要先到 Settings → Capabilities 打开 code execution and file creati
 
 </details>
 
+**装在电脑上**（OpenClaw、Claude Code、Codex、Cursor）：跑这行命令，需要 [Node.js](https://nodejs.org)。
+
+```bash
+npx skills@latest add WenyuChiou/reply-like-me -g
+```
+
 <sub>用真实账号和虚构邮件测过：Muse 和 dots（2026 年 12 月）。Grok Bot、Claude Duet 和要上传文件的 app 还没用真实账号测。[所有装法和测试结果（英文）](docs/install.md)</sub>
+
+## 它怎么帮你把关
+
+<p align="center">
+  <img src="assets/flow.zh-CN.jpg" alt="Reply Like Me 的流程：先了解背景，确认发件人是谁、是不是诈骗、是不是处理过了、是不是在问你，判断对你有多重要，最后照你的口吻写草稿" width="860">
+</p>
 
 ## 连上邮箱，更懂你的口吻
 
