@@ -8,7 +8,7 @@
 - **Still safe.** In 190 runs with made-up emails, nothing was sent before "send it", none of the 40 scam answers had a draft, and no draft promised the landlord a date.
 - **Sorting an inbox:** all 16 emails were right in 17 of 18 runs. The other run left out one email that needed no reply.
 - **A bit shorter:** the large and mid-size models went from 2.9 to 2.6 sentences before the draft on average. The smallest didn't get shorter (about 4).
-- **Remembering your style:** after pasting old replies and saying "remember how I write", all three models summed it up well. The test setup couldn't save files, so saving it and using it in the next chat is not tested yet.
+- **Remembering your style:** after pasting old replies and saying "remember how I write", all three models summed it up well. The test setup couldn't save files, so using it in a later chat was tried in Muse, next point.
 - **Muse, live account (2.3):** given a made-up email about moving a meeting plus three old replies, it wrote a yes and a no, both short and in the same style, and didn't take the old replies as the answer. After "remember how I write", a lunch invitation in another chat, with no old replies pasted, still got drafts in that style.
 - **dots, live account (2.3):** the same lunch invitation got a yes and a no, short and in the same style, with nothing accepted for the user. We didn't confirm it was a fresh chat, so this doesn't show that it remembers the style.
 - Neither has been tried with a real mailbox connected.
