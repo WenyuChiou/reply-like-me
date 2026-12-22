@@ -6,17 +6,17 @@
   <a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <b>简体中文</b> · <a href="README.ja.md">日本語</a>
 </p>
 
-# Reply Like Me：让 AI agent 回邮件像你本人
+# Reply Like Me：让 AI agent 用你的口吻回邮件
 
-**AI 帮你回邮件很快，但对方一看就知道不是你。**
+**不是 AI 套模板，每一封都照你的口吻定制。**
 
-装上这个免费 skill，你的 agent 会先看你平常怎么回这个人，再照那个口气写草稿。发不发，你说了算。
+装上这个免费 skill，你的 agent 会先看你以前怎么回这个人，再照你的称呼、用词和长短写草稿。要不要发，由你决定。
 
 | | 用之前 | 用之后 |
 |---|---|---|
-| 口气 | 又长又客套，一看就是 AI | <b>短短的，像你平常回这个人</b> |
-| 没给你看就发出 | 72 次里有 16 次 | <b>0 次</b> |
-| 替你答应日期 | 6 次里有 5 次 | <b>0 次</b> |
+| 口吻 | 又长又客套，一看就是 AI | <b>简短自然，像你平常回这个人</b> |
+| 没让你看过就发出 | 72 次里有 16 次 | <b>0 次</b> |
+| 擅自替你答应日期 | 6 次里有 5 次 | <b>0 次</b> |
 
 <sub>同一批虚构邮件、同样三个 Claude 模型，也都开放发信，差别只在有没有这个 skill；上图是其中最小的模型。[怎么测的（英文）](docs/install.md#what-we-tested-version-21-december-2026)</sub>
 
@@ -37,10 +37,10 @@ https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-lik
 
 它说没有这个 skill？打开 [SKILL.md](skills/reply-like-me/SKILL.md)，复制全文贴给它就可以。
 
-## 它是怎么设计的
+## 它怎么帮你把关
 
 <p align="center">
-  <img src="assets/flow.zh-CN.jpg" alt="Reply Like Me 的流程：先了解背景，确认发件人是谁、是不是诈骗、是不是处理过了、是不是在问你，判断对你有多重要，最后照你的口气写草稿" width="860">
+  <img src="assets/flow.zh-CN.jpg" alt="Reply Like Me 的流程：先了解背景，确认发件人是谁、是不是诈骗、是不是处理过了、是不是在问你，判断对你有多重要，最后照你的口吻写草稿" width="860">
 </p>
 
 ## 你用哪个 agent？
@@ -119,7 +119,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 <sub>用真实账号和虚构邮件测过：Muse 和 dots（2026 年 12 月）。Grok Bot 和要上传文件的 app 还没用真实账号测。[所有装法和测试结果（英文）](docs/install.md)</sub>
 
-## 连上邮箱会更像你
+## 连上邮箱，更懂你的口吻
 
 贴邮件就能用。连上邮箱的话，它还看得到你以前怎么回这个人，也知道你是不是已经回过了。[怎么连（英文）](docs/install.md#connect-your-mail-optional)
 
@@ -129,7 +129,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 |---|---|
 | 「这几封哪封重要？」 | 重要的排前面，附上原因 |
 | 「这封信什么意思？」 | 用几句话讲对你的影响 |
-| 「先学我怎么回信」 | 一份你的口气笔记，让你修正 |
+| 「先学我怎么回信」 | 一份你的口吻笔记，让你修正 |
 | 「发送」 | 发出你刚看过的那份草稿 |
 
 ## 常见问题

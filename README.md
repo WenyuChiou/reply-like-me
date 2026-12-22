@@ -6,11 +6,11 @@
   <b>English</b> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a>
 </p>
 
-# Reply Like Me: an email reply skill for your AI agent
+# Reply Like Me: AI email replies in your own voice
 
-**Your AI can answer email in seconds. People can tell it isn’t you.**
+**No canned AI replies. Every draft is tailored to the way you write.**
 
-With this free skill, your agent looks at how you usually write to that person, then drafts the reply that way. You decide what gets sent.
+With this free skill, your agent looks at how you’ve replied to that person before, then matches your greeting, wording and length. You decide what gets sent.
 
 | | Without it | With it |
 |---|---|---|
@@ -119,7 +119,7 @@ Needs [Node.js](https://nodejs.org). Works with [many more agents](https://githu
 
 <sub>Tried in live accounts with made-up emails: Muse and dots (December 2026). Grok Bot and the upload apps haven’t been tried in one yet. [All install options and test results](docs/install.md)</sub>
 
-## Connect your mail and it gets closer
+## Connect your mail to match your voice better
 
 It works with pasted emails. With your mail connected, it can also see how you’ve written to this person before and whether you already replied. [How to connect](docs/install.md#connect-your-mail-optional)
 
