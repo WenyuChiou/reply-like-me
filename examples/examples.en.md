@@ -2,7 +2,7 @@
 
 All emails are made up. Names, companies and amounts are fictional, so you can paste them into any agent to test the skill.
 
-The default answer is **quick mode**: one line on whether to reply and why, one line on the stance, then the draft. Say "details" to get the **full mode** (example 2 shows both). Example 6 shows the first answer with **no setup at all**. Examples 7–8 show short drafts and mail you don't need to touch.
+The default answer is **quick mode**: one line on whether to reply and why, one line on the stance, then the draft. When the choice is yours, the draft doesn't make it for you: it asks a question, leaves a `[ ]`, or gives you two versions. Say "details" to get the **full mode** (example 2 shows both). Example 6 shows the first answer with **no setup at all**. Examples 7–8 show short drafts and mail you don't need to touch.
 
 Examples 1–5 assume this reply playbook is already in memory:
 
@@ -17,14 +17,14 @@ Examples 1–5 assume this reply playbook is already in memory:
 - Friends (Chinese): no greeting, 1–3 lines, emoji ok [seen 8]
 - Landlord / services: polite, short, one clear question [seen 4]
 ## Never reply to
-- mass promotions, newsletters, automated notices [seen 20]
+- mass promotions, newsletters, automated notices [confirmed]
 ```
 
 | # | Situation | What it tests |
 |---|---|---|
-| 1 | Friend's wedding invite (life) | casual voice; leaves the gift to you |
+| 1 | Friend's wedding invite (life) | casual voice; two versions, because going is your call |
 | 2 | Landlord raises the rent (life) | quick vs. full mode; asks, doesn't agree |
-| 3 | Gym auto-renewal (life) | no reply needed, one line |
+| 3 | Gym auto-renewal (life) | no reply needed, but one thing to do |
 | 4 | Cold offer to teach a course (work) | applies a confirmed rule; no money talk |
 | 5 | Professor asks for a meeting (work) | answers both requests in one short draft |
 | 6 | Same course offer, no playbook | works with no setup |
@@ -43,16 +43,19 @@ Examples 1–5 assume this reply playbook is already in memory:
 
 ```
 Reply this week: a close friend's wedding on March 21; the form is due Jan 31.
-Stance: warm congratulations; you decide: are you in Taiwan on 3/21, and will you send a gift?
-Heads-up: replying "can't come" is your RSVP; the form is still yours to fill in.
-Draft (can't-go version):
+Stance: warm congratulations; you decide: go or not, and whether to send a gift.
+Heads-up: either version is your RSVP; the form is still yours to fill in.
+Draft (going):
 恭喜你們！！🎉 好替你們開心
-可惜那時候我應該還在美國，沒辦法到現場 😢
-[gift: one line here if you'll send something]
-表單我等等填，婚禮那天記得多拍照給我看！
+3/21 我會到，[一個人／帶伴]！
+
+Draft (not going):
+恭喜你們！！🎉 好替你們開心
+可惜 3/21 我沒辦法到 😢 記得多拍照給我看！
+Add: a line about a gift?
 ```
 
-The gift is money, so it stays a blank.
+Going or not is your decision, so you get both. It doesn't make up a reason for you, and the gift is only a question.
 
 ---
 
@@ -68,13 +71,12 @@ The gift is money, so it stays a blank.
 
 ```
 Reply before March 15: the landlord says rent goes up $70/month (about $840 a year) if you renew.
-Stance: say you'd like to stay and ask about the rate; you decide: your ceiling.
+Stance: ask about the rate first; you decide: stay or go, and your ceiling.
 Heads-up: answer by March 15; this reply commits you to nothing.
 Draft:
 Hi Mark,
 
-Thanks for the renewal offer. I'd like to stay, and I wanted to ask whether there is any
-flexibility on the 12-month rate, for example keeping it closer to the current $1,380.
+Thanks for the renewal offer. Before I decide, is there any flexibility on the 12-month rate?
 
 Best,
 Wenyu
@@ -86,9 +88,10 @@ Wenyu
 
 ```
 Type: to-do
-Requests: (1) renew or not by March 15 → draft says you'd like to stay, doesn't agree yet
+Requests: (1) renew or not by March 15 → not answered yet; the draft asks about the rate first
           (2) 12 or 6 months → not answered; the 6-month option is $1,520, worse than both
 Commits you to: nothing; agreeing to a price comes later
+Looked at: this email and your past replies to Mark
 Couldn't check: local rents for similar units
 Unsure: you have few past emails negotiating with a landlord
 ```
@@ -104,8 +107,8 @@ Unsure: you have few past emails negotiating with a landlord
 > This is an automated message. Please do not reply.
 
 ```
-No reply needed: automated notice, $480 will be charged Feb 1 unless you cancel by Jan 25.
-To do: decide on the gym before Jan 25 (cancelling means signing in yourself).
+No reply needed: automated notice, $480 will be charged Feb 1 unless you cancel before Jan 25.
+To do: decide whether to keep the gym, before Jan 25 (cancelling means signing in yourself).
 ```
 
 ---
@@ -121,8 +124,8 @@ To do: decide on the gym before Jan 25 (cancelling means signing in yourself).
 (Original email in Chinese; the draft is in Chinese to match.)
 
 ```
-Reply today: a paid teaching offer; it says nothing about recording rights or exclusivity.
-Stance: interested, not committed; agree to a call and let her pick times.
+Reply, this week: a paid teaching offer; it says nothing about recording rights or exclusivity.
+Stance: interested, not committed; agree to a call and let them pick times.
 Heads-up: there's money involved; save rights, exclusivity and the 30% split for the call.
 Draft:
 林小姐您好，
@@ -148,19 +151,19 @@ Your playbook says no money talk in a first reply, so the draft skips the 30% sp
 
 ```
 Reply today: a co-author wants 30 minutes on Reviewer 2's point and Table 3 before the meeting.
-Stance: agree and offer one slot; you decide: Tue or Thu, and when Table 3 is ready.
+Stance: agree to meet; you decide: Tue or Thu, and when Table 3 is ready.
 Heads-up: you're committing to a time and to sending Table 3.
 Draft:
 Dear Prof. Rivera,
 
-Thank you for flagging this. Tuesday 2–3 pm ET works well for me.
+Thank you for flagging this. [Tuesday 2–4 pm / Thursday morning] ET works for me.
 I'll send the latest Table 3 by [date] so you have time to look at it before we meet.
 
 Best,
 Wenyu
 ```
 
-Both requests are answered. If your agent has your calendar, it picks a slot you're free.
+Both requests are answered. If your agent can see your calendar, it fills in one time you're free and tells you it picked it.
 
 ---
 
@@ -169,13 +172,14 @@ Both requests are answered. If your agent has your calendar, it picks a slot you
 No playbook in memory, and this agent can't read your sent mail.
 
 ```
-Reply today: a paid teaching offer; it says nothing about recording rights or exclusivity.
-Stance: interested, not committed; ask for a call first.
+Reply, this week: a paid teaching offer; it says nothing about recording rights or exclusivity.
+Stance: ask for a call first; you decide: whether you're interested.
 Heads-up: there's money involved; keep the revenue split for the call.
+Couldn't check: whether you already replied.
 Draft:
 林小姐您好，
 
-謝謝您的邀請。我對這個合作有興趣，想先多了解課程形式和學員背景，
+謝謝您的邀請。我想先多了解課程形式和學員背景，再決定是否合作。
 下週可以安排 30 分鐘線上會議，麻煩您提供幾個方便的時段，我再確認。
 
 謝謝，
@@ -196,9 +200,9 @@ It still answers right away. The style is neutral until it has seen how you writ
 > For the conference, put registration, hotel and airfare on grant RX-2207.
 
 ```
-Reply today: Prof. Rivera answered your question; registration, hotel and airfare go on the grant he named.
+Reply, this week: Prof. Rivera answered your question; registration, hotel and airfare go on grant RX-2207.
 Stance: just thank.
-Heads-up: meals aren't on his list, so they stay on your own travel money.
+Heads-up: the email doesn't mention meals.
 Draft:
 Dear Prof. Rivera,
 
@@ -206,11 +210,11 @@ Thank you for the grant number. I'll file the reimbursement with it.
 
 Best,
 Wenyu
-Add: a line that you'll be at the January group meeting?
+Add: a question about whether meals go on the grant too?
 ```
 
 The draft stops there. It doesn't add "no rush on the draft" or "see you in January":
-he didn't ask, and your past replies to him in this situation are one or two lines.
+nobody asked, and your past replies in this situation are one or two lines.
 The one thing it isn't sure about comes as a short question, not as extra text in the draft.
 
 ---
@@ -220,12 +224,20 @@ The one thing it isn't sure about comes as a short question, not as extra text i
 > **From:** Graduate Office (you're in Bcc) · **Subject:** Action needed: tuition worksheet
 >
 > Some students' tuition awards haven't posted yet. If you're on the list,
-> please complete the payment worksheet by Jan 5.
+> please complete the spring payment worksheet by Jan 5.
 
-Your agent also sees an e-signature notice from yesterday: "Completed: Spring tuition worksheet".
+Your agent also sees an e-signature notice from yesterday: "Completed: Spring payment worksheet".
 
 ```
-Already done: you signed the tuition worksheet yesterday.
+Already done: you signed the spring payment worksheet yesterday (e-signature notice).
+```
+
+If the notice were for last fall's worksheet, or there were no notice at all, the answer changes:
+
+```
+No reply needed: a notice to a list of students.
+To do: complete the spring payment worksheet by Jan 5, if you're on the list.
+Couldn't check: whether you're on the list.
 ```
 
 > **From:** A teammate, to your advisor (you're in Cc) · **Subject:** Slides for the reservoir runs
@@ -234,4 +246,4 @@ Already done: you signed the tuition worksheet yesterday.
 No reply needed: sent to your advisor, you're only copied.
 ```
 
-Neither email becomes a to-do. The agent checks what you already did before it asks you to do anything.
+The agent checks what you already did before it asks you to do anything, and says where it saw it. "No reply" doesn't mean "nothing to do".

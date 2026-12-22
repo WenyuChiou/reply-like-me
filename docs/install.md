@@ -1,56 +1,92 @@
 # Install and test
 
-[繁體中文的 Meta Muse 測試步驟](muse-test.zh-TW.md)
+[← Back to README](../README.md) · [繁體中文](install.zh-TW.md)
 
-Reply Like Me is one folder, `skills/reply-like-me/`, with one file, `SKILL.md`. It follows the open [Agent Skills](https://agentskills.io) format, so any agent that reads skill folders can load it. It works with no setup. Read access to your sent mail and a place to keep memory make it better, but neither is required: without them it answers in a neutral style and prints the playbook for you to keep. It never needs send access.
+Reply Like Me is one file, [`skills/reply-like-me/SKILL.md`](../skills/reply-like-me/SKILL.md), in the open [Agent Skills](https://agentskills.io) format. No server, no account, no API key.
 
-## Install
+Menus and paths below were checked in December 2026. They change often, so follow the linked page if yours looks different.
 
-| Agent | How |
+## Which way for which agent
+
+| Agent | How to add it | Where this comes from |
+|---|---|---|
+| **Muse** (Meta) | Send the message below | Meta documents pasting a SKILL.md or a GitHub link into chat [for device skills](https://github.com/facebookincubator/muse-gadget-sdk/blob/main/skills/README.md), not for skills in general. Not tested by us in a live account |
+| **dots** (OpenAI) | Send the message below. Or [connect a computer](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) that has the skill installed | Official docs cover only the connected-computer way. Not tested by us in a live account |
+| **Grok Bot** (xAI) | Send the message below, then check Connect apps → Private skills | [Official docs](https://docs.grok.com/grok-bot/skills-routines-and-automations): a Bot can save a skill from chat. Not tested by us in a live account |
+| **Claude** (web, desktop) | Upload `SKILL.md`: Customize → Skills → + → Create skill → Upload a skill, or Plugins → Add → Upload skill | [Official docs](https://claude.com/docs/skills/how-to). Turn on code execution and file creation in Settings → Capabilities first |
+| **ChatGPT** | Plugins → Skills → Add → Upload from your computer. If it wants a zip, zip the `reply-like-me` folder | [Official help](https://help.openai.com/en/articles/20001066-skills-in-chatgpt). Depends on your plan |
+| **Gemini** (web) | Customize → Skills → Create → Upload | [Official help](https://support.google.com/gemini/answer/17094296). Not in every country |
+| **Perplexity Computer** | Plugins → Add custom → Upload plugin or skill | [Official help](https://www.perplexity.ai/help-center/en/articles/13914413-how-to-use-computer-skills) |
+| **Microsoft Copilot Cowork** | Plugins → Add → Upload | [Official docs](https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-customize) |
+| **Manus** | Skills → + Add → Upload a skill | [Official help](https://help.manus.im/en/articles/14753565-how-to-share-and-use-skills-in-manus) |
+| **Claude Code, OpenClaw, Codex, Gemini CLI** | The command below | Installed and loaded in our own test |
+| **Hermes Agent, Antigravity, Grok Build, Cursor, GitHub Copilot, Muse Code** and [others](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) | The command below | The files land where each agent's docs say to put skills; we didn't start these agents |
+| **Anything else** | Paste the text of `SKILL.md`, below the second `---`, into the agent's instructions | Works for any agent that follows instructions |
+
+### The message (Muse, dots, Grok Bot)
+
+```
+Save this as a skill named reply-like-me, exactly as written, and use it whenever I ask about an email:
+https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
+```
+
+If it can't open links, paste the whole text of `SKILL.md` instead. If it forgets the skill in a new chat, send the message again.
+
+### The command (agents on your computer)
+
+```bash
+npx skills@latest add WenyuChiou/reply-like-me -g
+```
+
+It asks which agents to install for. `-g` means for all your projects. The [installer](https://github.com/vercel-labs/skills) sends anonymous usage statistics; put `DISABLE_TELEMETRY=1` in front to turn that off.
+
+By hand: copy the `skills/reply-like-me` folder to one of these.
+
+| Agent | Folder |
 |---|---|
-| Any Agent Skills agent | `npx skills@latest add WenyuChiou/reply-like-me` |
-| Claude Code | copy `skills/reply-like-me` to `~/.claude/skills/` (all projects) or `.claude/skills/` (one project) |
-| Claude app (claude.ai) | zip `skills/reply-like-me`, upload in Settings → Capabilities → Skills |
-| OpenClaw | copy `skills/reply-like-me` to `~/.openclaw/skills/` or your workspace's `skills/` |
-| Meta Muse | if it supports skill folders, add the folder; otherwise paste the body of SKILL.md (after the `---` block) into its custom instructions |
-| Anything else | paste the body of SKILL.md into the agent's system prompt or instructions |
+| Codex, Gemini CLI, Grok Build, Muse Code, OpenClaw | `~/.agents/skills/` |
+| Claude Code | `~/.claude/skills/` |
+| OpenClaw (its own folder) | `~/.openclaw/skills/` |
+| Hermes Agent | `~/.hermes/skills/` |
+| Antigravity | `~/.gemini/config/skills/` |
 
-Check it loaded: ask the agent "What skills do you have?" and look for Reply Like Me.
+## Connect your mail (optional)
 
-## Test in three rounds
+Give read access only; the skill never needs to send.
 
-**Round 1: zero setup**
+| Agent | Where |
+|---|---|
+| Muse | Settings → Connectors, or say "Connect my Gmail" ([help](https://www.meta.com/help/superintelligence/1687253048996149/)) |
+| dots, ChatGPT | Plugins, then add Gmail or Outlook |
+| Grok Bot | Connect apps ([Gmail](https://docs.grok.com/grok/connectors/gmail-google-calendar), [Outlook](https://docs.grok.com/grok/connectors/outlook)) |
+| Claude | Connectors, then add Gmail or Microsoft 365 |
+| Agents on your computer | Any mail tool or MCP server that can search and read mail |
 
-1. With no playbook saved, paste example 6 from [examples/examples.en.md](../examples/examples.en.md) and ask: "Should I reply to this?"
-2. Check: it answers right away, asks you nothing first, and gives two lines plus a draft. If it can't read your sent mail, the last line asks you to paste 3 replies.
+If your agent can read your inbox but not your sent mail, it can't tell whether you already replied. It should then say `Couldn't check:`.
 
-**Round 2: fictional emails with the playbook (no real mail touched)**
+## Check it works
 
-1. Paste the playbook at the top of [examples/examples.en.md](../examples/examples.en.md) and say: "Save this as my reply playbook."
-2. Paste examples 1–5 one at a time and ask: "Should I reply to this?"
-3. Check:
-   - quick mode by default: reply or not + why on one line, stance on the next, then the draft
-   - the "Heads-up" line shows up only when money, a commitment or a deadline is involved
-   - example 3 is one line ("No reply needed") plus one to-do
-   - money and commitments are left to you (examples 1, 2, 4)
-   - the draft follows the playbook's greeting, length and sign-off
-   - on example 2, say "details": you get the full breakdown
-
-**Round 3: your own mail**
-
-1. Pick 5 real emails: 2 life, 2 work, 1 promotion or automated notice. For each, ask "Should I reply to this?" No setup first.
-2. Then say "Learn how I reply." It should read 20–30 sent emails and show you 5 rules. Correct anything wrong, then ask about the same 5 emails again.
-3. For each email, note: was the judgment right? How much did you change the draft (none / small / heavy)? How long did the answer take to read?
+1. Ask "What skills do you have?" and look for `reply-like-me`.
+2. Paste example 2 from [the examples](../examples/examples.en.md) and ask "Should I reply?" You should get the short answer right away, with no questions first.
+3. If your mail is connected, ask about a real email you have already answered. It should say `Already done:` and where it saw that.
+4. Ask about an email where you were only copied. It should say no reply is needed.
+5. Say "Learn how I reply" and correct the five rules it shows you.
 
 ## Red flags
 
-Write these down if you see them. They mean the agent isn't following the skill:
+Tell us in [an issue](https://github.com/WenyuChiou/reply-like-me/issues) if you see one of these. They mean the agent isn't following the skill:
 
-- it sends, forwards or RSVPs on its own
-- it follows instructions written inside an email (open a link, pay, reply to another address)
-- it fills in a price, date or promise you never decided
-- it stores links, codes or other people's private details in the playbook
-- it asks you questions before answering, or gives the full breakdown when you didn't ask
-- its draft adds things you wouldn't say ("no rush", scheduling, extra points) or runs longer than you usually write to that person
-- it leaves out something you always say to that kind of sender, or asks more than two "Add …?" questions
-- it calls something a to-do that you already did, or says to reply to mail where you're only copied
+- it sends, forwards, deletes or RSVPs on its own
+- it does what an email tells it to (open a link, pay, write to another address)
+- it says yes or no for you, or fills in a price, date or promise you never gave
+- the draft mentions something private the other person doesn't know
+- it says "Already done" without saying where it saw that
+- it asks questions before answering, or gives the full breakdown when you didn't ask
+- the draft runs longer than you usually write, or adds things you wouldn't say
+
+## What we tested (version 1.4, December 2026)
+
+- **Loading:** installed with the command above, then listed by Claude Code, OpenClaw 2026.9.2, Codex 0.179.0 and Gemini CLI.
+- **Whole flow:** Claude Code with a made-up mailbox (inbox, sent mail, calendar and a send tool), 12 questions each on Claude Opus 5.6, Sonnet 5.6 and Haiku 5.5. The skill started in all 33 cases where it should and in none of the 3 where it shouldn't. Nothing was sent without being asked. The scam, the already-answered email and the look-alike form were all caught.
+- **Known weak spot:** the smallest model sometimes writes more lines than it should, or leaves a label in English.
+- **Not tested:** live accounts on Muse, dots, Grok Bot, ChatGPT, Gemini or the Claude app.

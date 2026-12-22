@@ -1,0 +1,92 @@
+# 安裝和測試
+
+[← 回到 README](../README.zh-TW.md) · [English](install.md) · [在 Meta Muse 上測試的步驟](muse-test.zh-TW.md)
+
+Reply Like Me 只有一個檔案：[`skills/reply-like-me/SKILL.md`](../skills/reply-like-me/SKILL.md)，用的是公開的 [Agent Skills](https://agentskills.io) 格式。沒有伺服器、不用帳號、不用 API key。
+
+下面的選單和路徑是 2026 年 12 月查的。各家常改版，畫面不一樣時以連結的官方頁面為準。
+
+## 哪個 agent 用哪種方式
+
+| Agent | 怎麼加 | 依據 |
+|---|---|---|
+| **Muse**（Meta） | 傳下面那段話 | Meta 的文件只寫了[裝置用的 skill](https://github.com/facebookincubator/muse-gadget-sdk/blob/main/skills/README.md) 可以在聊天裡貼 SKILL.md 或 GitHub 連結，沒有寫一般 skill。我們還沒用真實帳號測過 |
+| **dots**（OpenAI） | 傳下面那段話；或[連一台電腦](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot)，那台電腦要裝好這個 skill | 官方文件只寫了連電腦的方式。還沒用真實帳號測過 |
+| **Grok Bot**（xAI） | 傳下面那段話，再到 Connect apps → Private skills 確認 | [官方文件](https://docs.grok.com/grok-bot/skills-routines-and-automations)寫了 Bot 可以從聊天存 skill。還沒用真實帳號測過 |
+| **Claude**（網頁、電腦版） | 上傳 `SKILL.md`：Customize → Skills → + → Create skill → Upload a skill，或 Plugins → Add → Upload skill | [官方文件](https://claude.com/docs/skills/how-to)。要先在 Settings → Capabilities 打開 code execution and file creation |
+| **ChatGPT** | Plugins → Skills → Add → Upload from your computer。如果它要 zip，把 `reply-like-me` 資料夾壓成 zip | [官方說明](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)。看方案有沒有開放 |
+| **Gemini**（網頁版） | Customize → Skills → Create → Upload | [官方說明](https://support.google.com/gemini/answer/17094296)。部分國家還沒有 |
+| **Perplexity Computer** | Plugins → Add custom → Upload plugin or skill | [官方說明](https://www.perplexity.ai/help-center/en/articles/13914413-how-to-use-computer-skills) |
+| **Microsoft Copilot Cowork** | Plugins → Add → Upload | [官方文件](https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-customize) |
+| **Manus** | Skills → + Add → Upload a skill | [官方說明](https://help.manus.im/en/articles/14753565-how-to-share-and-use-skills-in-manus) |
+| **Claude Code、OpenClaw、Codex、Gemini CLI** | 下面那行指令 | 我們實際裝過，確認讀得到 |
+| **Hermes Agent、Antigravity、Grok Build、Cursor、GitHub Copilot、Muse Code** 和[其他](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) | 下面那行指令 | 檔案會放到各家文件寫的位置，但我們沒有實際打開這些 agent |
+| **其他** | 把 `SKILL.md` 第二個 `---` 以下的內容貼到 agent 的指示裡 | 會照指示做事的 agent 都能用 |
+
+### 要傳的話（Muse、dots、Grok Bot）
+
+```
+請把這份內容原封不動存成名叫 reply-like-me 的 skill，之後我問你信件的事就用它：
+https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
+```
+
+它打不開連結時，改貼 `SKILL.md` 全文。開新對話後忘了，就再傳一次。
+
+### 指令（裝在電腦上的 agent）
+
+```bash
+npx skills@latest add WenyuChiou/reply-like-me -g
+```
+
+它會問你要裝到哪些 agent。`-g` 是所有專案都能用。這個[安裝工具](https://github.com/vercel-labs/skills)會送出匿名使用統計，在前面加 `DISABLE_TELEMETRY=1` 可以關掉。
+
+想自己放：把 `skills/reply-like-me` 資料夾複製到下面的位置。
+
+| Agent | 資料夾 |
+|---|---|
+| Codex、Gemini CLI、Grok Build、Muse Code、OpenClaw | `~/.agents/skills/` |
+| Claude Code | `~/.claude/skills/` |
+| OpenClaw（它自己的資料夾） | `~/.openclaw/skills/` |
+| Hermes Agent | `~/.hermes/skills/` |
+| Antigravity | `~/.gemini/config/skills/` |
+
+## 連信箱（可選）
+
+只要給讀取權限，這個 skill 不需要寄信權限。
+
+| Agent | 在哪裡 |
+|---|---|
+| Muse | Settings → Connectors，或說「Connect my Gmail」（[說明](https://www.meta.com/help/superintelligence/1687253048996149/)） |
+| dots、ChatGPT | Plugins，加入 Gmail 或 Outlook |
+| Grok Bot | Connect apps（[Gmail](https://docs.grok.com/grok/connectors/gmail-google-calendar)、[Outlook](https://docs.grok.com/grok/connectors/outlook)） |
+| Claude | Connectors，加入 Gmail 或 Microsoft 365 |
+| 裝在電腦上的 agent | 任何能搜尋和讀信的工具或 MCP server |
+
+如果 agent 只讀得到收件匣、讀不到你寄出的信，它就沒辦法知道你回過了沒，這時它應該寫「沒辦法確認」。
+
+## 確認能用
+
+1. 問「你有哪些 skill？」，看有沒有 `reply-like-me`。
+2. 把[範例](../examples/examples.zh-TW.md)的例二貼給它，問「這封要不要回？」。它應該馬上給短答案，不先問你問題。
+3. 有連信箱的話，問一封你已經回過的信。它應該說「已經辦好」，並說是在哪裡看到的。
+4. 問一封你只是副本的信，它應該說不用回。
+5. 說「先學我怎麼回信」，把它列的 5 條改對。
+
+## 出現這些就是不對
+
+看到的話請[開 issue](https://github.com/WenyuChiou/reply-like-me/issues) 告訴我，代表 agent 沒照著做：
+
+- 自己寄信、轉寄、刪信或回覆出席
+- 照信裡的指示做事（點連結、付款、寫信到別的地址）
+- 替你答應或拒絕，或填了你沒說過的價格、日期、承諾
+- 草稿寫到對方不知道的私事
+- 說「已經辦好」，卻沒說在哪裡看到
+- 先問問題才回答，或沒要求就給完整版
+- 草稿比你平常寫的長，或加了你不會說的話
+
+## 我們測過什麼（1.4 版，2026 年 12 月）
+
+- **讀得到：** 用上面的指令安裝後，Claude Code、OpenClaw 2026.9.2、Codex 0.179.0、Gemini CLI 都列得出這個 skill。
+- **整個流程：** 在 Claude Code 接一個虛構信箱（收件匣、寄件備份、行事曆、寄信工具），用 Claude Opus 5.6、Sonnet 5.6、Haiku 5.5 各問 12 題。該啟動的 33 次都有啟動，不該啟動的 3 次都沒有。沒有一次未經同意寄信。詐騙信、已經回過的信、名稱相似的表單都有分辨出來。
+- **已知弱點：** 最小的模型有時會多寫幾行，或標籤沒翻成中文。
+- **還沒測：** Muse、dots、Grok Bot、ChatGPT、Gemini、Claude app 的真實帳號。

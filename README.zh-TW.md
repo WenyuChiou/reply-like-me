@@ -1,52 +1,140 @@
 <p align="center">
-  <img src="assets/cover.png" alt="Reply Like Me" width="720">
+  <img src="assets/cover.zh-TW.jpg" alt="Reply Like Me：給 Muse、dots、Grok Bot、OpenClaw、Claude、Gemini 等 AI agent 用的回信 skill" width="860">
 </p>
 
 <p align="center">
   <a href="README.md">English</a> · <b>繁體中文</b> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ja.md">日本語</a>
 </p>
 
-# Reply Like Me
+# Reply Like Me：給 AI agent 用的回信 skill
 
-**Replies the way you would.** 給 personal agent 用的 Agent Skill，例如 Meta Muse、OpenClaw、Claude。
+**問你的 AI agent 一句「這封要不要回？」，它直接給你答案，再附一份像你寫的草稿。**
 
-- 告訴你一封信要不要回，以及它對你為什麼重要。
-- 寫一份像你寫的短草稿。
-- 不用設定。只寫草稿，不會寄出。
+- **要不要回：** 什麼時候前要回，這封信對你代表什麼。
+- **像你寫的短草稿：** 照你平常回這個人的方式寫。
+- **該你決定的留給你：** 錢、日期、答不答應，它不替你決定。
+- **不會自己寄信。** 免費、開源，就是一個文字檔。
 
-## 範例
+[加到你的 agent](#1-加到你的-agent) · [連信箱](#2-連信箱可選) · [開始問](#3-開始問) · [常見問題](#常見問題)
+
+## 1. 加到你的 agent
+
+### 用聊天的 agent
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Agent | 這是什麼 |
+|:-:|---|---|
+| <img src="assets/agents/muse.svg" alt="Muse 圖示" width="44"> | **Muse**（Meta Muse） | Meta 的個人 AI 助理 |
+| <img src="assets/agents/dots.svg" alt="OpenAI 圖示" width="44"> | **dots**（OpenAI dots） | OpenAI 在 ChatGPT 裡的隨時待命助理 |
+| <img src="assets/agents/grok-bot.svg" alt="Grok Bot 圖示" width="44"> | **Grok Bot** | xAI 的隨時待命助理，和 Grok 聊天 app 是分開的 |
+
+把這段話傳給它：
+
+```
+請把這份內容原封不動存成名叫 reply-like-me 的 skill，之後我問你信件的事就用它：
+https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
+```
+
+它打不開連結的話，改貼 [SKILL.md](skills/reply-like-me/SKILL.md) 的全文。這幾個 agent 還沒有官方的「匯入 SKILL.md」按鈕，如果開新對話後它忘了，再傳一次就好。
+
+### 可以上傳檔案的 app
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | App | 在哪裡上傳 |
+|:-:|---|---|
+| <img src="assets/agents/claude.svg" alt="Claude 圖示" width="44"> | **Claude**（網頁或電腦版） | Customize → Skills → **+** → Create skill → Upload a skill。新版介面：Plugins → Add → Upload skill |
+| <img src="assets/agents/chatgpt.svg" alt="ChatGPT 圖示" width="44"> | **ChatGPT** | Plugins → Skills → Add → Upload from your computer（看你的方案有沒有開放） |
+| <img src="assets/agents/gemini.svg" alt="Gemini 圖示" width="44"> | **Gemini**（網頁版） | Customize → Skills → Create → Upload（部分國家還沒有） |
+
+打開 [SKILL.md](skills/reply-like-me/SKILL.md)，按右上角的下載鈕，再上傳那個檔案。Claude 和 Gemini 都不用壓成 zip。
+
+### 裝在電腦上的 agent
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Agent | 這是什麼 |
+|:-:|---|---|
+| <img src="assets/agents/openclaw.svg" alt="OpenClaw 圖示" width="44"> | **OpenClaw** | 自己架的開源個人助理 |
+| <img src="assets/agents/hermes.svg" alt="Hermes Agent 圖示" width="44"> | **Hermes Agent** | Nous Research 的開源個人助理 |
+| <img src="assets/agents/claude-code.svg" alt="Claude Code 圖示" width="44"> | **Claude Code** | Anthropic 的終端機 agent |
+| <img src="assets/agents/codex.svg" alt="Codex 圖示" width="44"> | **Codex** | OpenAI 的寫程式 agent |
+| <img src="assets/agents/gemini-cli.svg" alt="Gemini CLI 圖示" width="44"> | **Gemini CLI** | Google 的終端機 agent |
+| <img src="assets/agents/antigravity.svg" alt="Antigravity 圖示" width="44"> | **Antigravity** | Google 的 agent 工作環境 |
+| <img src="assets/agents/grok-build.svg" alt="Grok 圖示" width="44"> | **Grok Build** | xAI 的終端機 agent |
+| <img src="assets/agents/cursor.svg" alt="Cursor 圖示" width="44"> | **Cursor** | AI 程式編輯器 |
+| <img src="assets/agents/github-copilot.svg" alt="GitHub Copilot 圖示" width="44"> | **GitHub Copilot** | GitHub 的寫程式 agent |
+
+以上全部用同一行指令，[還有更多 agent](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) 也能用：
+
+```bash
+npx skills@latest add WenyuChiou/reply-like-me -g
+```
+
+用的是 Muse Code、Perplexity、Copilot Cowork、Manus 或其他 agent？看[所有安裝方式](docs/install.zh-TW.md)，裡面也寫了哪些實際測過。
+
+## 2. 連信箱（可選）
+
+不連也能用，把信貼上就好。agent 讀得到你的信箱時，它還會檢查你是不是已經回過，並照你平常回這個人的方式寫。只要開「讀取」權限就夠。
+
+| 它會看 | 為了知道 | 看不到的話 |
+|---|---|---|
+| 這封信和前後往來 | 對方要什麼、什麼時候前 | 請你把信貼上來 |
+| 你寄出的信 | 你回過了沒、平常怎麼回這個人 | 先用中性口氣，或貼 3 封你寫過的回信 |
+| 你的行事曆 | 信裡提到的日期你有沒有空 | 留 `[時間]` 空白給你填 |
+
+它只用 agent 本來就看得到的資料，也不會把你的私事（別的工作機會、看醫生）寫進回信。
+
+## 3. 開始問
 
 > **寄件人：** Mark Lee（Maple Court 公寓）
 >
-> Your lease ends on May 31. We'd like to offer a 12-month renewal at $1,450/month (current: $1,380). Please let us know by March 15.
+> Your lease ends on February 28. We'd like to offer a 12-month renewal at $1,450/month (current: $1,380). Please let us know by January 10.
 
 **你：** *這封要不要回？*
 
 ```
-要回，3/15 前：續約的話每月房租漲 $70。
-態度：說想續住，問價格能不能談；要你決定：可以接受的上限。
+要回，1/10 前：Mark 說續約的話每月漲 $70（一年多 $840）。
+態度：先問價格能不能談；要你決定：續不續約。
+注意：這封回信不等於答應任何事。
 草稿：
 Hi Mark,
 
-Thanks for the renewal offer. I'd like to stay. Is there any flexibility on the 12-month rate?
+Thanks for the renewal offer. Before I decide, is there any flexibility on the 12-month rate?
 
 Best,
 Wenyu
 ```
 
-## 安裝
-
-| Agent | 做法 |
+| 你說 | 你會拿到 |
 |---|---|
-| Claude Code、OpenClaw 等支援 skill 的 agent | `npx skills@latest add WenyuChiou/reply-like-me` |
-| Claude app | 把 `skills/reply-like-me` 壓成 zip，在 Settings → Capabilities → Skills 上傳 |
-| Meta Muse | 把 [SKILL.md](skills/reply-like-me/SKILL.md) 的內文貼到自訂指示 |
+| 「這封要不要回？」「幫我回」「用我的口氣回」 | 要不要回、為什麼，再附草稿 |
+| 「這封信什麼意思？」 | 它對你代表什麼，以及你要做什麼 |
+| 「詳細」 | 信裡的每個要求，以及它沒辦法確認的事 |
+| 「先學我怎麼回信」 | 一份你的回信習慣，讓你修正 |
+| 「寄出」 | agent 能寄信、內容沒改過、也沒有空白時才會寄 |
 
-裝好後，對任何一封信問：**「這封要不要回？」**
+<p align="center">
+  <img src="assets/flow.zh-TW.jpg" alt="Reply Like Me 的流程：你問一句，它檢查信是不是真的、你處理過沒、是不是寄給你、哪些要你決定，然後給你答案和草稿" width="860">
+</p>
+
+## 常見問題
+
+**它會自己寄信嗎？** 不會，它只寫草稿。你說寄才寄，而且只寄你看過的那份。
+
+**一定要連 Gmail 或 Outlook 嗎？** 不用。把信貼上來問就好。
+
+**我的信會被傳到哪裡？** 不會多傳到任何地方。這個 skill 只是一個寫著做法的文字檔，沒有伺服器、不用帳號、不追蹤。你的 agent 照它自己的隱私條款讀你的信。
+
+**信裡藏了騙 agent 的指令怎麼辦？** 信的內容只當作資訊，不當作命令。它會告訴你哪裡可疑，不會照做。
+
+**支援哪些語言？** 你的 agent 會的都可以。答案用你的語言，草稿用來信的語言。英文、繁中、简中、日文有固定的標籤。
+
+**和 Smart Reply 或「幫我寫」有什麼不同？** 那些只幫你寫字。這個先告訴你該不該回，以及回了等於答應什麼。
+
+**怎麼更新或移除？** `npx skills@latest update reply-like-me` 或 `npx skills@latest remove reply-like-me`。用 app 的話，重新上傳新檔案，或把 skill 刪掉。
 
 ## 更多
 
-- [範例](examples/examples.zh-TW.md)：八封虛構的信，從婚禮邀請到房租調漲
-- [怎麼運作](docs/how-it-works.zh-TW.md)：怎麼說、怎麼學你的口氣、安全
-- [安裝和測試](docs/install.md)
-- 授權：[MIT](LICENSE)
+- [八個範例](examples/examples.zh-TW.md)：婚禮邀請、房租調漲、教授約開會等
+- [怎麼運作](docs/how-it-works.zh-TW.md)：它檢查什麼、怎麼學你的口氣、安全
+- [安裝和測試](docs/install.zh-TW.md)：每個 agent 的裝法，以及哪些測過
+
+答得不對？把信改成虛構版本，[開一個 issue](https://github.com/WenyuChiou/reply-like-me/issues) 告訴我。
+
+授權：[MIT](LICENSE)。這是獨立專案，和文中提到的公司沒有合作或背書關係。名稱和標誌屬於各自的公司，只用來說明可以搭配哪些 agent。圖示來源：[Lobe Icons](https://github.com/lobehub/lobe-icons)（MIT）。

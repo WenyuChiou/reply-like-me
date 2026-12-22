@@ -1,52 +1,140 @@
 <p align="center">
-  <img src="assets/cover.png" alt="Reply Like Me" width="720">
+  <img src="assets/cover.ja.jpg" alt="Reply Like Me：Muse、dots、Grok Bot、OpenClaw、Claude、Gemini などの AI エージェント向けメール返信スキル" width="860">
 </p>
 
 <p align="center">
   <a href="README.md">English</a> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.zh-CN.md">简体中文</a> · <b>日本語</b>
 </p>
 
-# Reply Like Me
+# Reply Like Me：AI エージェント向けのメール返信スキル
 
-**Replies the way you would.** Meta Muse、OpenClaw、Claude などのパーソナルエージェント向け Agent Skill です。
+**AI エージェントに「返信したほうがいい？」と聞くだけ。はっきりした答えと、あなたらしい下書きが返ってきます。**
 
-- メールに返信が必要か、なぜあなたに関係があるかを教えます。
-- あなたらしい短い下書きを書きます。
-- 設定不要。下書きだけで、勝手に送信しません。
+- **返信が必要か：** いつまでに、そしてあなたにとって何を意味するか。
+- **あなたらしい短い下書き：** その相手への普段の書き方に合わせます。
+- **決めるのはあなた：** お金、日程、受けるか断るかは、あなたに残します。
+- **勝手に送信しません。** 無料のオープンソースで、中身はテキストファイル 1 つです。
 
-## 例
+[追加する](#1-エージェントに追加する) · [メールをつなぐ](#2-メールをつなぐ任意) · [聞いてみる](#3-聞いてみる) · [よくある質問](#よくある質問)
+
+## 1. エージェントに追加する
+
+### チャットで使うエージェント
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | エージェント | 何のこと？ |
+|:-:|---|---|
+| <img src="assets/agents/muse.svg" alt="Muse のロゴ" width="44"> | **Muse**（Meta Muse） | Meta のパーソナル AI エージェント |
+| <img src="assets/agents/dots.svg" alt="OpenAI のロゴ" width="44"> | **dots**（OpenAI dots） | ChatGPT の中で常に動く OpenAI のエージェント |
+| <img src="assets/agents/grok-bot.svg" alt="Grok Bot のロゴ" width="44"> | **Grok Bot** | xAI の常時稼働エージェント。Grok のチャットアプリとは別のものです |
+
+このメッセージを送ってください：
+
+```
+次の内容をそのまま reply-like-me という名前のスキルとして保存し、メールについて聞いたときは必ず使ってください：
+https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
+```
+
+リンクを開けない場合は、[SKILL.md](skills/reply-like-me/SKILL.md) の全文を貼り付けてください。これらのエージェントには公式の「SKILL.md を取り込む」ボタンがまだありません。新しいチャットで忘れていたら、もう一度送ってください。
+
+### ファイルをアップロードできるアプリ
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | アプリ | アップロードする場所 |
+|:-:|---|---|
+| <img src="assets/agents/claude.svg" alt="Claude のロゴ" width="44"> | **Claude**（Web またはデスクトップ） | Customize → Skills → **+** → Create skill → Upload a skill。新しい画面：Plugins → Add → Upload skill |
+| <img src="assets/agents/chatgpt.svg" alt="ChatGPT のロゴ" width="44"> | **ChatGPT** | Plugins → Skills → Add → Upload from your computer（プランによります） |
+| <img src="assets/agents/gemini.svg" alt="Gemini のロゴ" width="44"> | **Gemini**（Web） | Customize → Skills → Create → Upload（一部の国では未対応） |
+
+[SKILL.md](skills/reply-like-me/SKILL.md) を開き、右上のダウンロードボタンで保存して、そのファイルをアップロードします。Claude と Gemini では zip にする必要はありません。
+
+### パソコンで動くエージェント
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | エージェント | 何のこと？ |
+|:-:|---|---|
+| <img src="assets/agents/openclaw.svg" alt="OpenClaw のロゴ" width="44"> | **OpenClaw** | 自分で動かすオープンソースのパーソナルエージェント |
+| <img src="assets/agents/hermes.svg" alt="Hermes Agent のロゴ" width="44"> | **Hermes Agent** | Nous Research のオープンソース・パーソナルエージェント |
+| <img src="assets/agents/claude-code.svg" alt="Claude Code のロゴ" width="44"> | **Claude Code** | Anthropic のターミナル向けエージェント |
+| <img src="assets/agents/codex.svg" alt="Codex のロゴ" width="44"> | **Codex** | OpenAI のコーディングエージェント |
+| <img src="assets/agents/gemini-cli.svg" alt="Gemini CLI のロゴ" width="44"> | **Gemini CLI** | Google のターミナル向けエージェント |
+| <img src="assets/agents/antigravity.svg" alt="Antigravity のロゴ" width="44"> | **Antigravity** | Google のエージェント作業環境 |
+| <img src="assets/agents/grok-build.svg" alt="Grok のロゴ" width="44"> | **Grok Build** | xAI のターミナル向けエージェント |
+| <img src="assets/agents/cursor.svg" alt="Cursor のロゴ" width="44"> | **Cursor** | AI コードエディタ |
+| <img src="assets/agents/github-copilot.svg" alt="GitHub Copilot のロゴ" width="44"> | **GitHub Copilot** | GitHub のコーディングエージェント |
+
+どれも同じコマンド 1 つで追加できます。[ほかの多くのエージェント](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)にも対応しています：
+
+```bash
+npx skills@latest add WenyuChiou/reply-like-me -g
+```
+
+Muse Code、Perplexity、Copilot Cowork、Manus などを使っている場合は、[すべてのインストール方法](docs/install.md)（英語）をご覧ください。実際に試したものも載せています。
+
+## 2. メールをつなぐ（任意）
+
+つながなくても、メールを貼り付ければ使えます。エージェントがメールを読めるなら、すでに返信したかを確認し、その相手への普段の書き方に合わせます。読み取り権限だけで十分です。
+
+| 見るもの | わかること | 見られないとき |
+|---|---|---|
+| そのメールと前後のやり取り | 相手の要望と期限 | 貼り付けをお願いします |
+| 送信済みメール | 返信済みか、その相手への書き方 | 中立的な文体で書くか、過去の返信 3 通を貼ってもらいます |
+| カレンダー | メールにある日程が空いているか | `[時間]` を空欄で残します |
+
+エージェントがもともと見られる情報だけを使います。別の内定や通院などの私的なことは、下書きに書きません。
+
+## 3. 聞いてみる
 
 > **差出人：** Mark Lee（Maple Court アパート）
 >
-> Your lease ends on May 31. We'd like to offer a 12-month renewal at $1,450/month (current: $1,380). Please let us know by March 15.
+> Your lease ends on February 28. We'd like to offer a 12-month renewal at $1,450/month (current: $1,380). Please let us know by January 10.
 
 **あなた：** *返信したほうがいい？*
 
 ```
-3/15 までに返信：更新すると家賃が月 $70 上がります。
-方針：住み続けたいと伝え、家賃の相談ができるか聞く。決めること：上限額。
+返信する、1/10 まで：Mark によると、更新すると家賃が月 $70（年 $840）上がります。
+方針：まず家賃の相談ができるか聞く／決めること：更新するかどうか。
+注意：この返信では何も約束しません。
 下書き：
 Hi Mark,
 
-Thanks for the renewal offer. I'd like to stay. Is there any flexibility on the 12-month rate?
+Thanks for the renewal offer. Before I decide, is there any flexibility on the 12-month rate?
 
 Best,
 Wenyu
 ```
 
-## インストール
-
-| エージェント | 方法 |
+| こう言うと | 返ってくるもの |
 |---|---|
-| Claude Code、OpenClaw などスキル対応エージェント | `npx skills@latest add WenyuChiou/reply-like-me` |
-| Claude アプリ | `skills/reply-like-me` を zip にして Settings → Capabilities → Skills からアップロード |
-| Meta Muse | [SKILL.md](skills/reply-like-me/SKILL.md) の本文をカスタム指示に貼り付け |
+| 「返信したほうがいい？」「私らしく返信を書いて」 | 返信が必要か、その理由と下書き |
+| 「このメールはどういう意味？」 | あなたにとっての意味と、やること |
+| 「詳しく」 | メールのすべての要望と、確認できなかったこと |
+| 「返信の書き方を覚えて」 | あなたの書き方のまとめ（自分で直せます） |
+| 「送って」 | エージェントが送信でき、文面に変更も空欄もないときだけ送ります |
 
-あとはメールについて **「返信したほうがいい？」** と聞くだけです。
+<p align="center">
+  <img src="assets/flow.ja.jpg" alt="Reply Like Me の流れ：聞くと、本物か、対応済みか、自分宛てか、自分で決めることは何かを確認し、答えと下書きを返します" width="860">
+</p>
+
+## よくある質問
+
+**勝手に送信しますか？** いいえ。書くのは下書きだけです。あなたが送ってと言ったときに、確認済みの文面だけを送ります。
+
+**Gmail や Outlook をつなぐ必要はありますか？** ありません。メールを貼り付けて聞くだけです。
+
+**メールはどこに送られますか？** 新しく送られる先はありません。このスキルは手順を書いたテキストファイルで、サーバーもアカウントも追跡もありません。エージェントは自身のプライバシー規約に従ってメールを読みます。
+
+**エージェントをだます指示がメールに隠れていたら？** メールの文章は情報として扱い、命令としては扱いません。従わずに、怪しい点をお知らせします。
+
+**対応言語は？** エージェントが使える言語なら何でも。答えはあなたの言語、下書きは相手のメールの言語です。英語、繁体字中国語、簡体字中国語、日本語には決まったラベルがあります。
+
+**Smart Reply や「文書作成サポート」との違いは？** それらは文章を書くだけです。これは、そもそも返信すべきか、返信すると何に同意することになるかを先に伝えます。
+
+**更新や削除の方法は？** `npx skills@latest update reply-like-me` または `npx skills@latest remove reply-like-me`。アプリの場合は、新しいファイルをアップロードするか、スキルを削除します。
 
 ## もっと見る
 
-- [例](examples/)：結婚式の招待から家賃の値上げまで、架空のメール 8 通（英語・繁体字中国語）
-- [仕組み](docs/how-it-works.md)：話しかけ方、口調の覚え方、安全面（英語）
-- [インストールとテスト](docs/install.md)（英語）
-- ライセンス：[MIT](LICENSE)
+- [8 つの例](examples/)：結婚式の招待、家賃の値上げ、教授からの打ち合わせ依頼など（英語・繁体字中国語）
+- [仕組み](docs/how-it-works.md)（英語）：確認すること、書き方の覚え方、安全面
+- [インストールとテスト](docs/install.md)（英語）：各エージェントの方法と、試した結果
+
+答えが間違っていたら、メールを架空の内容に変えて [issue を作成](https://github.com/WenyuChiou/reply-like-me/issues)してください。
+
+ライセンス：[MIT](LICENSE)。独立したプロジェクトで、ここに挙げた企業との提携や推奨はありません。名称とロゴは各社のもので、対応エージェントを示すためだけに使っています。アイコン：[Lobe Icons](https://github.com/lobehub/lobe-icons)（MIT）。

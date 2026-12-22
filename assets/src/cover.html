@@ -1,0 +1,45 @@
+<!doctype html><html lang="{{lang}}"><head><meta charset="utf-8"><!--fonts--><link rel="stylesheet" href="base.css">
+<style>
+body { height: 640px; }
+.left { position: absolute; left: 64px; top: 56px; width: 590px; }
+.chip { display: inline-flex; align-items: center; gap: 10px; padding: 9px 20px; border-radius: 99px; font-size: 19px; font-weight: 600; background: rgba(255,255,255,.10); border: 1.5px solid rgba(255,255,255,.24); }
+.chip i { width: 11px; height: 11px; border-radius: 50%; background: linear-gradient(90deg, #ffb86b, #ff7eb3); }
+h1 { font-size: 104px; line-height: 1; letter-spacing: -3px; font-weight: 800; margin-top: 24px; }
+.tag { font-size: 31px; line-height: 1.35; font-weight: 600; color: #e6e9fb; margin-top: 22px; width: 590px; height: 86px; }
+.agents { position: absolute; left: 56px; top: 466px; display: flex; gap: 8px; }
+.agents div { width: 95px; text-align: center; font-size: 18px; font-weight: 600; color: #dfe3f8; white-space: nowrap; }
+.agents img { width: 79px; height: 79px; margin: 0 auto 9px; }
+.right { position: absolute; left: 690px; top: 50px; width: 534px; }
+.mail { padding: 22px 26px; transform: rotate(-2deg); width: 500px; }
+.from { display: flex; align-items: center; gap: 12px; font-size: 20px; font-weight: 700; }
+.from b { width: 42px; height: 42px; border-radius: 50%; background: #e0e7ff; color: #4f46e5; display: grid; place-items: center; font-size: 21px; }
+.mail p { font-size: 19px; line-height: 1.42; color: #374151; margin-top: 12px; }
+.ask { margin: 20px 0 20px auto; width: max-content; padding: 11px 22px; border-radius: 22px 22px 6px 22px; background: linear-gradient(90deg, #7c5cff, #a06bff); font-size: 22px; font-weight: 700; }
+.ans { padding: 26px 28px; background: rgba(18,16,58,.72); height: 292px; }
+.ans .row { font-size: 23px; line-height: 1.36; font-weight: 600; margin-bottom: 13px; }
+.ans .key { font-size: 23px; margin-right: 8px; }
+.ans .draft { font-weight: 500; color: #eef0ff; padding-left: 14px; border-left: 3px solid #ffd38a; margin-top: 8px; font-size: 22px; }
+</style></head><body>
+<div class="left">
+  <span class="chip" data-fit="chip"><i></i>{{chip}}</span>
+  <h1>Reply<br><span class="brand">Like Me</span></h1>
+  <div class="tag" data-fit="tag">{{tag}}</div>
+</div>
+<div class="agents">
+  <div><img class="tile" src="../agents/muse.svg">Muse</div>
+  <div><img class="tile" src="../agents/dots.svg">dots</div>
+  <div><img class="tile" src="../agents/grok-bot.svg">Grok Bot</div>
+  <div><img class="tile" src="../agents/openclaw.svg">OpenClaw</div>
+  <div><img class="tile" src="../agents/claude.svg">Claude</div>
+  <div><img class="tile" src="../agents/gemini.svg">Gemini</div>
+</div>
+<div class="right">
+  <div class="mail paper" data-fit="mail"><div class="from"><b>M</b>{{from}}</div><p>{{mail}}</p></div>
+  <div class="ask" data-fit="ask">{{ask}}</div>
+  <div class="ans glass" data-fit="answer">
+    <div class="row"><span class="key teal">{{k_reply}}</span>{{v_reply}}</div>
+    <div class="row"><span class="key rose">{{k_stance}}</span>{{v_stance}}</div>
+    <div class="row" style="margin:0"><span class="key amber">{{k_draft}}</span><div class="draft">{{v_draft}}</div></div>
+  </div>
+</div>
+</body></html>

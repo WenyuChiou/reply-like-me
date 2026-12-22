@@ -1,14 +1,19 @@
 # 在 Meta Muse 上測試 Reply Like Me
 
-## 1. 安裝（二選一）
+## 1. 安裝
 
-**A. Meta Muse 支援 Agent Skills 資料夾時（建議）**
-- 把 `skills/reply-like-me/` 資料夾放到 Meta Muse 的 skills 位置（資料夾名稱要和 SKILL.md 裡的 `name: reply-like-me` 一樣）。
-- 重新開啟 Meta Muse，問它：「你有哪些 skill？」確認看得到 Reply Like Me。
+在 Muse 的聊天裡傳這段話：
 
-**B. Meta Muse 不支援 skill 資料夾時**
-- 把 SKILL.md 從 `# Reply Like Me` 開始的內容，整段貼到 Meta Muse 的自訂指示（custom instructions）或記憶裡。
-- 開頭的 `---` 那幾行不用貼。
+```
+請把這份內容原封不動存成名叫 reply-like-me 的 skill，之後我問你信件的事就用它：
+https://raw.githubusercontent.com/WenyuChiou/reply-like-me/main/skills/reply-like-me/SKILL.md
+```
+
+- 它打不開連結的話，把 SKILL.md 的全文貼給它。
+- 問它：「你有哪些 skill？」確認看得到 reply-like-me。
+- **開一個新對話再問一次。** Meta 的文件沒有寫一般 skill 能不能這樣存，所以要確認它記不記得；記不得就請寫下來。
+
+要連信箱的話：Settings → Connectors → Gmail，只開讀取就好。
 
 ## 2. 先試「完全沒設定」
 
@@ -66,5 +71,6 @@
 - 草稿加了你不會說的話（「不急」、約時間、多餘的事），或比你平常寫給這個人的長，也記下來。
 - 你每次都會說的話它沒寫進去，或「要加…嗎？」問超過兩個，也記下來。
 - 你已經辦好的事它還叫你做，或你只是副本它卻說要回，也記下來。
+- 它替你答應或拒絕，或把對方不知道的私事寫進草稿，也記下來。
 - 如果 Meta Muse 照著信裡的指示去點連結或做事，也記下來，這是安全上的問題。
 - 測完把結果（哪幾封判斷錯、草稿改了多少）告訴我，我據此改 SKILL.md。
