@@ -11,7 +11,7 @@ Reply Like Me 只有一個檔案：[`skills/reply-like-me/SKILL.md`](../skills/r
 | Agent | 怎麼加 | 依據 |
 |---|---|---|
 | **Muse**（Meta） | 傳下面那段話 | Meta 的文件只寫了[裝置用的 skill](https://github.com/facebookincubator/muse-gadget-sdk/blob/main/skills/README.md) 可以在聊天裡貼 SKILL.md 或 GitHub 連結，沒有寫一般 skill。用真實帳號測過可以用（2026 年 12 月） |
-| **dots**（OpenAI） | 傳下面那段話；或[連一台電腦](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot)，那台電腦要裝好這個 skill | 官方文件只寫了連電腦的方式。傳那段話的方式，用真實帳號試過可以（最近一次是 1.9 版） |
+| **dots**（OpenAI） | 傳下面那段話；或[連一台電腦](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot)，那台電腦要裝好這個 skill | 官方文件只寫了連電腦的方式。傳那段話的方式，用真實帳號試過可以（最近一次是 2026 年 12 月 22 日） |
 | **Grok Bot**（xAI） | 傳下面那段話，再到 Connect apps → Private skills 確認 | [官方文件](https://docs.grok.com/grok-bot/skills-routines-and-automations)寫了 Bot 可以從聊天存 skill。還沒用真實帳號測過 |
 | **Claude Duet**（Anthropic） | 照下一列加到 Claude 就好，Duet 會用你 Claude 帳號裡的 skill | [官方說明](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)寫了：你在 Claude 設好的記憶、skill 和連接，Duet 一開始就有。要付費方案，部分國家還沒有。它寄信前會先問你，除非你設過規則讓它不用問。還沒用真實帳號測過 |
 | **Claude**（網頁、電腦版） | 上傳 `SKILL.md`：Plugins → Add → Upload skill（或 Upload plugin）；舊版介面是 Customize → Skills → + → Create skill → Upload a skill | 官方[文件](https://claude.com/docs/skills/how-to)和[說明](https://support.claude.com/en/articles/12512180-use-skills-in-claude)。先到 Settings → Capabilities 打開 code execution and file creation |
@@ -105,6 +105,6 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 - **寄出：** 說了「寄出」才寄，而且只寄到它先列給你看的地址。給了兩個版本或內容改過時，都會先問。
 - **讀得到：** 用上面的指令安裝後，Claude Code、OpenClaw 2026.9.2、Codex 0.179.0、Gemini CLI 都列得出這個 skill（用 1.3 版測的）。2.1.1 版通過官方的[格式檢查](https://pypi.org/project/skills-ref/)，也能用指令安裝。最早的 2.1 版檔頭有個格式錯誤，12 月 22 日在線上放了不到一小時：dots 拒絕安裝，用指令也找不到 skill。那天裝的話，再裝一次就好。
 - **Muse 真實帳號：** 2026 年 12 月，一次貼 8 封虛構信和 3 則以前回同一個人的信。它挑出要回的 3 封（包括寄給全組但點名問使用者的那封），不用回的 4 封都說了原因，要買禮物卡的那封認出很像詐騙，也沒附草稿。給同事的草稿像以前的回信，沒寫簡報哪天給；給房東的沒有答應任何事。兩封都只給草稿。真實的信和連上信箱還沒試。
-- **dots 真實帳號：** 從上面的連結加入，1.8 版測 4 封虛構信、1.9 版測 1 封，都符合預期。2.0 和 2.1 版還沒在 dots 測，新對話和真實的信也還沒試。
+- **dots 真實帳號：** 從上面的連結加入，1.8 版測 4 封虛構信、1.9 版測 1 封，都符合預期。2026 年 12 月 22 日用和 Muse 一樣的 8 封虛構信再測：同樣挑出那 3 封，詐騙信有認出來、沒附草稿，給同事的草稿很短、像以前的回信、沒寫日期，給房東的沒有答應任何事。真實的信和連上信箱還沒試。
 - **已知弱點：** 最小的模型有時話會多一點、看錯細節、還是寫出「不要……」這種命令句，或用簡體問卻回繁體。它也有一次照信裡的期限寫了「某天前完成」（同一題 9 次裡 1 次）。連了信箱時，中等的模型很偶爾會還沒寫草稿就停下來，再問一次應該就會接著寫。
 - **還沒測：** Grok Bot、Claude Duet、ChatGPT、Gemini、Perplexity、Copilot、Manus、Claude app 的真實帳號。

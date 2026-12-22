@@ -111,7 +111,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 Needs [Node.js](https://nodejs.org). Works with [many more agents](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) too.
 
-<sub>Tried in live accounts with made-up emails: Muse (December 2026) and dots (version 1.9). Grok Bot and the upload apps haven’t been tried in one yet. [All install options and test results](docs/install.md)</sub>
+<sub>Tried in live accounts with made-up emails: Muse and dots (December 2026). Grok Bot and the upload apps haven’t been tried in one yet. [All install options and test results](docs/install.md)</sub>
 
 ## Connect your mail and it gets closer
 

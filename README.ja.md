@@ -111,7 +111,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 [Node.js](https://nodejs.org) が必要です。[ほかの多くのエージェント](https://github.com/vercel-labs/skills/blob/main/docs/agents.md)でも使えます。
 
-<sub>実際のアカウントと架空のメールで確認済み：Muse（2026 年 12 月）、dots（バージョン 1.9）。Grok Bot とアップロード式のアプリは、まだ実際のアカウントで試していません。[すべての方法とテスト結果（英語）](docs/install.md)</sub>
+<sub>実際のアカウントと架空のメールで確認済み：Muse と dots（2026 年 12 月）。Grok Bot とアップロード式のアプリは、まだ実際のアカウントで試していません。[すべての方法とテスト結果（英語）](docs/install.md)</sub>
 
 ## メールをつなぐと、もっと自分らしく
 

@@ -111,7 +111,7 @@ npx skills@latest add WenyuChiou/reply-like-me -g
 
 需要 [Node.js](https://nodejs.org)。[還有更多 agent](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) 也能用。
 
-<sub>用真實帳號和虛構信測過：Muse（2026 年 12 月）、dots（1.9 版）。Grok Bot 和要上傳檔案的 app 還沒用真實帳號測。[所有裝法和測試結果](docs/install.zh-TW.md)</sub>
+<sub>用真實帳號和虛構信測過：Muse 和 dots（2026 年 12 月）。Grok Bot 和要上傳檔案的 app 還沒用真實帳號測。[所有裝法和測試結果](docs/install.zh-TW.md)</sub>
 
 ## 連上信箱會更像你
 
